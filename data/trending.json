@@ -379,5 +379,61 @@
    },
    "news_hook": "वेदांत सहवाग ने लिए शानदार 7 विकेट:"
   }
+ ],
+ "2026-11-29": [
+  {
+   "id": "kalam-talent",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Dr. Kalam on talent:",
+   "lines": [
+    "All of us do not have equal talent.",
+    "But all of us have",
+    "an equal opportunity",
+    "to develop our talents."
+   ],
+   "subtitle": "सबमें बराबर प्रतिभा नहीं, पर उसे निखारने का अवसर सबको बराबर है।",
+   "author": "Dr. A. P. J. Abdul Kalam",
+   "author_en": "Dr. A. P. J. Abdul Kalam",
+   "source": "Wings of Fire (1999)",
+   "topic_tags": [
+    "#APJAbdulKalam",
+    "#Kalam",
+    "#InTheNews"
+   ],
+   "mood": "rising",
+   "news": {
+    "title": "Maximum distance covered in underwater swimming in a single breath by a kid - India Book of Records",
+    "source": "India Book of Records",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWdaVEZsOTE4TFB6ZzdsWTc3dEVhS243UzZnR3VqVVhRdWJwcThNQnFVZ3A4c1pzSXlrZndkVDNfUl9TNThEcDVNWkhKVVBBT05nMXVZcU5oNURXWkl6dVpBeFI0TlJJdVF5UXV4eGFBRXFBaHBmWnMzTVE0T2I2ckVEU3NIYllnSTNvZTdUaV9KcVFhU1E5T0dHT0ExTjMtRXo0elIyRFB1Zw?oc=5"
+   },
+   "news_hook": "Kid sets new underwater swimming record:"
+  },
+  {
+   "id": "antarnaad-hi-life-25",
+   "lang": "hi",
+   "theme": "life",
+   "hook": "एक छोटी-सी सीख:",
+   "lines": [
+    "उम्मीद का एक धागा",
+    "पूरी ज़िंदगी बुन सकता है।"
+   ],
+   "subtitle": "One thread of hope can weave a whole life.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "uplifting",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Astronaut Dad Watches the Birth of His Third Child from Space - Yahoo News New Zealand",
+    "source": "Yahoo News New Zealand",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vNkJrZk44OUFuY2FJaVRXU0ktSFEwbnFKVVBrZ2dZcTB2dGFzSTZja2w5UVBkSHQ5NDJaTGk1OXQ4SVNZUTlhSDRlNV85SlkwdlJvMmZYeXlUUTU4YkRQYjFma1NycTBvckpqeWFJdFNTYi0xQmliWEhwTkZ6aWs?oc=5"
+   },
+   "news_hook": "अंतरिक्ष से पिता ने देखा बच्चे का जन्म:"
+  }
  ]
 }
