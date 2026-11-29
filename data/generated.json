@@ -3047,7 +3047,306 @@
   "added": "2026-11-28"
  },
  {
+  "id": "ai-hi-shayari-901edb72",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "आज की शायरी:",
+  "lines": [
+   "भरोसा अपनी हिम्मत पर",
+   "ज़रा तुम करके तो देखो",
+   "ये सारा रास्ता ख़ुद ही",
+   "सिमट कर सामने होगा"
+  ],
+  "subtitle": "Trust your own courage and the path will pave itself.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-b829029d",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "ज़िंदगी की सीख:",
+  "lines": [
+   "रुकी जो सांस है उसको",
+   "रवानी फिर से देनी है",
+   "हमें अपनी कहानी को",
+   "ज़ुबानी फिर से देनी है"
+  ],
+  "subtitle": "Bring flow back to your life and narrate your own success story.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-b80003ce",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "स्वाभिमान:",
+  "lines": [
+   "शराफ़त का जो ज़ेवर है",
+   "उसे तुम कम न होने दो",
+   "किसी के सामने अपना",
+   "सर तुम ख़म न होने दो"
+  ],
+  "subtitle": "Keep your integrity intact and never bow before others.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-59a99c2a",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "कोशिश:",
+  "lines": [
+   "गिरे जो राह में तो फिर",
+   "संभलना लाज़मी सा है",
+   "चमकने के लिए थोड़ा",
+   "सा जलना लाज़मी सा है"
+  ],
+  "subtitle": "It is necessary to recover after a fall and burn bright to shine.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-a8cab9d2",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "वक़्त का मोल:",
+  "lines": [
+   "घड़ी की सुइयाँ तुमको",
+   "निरंतर टोकती होंगी",
+   "मक़ाम-ए-ख़ास पाने से",
+   "तुम्हें क्या रोकती होंगी"
+  ],
+  "subtitle": "Time keeps ticking; let nothing stop you from reaching your peak.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-6802be43",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "भीतर की शक्ति:",
+  "lines": [
+   "समंदर की तरह अपनी",
+   "गहराई सँभालो तुम",
+   "लबों पे चुप रहे लेकिन",
+   "तवानाई सँभालो तुम"
+  ],
+  "subtitle": "Maintain your depth like an ocean and keep your inner power.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-1a197f3a",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "आगे बढ़ो:",
+  "lines": [
+   "हदों को तोड़ कर अपनी",
+   "नया सूरज उगाना है",
+   "ज़माने की रिवायत से",
+   "बहुत आगे निकलना है"
+  ],
+  "subtitle": "Break your limits to rise like a new sun and move ahead of tradition.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-d32b9160",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "मेहनत की जीत:",
+  "lines": [
+   "मशक़्क़त के पसीने से",
+   "जो अपनी रूह सींचेगा",
+   "वही इक दिन ज़मीं से",
+   "कामयाबी अपनी खींचेगा"
+  ],
+  "subtitle": "One who waters their soul with hard work will reap success from the earth.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-bd8b0406",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "तूफ़ान और हौसला:",
+  "lines": [
+   "जो डर जाए लहर से वो",
+   "कहाँ साहिल को पाएगा",
+   "जो तूफ़ानों से टकराए",
+   "वही मंज़िल को पाएगा"
+  ],
+  "subtitle": "Only those who face the storms will reach the shore and their goal.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-385d9a70",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "धैर्य का फल:",
+  "lines": [
+   "सब्र का दामन थामे जो",
+   "मुसाफ़िर चलता रहता है",
+   "सितारा बन के अपनी ही",
+   "डगर पर जलता रहता है"
+  ],
+  "subtitle": "A traveler who holds onto patience shines like a star on their path.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-9804c7bc",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "बुलंद नज़र:",
+  "lines": [
+   "नज़र ऊँची रखो अपनी",
+   "तो बादल बौने लगते हैं",
+   "अगर हिम्मत बड़ी हो तो",
+   "ये पर्वत बौने लगते हैं"
+  ],
+  "subtitle": "If your vision and courage are high, clouds and mountains look small.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-5ad6ed0e",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "ख़ुद्दारी:",
+  "lines": [
+   "किसी की मेहरबानी पर",
+   "कभी जीना नहीं सीखा",
+   "हमने ख़ैरात का प्याला",
+   "कभी पीना नहीं सीखा"
+  ],
+  "subtitle": "Learn to live with dignity and never depend on the charity of others.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "ai-hi-shayari-bd478987",
+  "lang": "hi",
+  "theme": "shayari",
+  "hook": "शान्त इरादा:",
+  "lines": [
+   "शोर करती है जो दुनिया",
+   "उसे करने दो तुम अपना",
+   "इरादों की खामोशी से",
+   "सज़ा लो अपना हर सपना"
+  ],
+  "subtitle": "Let the world make noise; fulfill your dreams with quiet resolve.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#Shayari",
+   "#MotivationalShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-11-29"
+ },
+ {
   "_meta": true,
-  "updated": "2026-11-29T06:50:17+00:00"
+  "updated": "2026-11-29T10:00:21+00:00"
  }
 ]
