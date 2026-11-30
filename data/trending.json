@@ -435,5 +435,62 @@
    },
    "news_hook": "अंतरिक्ष से पिता ने देखा बच्चे का जन्म:"
   }
+ ],
+ "2026-11-30": [
+  {
+   "id": "antarnaad-hi-life-10",
+   "lang": "hi",
+   "theme": "life",
+   "hook": "सोचिए ज़रा:",
+   "lines": [
+    "अंधेरा कितना भी हो,",
+    "एक दीया काफ़ी है।"
+   ],
+   "subtitle": "However deep the dark, one lamp is enough.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "uplifting",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Cheers, chants, and a charged atmosphere as lamp is lit at Thiruparankundram - The News Minute",
+    "source": "The News Minute",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVV1Wk82a2N5VWRzYUkwYVpLWnF3YzZTLXNlT0E1ZGFWSlA2ODNMMzJ5S0szdjBMTU5laWk5bmltaTJpNzRKbkNfaEZabzhqeVNZbWh0cEpZZUxXdFpHWWE2NzJKREl6Qy1JU0xLVWkwOVY4dUJTc29zMHpSSE4xSElUb1Y2S2hxUnpCbktReHVkVGk4ZVdMMThJeEwyNjIzampzdW80RTB6ZzhTNmZTMkRvUFd0UQ?oc=5"
+   },
+   "news_hook": "तिरुपरनकुंद्रम में दीप जलाया गया:"
+  },
+  {
+   "id": "ai-hi-work-12aecf79",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "काम की बात:",
+   "lines": [
+    "शुरुआत तो सब करते हैं,",
+    "पर जीतता वही है,",
+    "जो काम को आख़िरी,",
+    "मुकाम तक पहुँचाता है।"
+   ],
+   "subtitle": "Everyone starts, but only the one who takes the work to the final finish line wins.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "calm",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Maximum distance covered in underwater swimming in a single breath by a kid - India Book of Records",
+    "source": "India Book of Records",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWdaVEZsOTE4TFB6ZzdsWTc3dEVhS243UzZnR3VqVVhRdWJwcThNQnFVZ3A4c1pzSXlrZndkVDNfUl9TNThEcDVNWkhKVVBBT05nMXVZcU5oNURXWkl6dVpBeFI0TlJJdVF5UXV4eGFBRXFBaHBmWnMzTVE0T2I2ckVEU3NIYllnSTNvZTdUaV9KcVFhU1E5T0dHT0ExTjMtRXo0elIyRFB1Zw?oc=5"
+   },
+   "news_hook": "बच्चे ने बनाया अंडरवाटर स्विमिंग रिकॉर्ड:"
+  }
  ]
 }
