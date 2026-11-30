@@ -3346,7 +3346,315 @@
   "added": "2026-11-29"
  },
  {
+  "id": "ai-hi-life-7e8ea251",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "आज का विचार:",
+  "lines": [
+   "अपनी क्षमता पहचानो,",
+   "तुम कल के सितारे हो,",
+   "बस मेहनत का साथ रखो।"
+  ],
+  "subtitle": "Recognize your potential; you are the star of tomorrow; just stay committed to hard work.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-379da25d",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "धैर्य का फल:",
+  "lines": [
+   "वक़्त को थोड़ा वक़्त दें,",
+   "हर मुश्किल हल होगी,",
+   "सब्र ही असली ताकत है।"
+  ],
+  "subtitle": "Give time some time; every problem will be solved; patience is the true strength.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-50d45e03",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "नई उम्मीद:",
+  "lines": [
+   "अंधेरा टिकता नहीं,",
+   "नया सवेरा आएगा,",
+   "दीप विश्वास का जलाओ।"
+  ],
+  "subtitle": "Darkness never lasts; a new dawn will arrive; light the lamp of faith.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-0c14cac2",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "मन की शांति:",
+  "lines": [
+   "शोर बाहर होने दें,",
+   "भीतर शांति रखें,",
+   "हल स्वयं मिल जाएगा।"
+  ],
+  "subtitle": "Let the noise be outside; keep peace within; the solution will find itself.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-001bb480",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "शुक्रगुज़ार रहें:",
+  "lines": [
+   "जो है उसे सराहें,",
+   "खुशियाँ बढ़ जाएंगी,",
+   "आभार ही सच्चा सुख है।"
+  ],
+  "subtitle": "Appreciate what you have; happiness will multiply; gratitude is the real joy.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-8453ebac",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "नेक काम:",
+  "lines": [
+   "हाथ मदद का बढ़ाएं,",
+   "दिल को सुकून मिलेगा,",
+   "भलाई कभी व्यर्थ नहीं।"
+  ],
+  "subtitle": "Extend a helping hand; your heart will find peace; goodness is never wasted.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "rising",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-0eeadabe",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "आगे बढ़ें:",
+  "lines": [
+   "बाधाएं तो आएंगी,",
+   "तुम राह मत बदलना,",
+   "मंज़िल करीब ही है।"
+  ],
+  "subtitle": "Obstacles will surely come; do not change your path; the destination is nearby.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "uplifting",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-8d5f34b8",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "हर पल सीखें:",
+  "lines": [
+   "जीवन एक पाठशाला है,",
+   "रोज़ नया पाठ पढ़ें,",
+   "सीखना ही विकास है।"
+  ],
+  "subtitle": "Life is a school; read a new lesson every day; learning is growth.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-c1c729a8",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "सादगी का सुख:",
+  "lines": [
+   "दिखावा कम कीजिए,",
+   "सादगी में जिएं,",
+   "मन हल्का रहेगा।"
+  ],
+  "subtitle": "Reduce the show-off; live with simplicity; your mind will remain light.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-6912823a",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "खुद पर यकीन:",
+  "lines": [
+   "दुनिया क्या कहेगी,",
+   "ये सोचना छोड़ दें,",
+   "लक्ष्य पर नज़र रखें।"
+  ],
+  "subtitle": "Stop worrying about what the world will say; keep your eyes on the goal.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-e50599b5",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "वक़्त का पहिया:",
+  "lines": [
+   "घड़ी की सुई चलेगी,",
+   "तुम्हारा दौर आएगा,",
+   "बस कर्म करते रहें।"
+  ],
+  "subtitle": "The clock hands will keep moving; your era will come; just keep performing your duties.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-80f7a382",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "मजबूत बनें:",
+  "lines": [
+   "आंधियां रोक न पाएंगी,",
+   "अगर इरादे अटल हों,",
+   "सपनों को उड़ान दें।"
+  ],
+  "subtitle": "Storms won't be able to stop you if your intentions are firm; let your dreams take flight.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "uplifting",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-e41a9df7",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "शांत रहिए:",
+  "lines": [
+   "गुस्सा धूल जैसा है,",
+   "इसे बैठने दें,",
+   "रास्ता साफ़ दिखेगा।"
+  ],
+  "subtitle": "Anger is like dust; let it settle down; the path will become clear.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "rising",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "id": "ai-hi-life-ddeecf6f",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "छोटी सी बात:",
+  "lines": [
+   "एक मीठा शब्द,",
+   "दिन बना सकता है,",
+   "वाणी में शहद घोलें।"
+  ],
+  "subtitle": "One sweet word can make a whole day; add sweetness to your speech.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#Suvichar",
+   "#HindiQuotes",
+   "#Motivation"
+  ],
+  "added": "2026-11-30"
+ },
+ {
   "_meta": true,
-  "updated": "2026-11-30T00:30:17+00:00"
+  "updated": "2026-11-30T03:40:16+00:00"
  }
 ]
