@@ -492,5 +492,63 @@
    },
    "news_hook": "बच्चे ने बनाया अंडरवाटर स्विमिंग रिकॉर्ड:"
   }
+ ],
+ "2026-12-01": [
+  {
+   "id": "ai-en-work-9f6f7ad6",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Never forget:",
+   "lines": [
+    "Learn one new thing.",
+    "Every single day.",
+    "Growth never stops."
+   ],
+   "subtitle": "हर दिन एक नई बात सीखें, प्रगति कभी नहीं रुकती।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Watch The Moon Sweep Past Jupiter, Regulus And Mars This Week - Forbes",
+    "source": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ3lxWHcxNlFtNWxjOFlqdDF3Wlk5YkFqb2VYWVZpM0JQNVNvRUd4VzktaHVtYzBkbjRmTHB1SHBMYmtJM0RscjZEZ0NXVHRiX2FOYm5mU0MwOW1KWThvYy10dUg3QWpSQ1E5cXp5Z01OR0hROGQ1ODJHeHBBeFFfMjdYa0JTSnM5MVNWNlFJLTgySlM3MFh5N2VvbTRHS1dfZThVQXpBcXRGc1JGZEVOeTZqU25NS0lGcFE?oc=5"
+   },
+   "news_hook": "Watch The Moon Sweep Past Jupiter:"
+  },
+  {
+   "id": "ai-en-work-997f7994",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Keep in mind:",
+   "lines": [
+    "Start with energy.",
+    "End with pride.",
+    "Close every chapter."
+   ],
+   "subtitle": "ऊर्जा के साथ शुरू करें और गर्व के साथ समाप्त करें।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "uplifting",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Beaver Moon 2026: Year's Biggest Supermoon Illuminates Night Sky Across the World | Vantage Shots - Firstpost",
+    "source": "Firstpost",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXNsano4UkNkcWc3SFJZaUw5YTJDR25GSk41cGxsc2hFOUk0MHZKQjlTSTZTNTFabjN1ZWx5cmpZcm1nQm03dE9WeGdRbnhsQjVNR0RNY1BIcDN1RHhGaHBEZ21WYkV1c1JqbTZNLWhRbkZET1NiM1lNNm43RTJRS1FlLUwzZ3dXejB5R1QxYTNwM3lsVkRnWFFaeHRvcjhPd3JMbUxLdVRuc3ZqeWxGbHlkOUstWnRWTzVIbmwtd2d5S3c1MHlTWG43aXBvRzVEOTdsLdIB2gFBVV95cUxOQW0wMGJyRTBHWlB2enlwTGpnMmZWd2JWcFN6SlZ4aGpXdE85akMtZFdiZXBHUUhVMldmRC0wN20zZFdNVS1xd1dzTDFxTlJVMTZaS3RHMXBIVm1zUWE1WklNczk4Y0JRODVLaU9BLWtkUmlrZ0d3NWpacEE5d0lORlc2R29EWTk4NHpmNnpmdDFGNnhMRWZLNEJKRV9lOFVlRGI4N0FIMEsyZHZtSk05NXVENFIxWENRR1JNdTNRXzN2Ql90YjJoLXEyYzVHY2tFM2tjUG1LS0ktUQ?oc=5"
+   },
+   "news_hook": "Beaver Moon 2026 Illuminates Sky:"
+  }
  ]
 }
