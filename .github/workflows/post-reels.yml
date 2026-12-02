@@ -174,7 +174,7 @@ jobs:
     needs: check
     if: ${{ always() && ((github.event_name == 'workflow_dispatch' && inputs.mark_posted == '' && inputs.refill == '' && inputs.long == '') || needs.check.outputs.slot != '') }}
     concurrency:
-      group: antarnaad-post
+      group: antarnaad-post-${{ github.event_name }}-${{ inputs.slot }}   # manual posts of different slots never cancel each other
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
