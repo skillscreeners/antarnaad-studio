@@ -542,5 +542,94 @@
     "mood": "calm"
    }
   }
+ },
+ "2026-12-02": {
+  "name": "RIP Warren Buffett (1930–2026)",
+  "slots": {
+   "2": {
+    "author": "वॉरेन बफ़े",
+    "author_en": "Warren Buffett",
+    "topic_tags": [
+     "#WarrenBuffett",
+     "#RIPWarrenBuffett",
+     "#Investing"
+    ],
+    "theme": "life",
+    "id": "buffett-shade-en",
+    "lang": "en",
+    "hook": "Remembering Warren Buffett:",
+    "lines": [
+     "Someone is sitting in the shade today",
+     "because someone planted a tree",
+     "a long time ago."
+    ],
+    "subtitle": "आज कोई छाँव में बैठा है, क्योंकि बहुत पहले किसी ने पेड़ लगाया था।",
+    "source": "Warren Buffett (widely quoted saying)",
+    "mood": "gentle"
+   },
+   "3": {
+    "author": "वॉरेन बफ़े",
+    "author_en": "Warren Buffett",
+    "topic_tags": [
+     "#WarrenBuffett",
+     "#RIPWarrenBuffett",
+     "#Investing"
+    ],
+    "theme": "life",
+    "id": "buffett-reputation-hi",
+    "lang": "hi",
+    "hook": "वॉरेन बफ़े को श्रद्धांजलि:",
+    "lines": [
+     "साख बनाने में बीस साल लगते हैं,",
+     "और उसे गँवाने में पाँच मिनट।",
+     "यह याद रखोगे,",
+     "तो काम अलग ढंग से करोगे।"
+    ],
+    "subtitle": "It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently.",
+    "source": "Warren Buffett (widely quoted)",
+    "mood": "calm"
+   },
+   "5": {
+    "author": "वॉरेन बफ़े",
+    "author_en": "Warren Buffett",
+    "topic_tags": [
+     "#WarrenBuffett",
+     "#RIPWarrenBuffett",
+     "#Investing"
+    ],
+    "theme": "life",
+    "id": "buffett-yourself-hi",
+    "lang": "hi",
+    "hook": "वॉरेन बफ़े की सबसे बड़ी सीख:",
+    "lines": [
+     "सबसे अच्छा निवेश",
+     "जो आप कर सकते हैं,",
+     "वह है ख़ुद में निवेश।"
+    ],
+    "subtitle": "The most important investment you can make is in yourself.",
+    "source": "Warren Buffett (interviews)",
+    "mood": "uplifting"
+   },
+   "6": {
+    "author": "वॉरेन बफ़े",
+    "author_en": "Warren Buffett",
+    "topic_tags": [
+     "#WarrenBuffett",
+     "#RIPWarrenBuffett",
+     "#Investing"
+    ],
+    "theme": "life",
+    "id": "buffett-value-en",
+    "lang": "en",
+    "hook": "Warren Buffett's timeless lesson:",
+    "lines": [
+     "Price is what you pay.",
+     "Value is what you get."
+    ],
+    "subtitle": "क़ीमत वह है जो आप चुकाते हैं, मूल्य वह है जो आपको मिलता है।",
+    "source": "Berkshire Hathaway shareholder letter, 2008",
+    "mood": "calm"
+   }
+  }
  }
 }

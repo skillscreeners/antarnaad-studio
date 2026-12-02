@@ -4,6 +4,11 @@
  "disclosure": "As an Amazon Associate, Antarnaad earns from qualifying purchases.",
  "rules": [
   {
+   "author": "Buffett",
+   "label": "The Essays of Warren Buffett – book",
+   "query": "The Essays of Warren Buffett book"
+  },
+  {
    "author": "Kabir",
    "label": "कबीर के दोहे (अर्थ सहित) – किताब",
    "query": "Kabir ke dohe arth sahit book"
