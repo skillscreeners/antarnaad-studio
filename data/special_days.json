@@ -629,6 +629,95 @@
     "subtitle": "क़ीमत वह है जो आप चुकाते हैं, मूल्य वह है जो आपको मिलता है।",
     "source": "Berkshire Hathaway shareholder letter, 2008",
     "mood": "calm"
+   },
+   "7": {
+    "author": "वॉरेन बफ़े",
+    "author_en": "Warren Buffett",
+    "topic_tags": [
+     "#WarrenBuffett",
+     "#StockMarket",
+     "#Investing"
+    ],
+    "theme": "life",
+    "note": "Quote shared in tribute and for learning only; this is not investment advice.",
+    "id": "buffett-fearful-hi",
+    "lang": "hi",
+    "hook": "शेयर बाज़ार पर वॉरेन बफ़े:",
+    "lines": [
+     "जब दूसरे लालची हों,",
+     "तब डरो।",
+     "और जब दूसरे डरे हुए हों,",
+     "तब लालची बनो।"
+    ],
+    "subtitle": "Be fearful when others are greedy, and greedy when others are fearful.",
+    "source": "Berkshire Hathaway letter, 1986; New York Times, 2008",
+    "mood": "calm"
+   },
+   "8": {
+    "author": "वॉरेन बफ़े",
+    "author_en": "Warren Buffett",
+    "topic_tags": [
+     "#WarrenBuffett",
+     "#StockMarket",
+     "#Investing"
+    ],
+    "theme": "life",
+    "note": "Quote shared in tribute and for learning only; this is not investment advice.",
+    "id": "buffett-tenyears-en",
+    "lang": "en",
+    "hook": "Warren Buffett on the stock market:",
+    "lines": [
+     "If you aren't willing to own a stock",
+     "for ten years,",
+     "don't even think about owning it",
+     "for ten minutes."
+    ],
+    "subtitle": "अगर किसी शेयर को दस साल रखने को तैयार नहीं, तो उसे दस मिनट रखने की भी मत सोचो।",
+    "source": "Berkshire Hathaway shareholder letter, 1996",
+    "mood": "rising"
+   },
+   "9": {
+    "author": "वॉरेन बफ़े",
+    "author_en": "Warren Buffett",
+    "topic_tags": [
+     "#WarrenBuffett",
+     "#StockMarket",
+     "#Investing"
+    ],
+    "theme": "life",
+    "note": "Quote shared in tribute and for learning only; this is not investment advice.",
+    "id": "buffett-risk-hi",
+    "lang": "hi",
+    "hook": "निवेश पर वॉरेन बफ़े:",
+    "lines": [
+     "जोखिम तब होता है",
+     "जब आपको पता ही न हो",
+     "कि आप क्या कर रहे हैं।"
+    ],
+    "subtitle": "Risk comes from not knowing what you're doing.",
+    "source": "Warren Buffett (widely quoted)",
+    "mood": "gentle"
+   },
+   "10": {
+    "author": "वॉरेन बफ़े",
+    "author_en": "Warren Buffett",
+    "topic_tags": [
+     "#WarrenBuffett",
+     "#StockMarket",
+     "#Investing"
+    ],
+    "theme": "life",
+    "note": "Quote shared in tribute and for learning only; this is not investment advice.",
+    "id": "buffett-forever-en",
+    "lang": "en",
+    "hook": "Warren Buffett's investing rule:",
+    "lines": [
+     "Our favorite holding period",
+     "is forever."
+    ],
+    "subtitle": "हमारी पसंदीदा होल्डिंग अवधि है — हमेशा के लिए।",
+    "source": "Berkshire Hathaway shareholder letter, 1988",
+    "mood": "uplifting"
    }
   }
  }

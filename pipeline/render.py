@@ -861,7 +861,8 @@ def metadata(q, date):
     story = latest_story(lang)
     story_line = (("▶ आज की पूरी कहानी देखें: " if lang == "hi" else "▶ Watch today's full story: ") +
                   f"{story['title']} https://youtu.be/{story['video']}\n\n") if story else ""
-    yt_desc = (story_line + news + f"“{quote}” — {q['author_en']}, {q['source']}\n\n" + (other + "\n\n" if other else "") +
+    note = (q["note"] + "\n\n") if q.get("note") else ""
+    yt_desc = (story_line + news + note + f"“{quote}” — {q['author_en']}, {q['source']}\n\n" + (other + "\n\n" if other else "") +
                (aff + "\n\n" if aff else "") +
                f"{ask}\nSubscribe to Antarnaad for daily motivation in English & Hindi.\n\n" + " ".join(yt_tags))
     ig_caption = (("क्या आप सहमत हैं?\n\n" if lang == "hi" else "Do you agree with this?\n\n") +
