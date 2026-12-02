@@ -550,5 +550,35 @@
    },
    "news_hook": "Beaver Moon 2026 Illuminates Sky:"
   }
+ ],
+ "2026-12-02": [
+  {
+   "id": "ai-en-work-8c3d4e4a",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Start now:",
+   "lines": [
+    "Sharpen your tools.",
+    "Practice makes power.",
+    "Build your future."
+   ],
+   "subtitle": "अपने कौशल को सुधारें और अपना भविष्य बनाएं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Vaz Becomes Youngest-Ever World Junior Champion At 15 As India Sweeps Titles - Chess.com",
+    "source": "Chess.com",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWkxnNjdOaHlTZTRBdHJTcVh0eXVmWmMxQmxrSFR3Y2Ffb3phYzRueHNqUFM4WklWQnk2Z2lmMUVHUW55WHFfVWhCbTdMdFpuSko4cWp4Y09MbU9GQ0JPWHlCQWtxWDgyOWZMcEFIX0FkWFZtTkJlSXFvazRSRXVaNjZvUHZ1Z1VwS0Nz?oc=5"
+   },
+   "news_hook": "Vaz becomes youngest-ever World Junior Champion:"
+  }
  ]
 }
