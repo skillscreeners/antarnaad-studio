@@ -580,5 +580,35 @@
    },
    "news_hook": "Vaz becomes youngest-ever World Junior Champion:"
   }
+ ],
+ "2026-12-03": [
+  {
+   "id": "ai-en-work-8c3d4e4a",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Start now:",
+   "lines": [
+    "Sharpen your tools.",
+    "Practice makes power.",
+    "Build your future."
+   ],
+   "subtitle": "अपने कौशल को सुधारें और अपना भविष्य बनाएं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Fossil skull from India identified as new species of ancient side-necked turtle - Phys.org",
+    "source": "Phys.org",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LV1VlelNxRWdnMTRUX1pSZm9VUm04b3Vaamhka0hXMGt0Q0doX3dneHlOQXpMejVSNlBxeWN2VnhfMGt2OEF4X1pVLVktWW1kVjdvMEoxdGt2c1JVcmZlWUI2NnZHQlotdUR1NmhMY211d2hJWWRSRg?oc=5"
+   },
+   "news_hook": "Fossil skull identified as new species:"
+  }
  ]
 }
