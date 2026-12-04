@@ -76,7 +76,7 @@ def expected_scores(quotes):
             exp[q["id"]] = max(a, mean) * EXPLORE_BONUS
     return exp
 
-MAX_PER_AUTHOR_DAY = 2   # Antarnaad originals are many short lines: allowed 4 a day
+MAX_PER_AUTHOR_DAY = 1   # 6 reels a day: one per famous author for variety (Antarnaad originals: MAX_ORIGINALS_DAY)
 MAX_ORIGINALS_DAY = 4
 
 def used_ids():

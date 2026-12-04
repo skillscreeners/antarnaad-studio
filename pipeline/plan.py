@@ -38,6 +38,9 @@ WORK_SLOTS = {2, 3}   # weekdays 08:40 (English) and 10:10 (Hindi): work motivat
 SHAYARI_SLOTS = {5}      # 13:10 (Hindi): motivational shayari
 ATTITUDE_SLOTS = {7}     # 16:10 (Hindi): attitude shayari
 LOVE_SLOTS = {9}         # 19:10 (Hindi): clean romantic shayari (classic Ghalib/Mir + originals)
+# Owner chose 6 reels a day (from 4 Dec 2026): fewer, stronger posts. Slots 3, 5, 6, 8 are paused.
+ACTIVE_SLOTS = [1, 2, 4, 7, 9, 10]   # 07:10 Hindi famous, 08:40 English famous, 11:40 story teaser,
+                                     # 16:10 attitude shayari, 19:10 love shayari, 20:40 English famous
 
 def slot_pool(date, slot):
     """(language, theme) pool a slot draws from."""
@@ -126,7 +129,7 @@ def quote_for_uncached(date, slot):
         pick = None
         if os.environ.get("ANTARNAAD_FEEDBACK", "1") == "1":
             import feedback
-            earlier = [quote_for(date, s) for s in SLOTS if s < slot]   # same-day picks, even if history is behind
+            earlier = [quote_for(date, s) for s in ACTIVE_SLOTS if s < slot]   # same-day picks, even if history is behind
             today = {h["id"] for h in feedback.history() if h["date"] == date.isoformat()} | {e["id"] for e in earlier}
             pick = feedback.pick(pool, date, slot, used_today=today, authors_today=[e.get("author_en") for e in earlier])
         q = dict(pick or _nth(pool, _uses_before(date, slot, key), f"{key[0]}-{key[1]}"))
@@ -143,7 +146,7 @@ def post_time(date, slot):
 def slot_now(now=None, window_min=75):
     """Which slot is due right now (IST), allowing for GitHub's cron delays."""
     now = now or dt.datetime.now(IST)
-    for slot in SLOTS:
+    for slot in ACTIVE_SLOTS:
         hh, mm = map(int, post_time(now.date(), slot).split(":"))
         start = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
         if dt.timedelta(minutes=0) <= now - start <= dt.timedelta(minutes=window_min):
