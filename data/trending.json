@@ -610,5 +610,63 @@
    },
    "news_hook": "Fossil skull identified as new species:"
   }
+ ],
+ "2026-12-04": [
+  {
+   "id": "neeraj-keepworking",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Neeraj Chopra to young athletes:",
+   "lines": [
+    "Whatever facility you have,",
+    "just keep working.",
+    "There will be a time",
+    "when you will win."
+   ],
+   "subtitle": "जो सुविधा है उसी में मेहनत करते रहो, एक दिन जीत ज़रूर होगी।",
+   "author": "Neeraj Chopra",
+   "author_en": "Neeraj Chopra",
+   "source": "Lokmat Times, 17 Aug 2024",
+   "topic_tags": [
+    "#NeerajChopra",
+    "#KeepGoing",
+    "#InTheNews"
+   ],
+   "mood": "uplifting",
+   "news": {
+    "title": "World Boxing Cup Finals 2026: Jyoti Gulia, Poonam Poonia win silvers as India finish with 12 medals - full list - Olympics",
+    "source": "Olympics",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWdvQzhWREE2M0ExZmd6UkR1MXV1bm9hbVYxWW5NLVpQOExudkN1aFdzWGNXNENTWFhMWFdDUGh6YmFFakM3S3hRQk5aV3Z2bVdOcUtORXNxSEpnV1MtU1NmM3pXV2VSaGF6cUREX1FoMlRfV3gtcDcxWWlMREdwcnlRdDlJSU55cHg2eFpJbw?oc=5"
+   },
+   "news_hook": "India finish with 12 World Boxing medals:"
+  },
+  {
+   "id": "ai-en-work-7e0175a9",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Remember this:",
+   "lines": [
+    "Hand in hand.",
+    "We go further.",
+    "Stronger together."
+   ],
+   "subtitle": "हम मिलकर और आगे बढ़ सकते हैं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "calm",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Over 31,000 visitors attend Day 1 of Hornbill Festival - Nagaland Post",
+    "source": "Nagaland Post",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZjczdzNrOUUxeXdMUHJjc1FYSmw2Z29ISW15bnd1Z2pwOFdpN2kwSEpMcUlTTmYtMTNtNmJoN2plVWhZVzhKVlo0amFXRXVVclhGSlJMcVo5MmxEdWNzZmVaaFVBQW9vOV9fZENORnh0MU1CR0NmZzRyS205Q3VGaEMzMXVNQQ?oc=5"
+   },
+   "news_hook": "31,000 attend Day 1 of Hornbill Festival:"
+  }
  ]
 }
