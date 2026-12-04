@@ -821,7 +821,9 @@ def metadata(q, date):
     slot_time = plan.post_time(day, q["slot"])
     quote = " ".join(q["lines"])
     lang = q["lang"]
-    broad = SHAYARI if q.get("theme") == "shayari" else (WORK if q.get("theme") == "work" else BROAD)[lang]
+    broad = {"shayari": SHAYARI, "love": ["#LoveShayari", "#RomanticShayari", "#HindiShayari"],
+             "attitude": ["#AttitudeShayari", "#Attitude", "#HindiShayari"]}.get(q.get("theme")) or \
+        (WORK if q.get("theme") == "work" else BROAD)[lang]
     yt_tags = [BRAND[0]] + broad[:2] + q["topic_tags"][:1]
     ig_tags = BRAND + broad + q["topic_tags"]
     # Titles lead with the words themselves (what viewers react to), then a searchable name
@@ -842,8 +844,9 @@ def metadata(q, date):
     original = q["author_en"] == "Antarnaad"
     if lang == "hi":
         who = "Hindi Suvichar" if original else ("Kabir Ke Dohe" if "Kabir" in q["author_en"] else f"{q['author_en']} Suvichar")
-        if q.get("theme") == "shayari":
-            who = "Motivational Shayari" if original else f"{q['author_en']} Shayari"
+        if q.get("theme") in ("shayari", "love", "attitude"):
+            kind = {"shayari": "Motivational", "love": "Love", "attitude": "Attitude"}[q["theme"]]
+            who = f"{kind} Shayari" if original else f"{q['author_en']} {'Love ' if q['theme'] == 'love' else ''}Shayari"
         title = f"{head_fit()} | {who} #shorts"
         ask = "क्या आप सहमत हैं? कमेंट में बताइए 👇"
     else:

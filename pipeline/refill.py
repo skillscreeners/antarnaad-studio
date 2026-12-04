@@ -25,7 +25,25 @@ SHAYARI_PROMPT = (
     "similar short lead-in; 'subtitle' is a simple English meaning. Strictly no romance, love, heartbreak, wine, "
     "betrayal, death, religion or politics. Do NOT reuse or paraphrase any famous poet's lines (Ghalib, Iqbal, Faiz, "
     "Rahat Indori, Gulzar, Bashir Badr, Dushyant Kumar or anyone); every sher must be new. Avoid these existing ones: ")
-TOPICS = {"shayari": "motivational shayari",
+LOVE_PROMPT = (
+    "Create {n} ORIGINAL romantic Hindi-Urdu shayari for a family-friendly Indian YouTube Shorts channel: sweet, "
+    "witty, gently flirty and full of longing or admiration, the kind people send to someone they like (her smile, "
+    "waiting for a message, first glance, missing someone, a shy hello). Each is one sher (two misre) with rhythm and "
+    "rhyme, in Devanagari with natural Urdu words (use nukta). Split each misra into two short lines so 'lines' has "
+    "exactly 4 lines of at most 26 characters. 'hook' is a short lead-in like 'दिल की बात:' and 'subtitle' a simple English "
+    "meaning. Clean and respectful only: nothing sexual or about bodies beyond eyes, smile or voice, no obsession, "
+    "stalking, jealousy, heartbreak drama, wine, death, religion or politics. Never copy or paraphrase any poet "
+    "(Ghalib, Mir, Faiz, Gulzar, Rahat Indori, Jaun Elia, Bashir Badr or anyone); every sher must be new. "
+    "Avoid these existing ones: ")
+ATTITUDE_PROMPT = (
+    "Create {n} ORIGINAL 'attitude shayari' in Hindi-Urdu for an Indian YouTube Shorts channel: confident, bold, "
+    "self-respecting lines about walking your own path, not needing approval, quiet strength, rising after people "
+    "doubted you, keeping your word, owning your style. Punchy and quotable. Each is one sher with rhythm and rhyme, "
+    "in Devanagari with natural Urdu words (use nukta), split into exactly 4 lines of at most 26 characters. 'hook' is "
+    "a short lead-in like 'अपना अंदाज़:' and 'subtitle' a simple English meaning. No insults, threats, violence, "
+    "revenge, arrogance toward any group, romance, religion or politics. Never copy or paraphrase any poet or film "
+    "dialogue; every sher must be new. Avoid these existing ones: ")
+TOPICS = {"shayari": "motivational shayari", "love": "romantic shayari", "attitude": "attitude shayari",
           "life": "self-belief, patience, hope, calm mind, gratitude, kindness, resilience, learning, simple living, starting again",
           "work": "hard work, discipline, punctuality, focus, honesty at work, skill-building, finishing what you start, quality, teamwork"}
 
@@ -71,7 +89,9 @@ def ask_gemini(text):
                 time.sleep(5)
     raise RuntimeError(err)
 
-def valid(item, lang, seen):
+LOVE_OK = {"love", "romance", "प्यार", "इश्क", "मोहब्बत", "महबूब", "आशिक"}   # allowed in romantic shayari only
+
+def valid(item, lang, seen, theme="life"):
     try:
         lines = [l.strip() for l in item["lines"]]
         hook, sub = item["hook"].strip(), item["subtitle"].strip()
@@ -80,7 +100,8 @@ def valid(item, lang, seen):
     if not (2 <= len(lines) <= 4) or any(not (2 <= len(l) <= 34) for l in lines) or len(hook) > 40 or len(sub) > 120:
         return None
     text = " ".join(lines + [hook, sub]).lower()
-    if any(b in text for b in BLOCK) or '"' in " ".join(lines):
+    block = [b for b in BLOCK if not (theme == "love" and b in LOVE_OK)]
+    if any(b in text for b in block) or '"' in " ".join(lines):
         return None
     deva = all(re.search(r"[ऀ-ॿ]", l) for l in lines)
     if (lang == "hi") != deva or not re.search(r"[ऀ-ॿ]", sub if lang == "en" else hook):
@@ -104,22 +125,34 @@ def main(force=False, dry=False):
     used = feedback.used_ids()
     seen = {_norm("".join(q["lines"])) for q in quotes}
     added = 0
+    # famous names first: they get far more views than original lines
+    import famous
+    fam_unused = {l: sum(1 for q in quotes if q["lang"] == l and not q["id"].startswith(("ai-", "antarnaad-"))
+                         and feedback.base_id(q["id"]) not in {feedback.base_id(u) for u in used}) for l in ("hi", "en")}
+    print(f"refill: unused famous quotes {fam_unused}")
+    if force or fam_unused["en"] < 30 or fam_unused["hi"] < 20:
+        seen_norm = {famous._norm(" ".join(q["lines"] if q["lang"] == "en" else [q.get("subtitle", "")]))[:40] for q in quotes}
+        for q in famous.harvest(ask_gemini, seen_norm, date=now.date()):
+            gen.append(q); added += 1
+            if q["lang"] == "en":
+                print(f"  + famous: {q['author_en']}: {' / '.join(q['lines'])}  [{q['source']}]")
     for lang in ("hi", "en"):
-        for theme in (("life", "work", "shayari") if lang == "hi" else ("life", "work")):
+        for theme in (("life", "work", "shayari", "love", "attitude") if lang == "hi" else ("life", "work")):
             pool = [q for q in quotes if (q["lang"], q.get("theme", "life")) == (lang, theme)]
             unused = [q for q in pool if q["id"] not in used]
             if len(unused) >= LOW and not force:
                 continue
             try:
                 avoid = [" / ".join(q["lines"]) for q in pool]
-                items = ask_gemini(SHAYARI_PROMPT.format(n=BATCH) + " | ".join(avoid[-80:]) +
+                special = {"shayari": SHAYARI_PROMPT, "love": LOVE_PROMPT, "attitude": ATTITUDE_PROMPT}.get(theme)
+                items = ask_gemini(special.format(n=BATCH) + " | ".join(avoid[-80:]) +
                                    '. Return only JSON: [{"hook": "...", "lines": ["...", "...", "...", "..."], "subtitle": "..."}]'
-                                   if theme == "shayari" else prompt(lang, theme, avoid))
+                                   if special else prompt(lang, theme, avoid))
             except Exception as e:
                 print(f"::warning::refill {lang}/{theme} failed: {e}"); continue
-            moods = ["raga", "gentle", "calm"] if theme == "shayari" else ["uplifting", "calm", "rising", "gentle"] + (["raga"] if lang == "hi" else [])
+            moods = ["raga", "gentle", "calm"] if theme in ("shayari", "love", "attitude") else ["uplifting", "calm", "rising", "gentle"] + (["raga"] if lang == "hi" else [])
             for it in items if isinstance(items, list) else []:
-                v = valid(it, lang, seen)
+                v = valid(it, lang, seen, theme)
                 if not v:
                     continue
                 lines, hook, sub = v
@@ -127,7 +160,9 @@ def main(force=False, dry=False):
                 gen.append({"id": qid, "lang": lang, "theme": theme, "hook": hook, "lines": lines, "subtitle": sub,
                             "author": "अंतर्नाद" if lang == "hi" else "Antarnaad", "author_en": "Antarnaad",
                             "source": "Antarnaad original", "mood": moods[int(qid[-2:], 16) % len(moods)],
-                            "topic_tags": ["#Shayari", "#MotivationalShayari", "#HindiShayari"] if theme == "shayari" else
+                            "topic_tags": {"shayari": ["#Shayari", "#MotivationalShayari", "#HindiShayari"],
+                                           "love": ["#LoveShayari", "#RomanticShayari", "#HindiShayari"],
+                                           "attitude": ["#AttitudeShayari", "#Attitude", "#HindiShayari"]}[theme] if theme in ("shayari", "love", "attitude") else
                                           (["#Suvichar", "#HindiQuotes", "#Motivation"] if lang == "hi" else
                                            ["#MotivationalQuotes", "#DailyMotivation", "#Mindset"]) + (["#WorkEthic"] if theme == "work" else []),
                             "added": now.date().isoformat()})

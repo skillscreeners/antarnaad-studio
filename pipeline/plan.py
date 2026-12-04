@@ -35,13 +35,19 @@ def slot_langs(day_index):
 TEASER_SLOT = 4   # 11:40: trailer Short for the latest story video (pipeline/teaser_short.py), else a normal reel
 WORK_SLOTS = {2, 3}   # weekdays 08:40 (English) and 10:10 (Hindi): work motivation for the start of the day
 
-SHAYARI_SLOTS = {5, 9}   # 13:10 and 19:10 (Hindi): motivational shayari
+SHAYARI_SLOTS = {5}      # 13:10 (Hindi): motivational shayari
+ATTITUDE_SLOTS = {7}     # 16:10 (Hindi): attitude shayari
+LOVE_SLOTS = {9}         # 19:10 (Hindi): clean romantic shayari (classic Ghalib/Mir + originals)
 
 def slot_pool(date, slot):
     """(language, theme) pool a slot draws from."""
     lang = slot_langs(0)[slot]
     if slot in SHAYARI_SLOTS and lang == "hi":
         return lang, "shayari"
+    if slot in ATTITUDE_SLOTS and lang == "hi":
+        return lang, "attitude"
+    if slot in LOVE_SLOTS and lang == "hi":
+        return lang, "love"
     theme = "work" if (slot in WORK_SLOTS and date.weekday() < 5) else "life"
     return lang, theme
 
@@ -125,7 +131,7 @@ def quote_for_uncached(date, slot):
             pick = feedback.pick(pool, date, slot, used_today=today, authors_today=[e.get("author_en") for e in earlier])
         q = dict(pick or _nth(pool, _uses_before(date, slot, key), f"{key[0]}-{key[1]}"))
     pillar = q["special"] if q.get("special") else "Work Motivation" if q.get("theme") == "work" and slot in WORK_SLOTS \
-        else "Shayari" if q.get("theme") == "shayari" else PILLARS[slot]
+        else {"shayari": "Shayari", "love": "Love Shayari", "attitude": "Attitude Shayari"}.get(q.get("theme")) or PILLARS[slot]
     mood = q.get("mood") or MOODS[slot] if not (MOODS[slot] == "raga" and q["lang"] != "hi") else "gentle"
     q.update(slot=slot, pillar=pillar, mood=mood, scene=q.get("scene", SCENES[slot]), date=date.isoformat())
     return q

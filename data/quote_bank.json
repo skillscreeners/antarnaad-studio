@@ -4573,5 +4573,555 @@
    "#HindiShayari",
    "#Ghalib"
   ]
+ },
+ {
+  "id": "kabir-tinka",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "कबीर की सीख:",
+  "lines": [
+   "तिनका कबहुँ न निंदिये,",
+   "जो पाँवन तर होय।",
+   "कबहुँ उड़ि आँखिन परै,",
+   "पीर घनेरी होय॥"
+  ],
+  "subtitle": "Never despise even a straw beneath your feet; if it flies into your eye one day, it causes great pain.",
+  "author": "संत कबीर",
+  "author_en": "Sant Kabir",
+  "source": "Kabir ke Dohe",
+  "mood": "gentle",
+  "topic_tags": [
+   "#KabirKeDohe",
+   "#Kabir",
+   "#Dohe"
+  ]
+ },
+ {
+  "id": "kabir-chakki",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "कबीर कहते हैं:",
+  "lines": [
+   "चलती चक्की देख कर,",
+   "दिया कबीरा रोय।",
+   "दो पाटन के बीच में,",
+   "साबुत बचा न कोय॥"
+  ],
+  "subtitle": "Seeing the grinding mill, Kabir wept: between the two stones, nothing remains whole.",
+  "author": "संत कबीर",
+  "author_en": "Sant Kabir",
+  "source": "Kabir ke Dohe",
+  "mood": "calm",
+  "topic_tags": [
+   "#KabirKeDohe",
+   "#Kabir",
+   "#Dohe"
+  ]
+ },
+ {
+  "id": "rahim-bitha",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "रहीम कहते हैं:",
+  "lines": [
+   "रहिमन निज मन की बिथा,",
+   "मन ही राखो गोय।",
+   "सुनि अठिलैहैं लोग सब,",
+   "बाँटि न लैहैं कोय॥"
+  ],
+  "subtitle": "Keep your inner pain to yourself; people will listen and mock, but no one will share it.",
+  "author": "रहीम",
+  "author_en": "Abdul Rahim Khan-i-Khanan",
+  "source": "Rahim ke Dohe",
+  "mood": "calm",
+  "topic_tags": [
+   "#RahimKeDohe",
+   "#Rahim",
+   "#Dohe"
+  ]
+ },
+ {
+  "id": "gita-2-63",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "गीता का ज्ञान:",
+  "lines": [
+   "क्रोध से मोह होता है,",
+   "मोह से स्मृति भ्रम,",
+   "स्मृति भ्रम से बुद्धि नाश,",
+   "और बुद्धि नाश से पतन।"
+  ],
+  "subtitle": "From anger comes delusion, from delusion loss of memory, from that the ruin of reason, and with it one falls.",
+  "author": "भगवद्गीता 2.63",
+  "author_en": "Bhagavad Gita 2.63",
+  "source": "Bhagavad Gita",
+  "mood": "calm",
+  "topic_tags": [
+   "#BhagavadGita",
+   "#GitaGyan",
+   "#Krishna"
+  ]
+ },
+ {
+  "id": "gita-3-35",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "गीता का ज्ञान:",
+  "lines": [
+   "अपना कर्तव्य",
+   "अधूरा भी अच्छा,",
+   "दूसरे का पूरा भी",
+   "अच्छा नहीं।"
+  ],
+  "subtitle": "Better one's own duty, though imperfect, than another's duty well performed.",
+  "author": "भगवद्गीता 3.35",
+  "author_en": "Bhagavad Gita 3.35",
+  "source": "Bhagavad Gita",
+  "mood": "raga",
+  "topic_tags": [
+   "#BhagavadGita",
+   "#GitaGyan",
+   "#Krishna"
+  ]
+ },
+ {
+  "id": "vivek-oneidea",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "स्वामी विवेकानंद:",
+  "lines": [
+   "एक विचार लो,",
+   "उसे अपना जीवन बना लो,",
+   "उसी को सोचो, उसी के सपने देखो,",
+   "उसी को जियो।"
+  ],
+  "subtitle": "Take up one idea. Make that one idea your life; think of it, dream of it, live on that idea.",
+  "author": "स्वामी विवेकानंद",
+  "author_en": "Swami Vivekananda",
+  "source": "Raja Yoga",
+  "mood": "rising",
+  "topic_tags": [
+   "#Vivekananda",
+   "#Motivation",
+   "#Suvichar"
+  ]
+ },
+ {
+  "id": "kalam-sapne",
+  "lang": "hi",
+  "theme": "life",
+  "hook": "कलाम साहब कहते हैं:",
+  "lines": [
+   "सपने वो नहीं",
+   "जो हम सोते हुए देखते हैं,",
+   "सपने वो हैं",
+   "जो हमें सोने नहीं देते।"
+  ],
+  "subtitle": "Dreams are not what you see in sleep; they are what do not let you sleep.",
+  "author": "डॉ. ए. पी. जे. अब्दुल कलाम",
+  "author_en": "Dr. A. P. J. Abdul Kalam",
+  "source": "Widely quoted",
+  "mood": "rising",
+  "topic_tags": [
+   "#APJAbdulKalam",
+   "#Kalam",
+   "#Motivation"
+  ]
+ },
+ {
+  "id": "socrates-unexamined",
+  "lang": "en",
+  "theme": "life",
+  "hook": "Socrates said:",
+  "lines": [
+   "The unexamined life",
+   "is not worth living."
+  ],
+  "subtitle": "बिना आत्म-चिंतन का जीवन जीने योग्य नहीं।",
+  "author": "Socrates",
+  "author_en": "Socrates",
+  "source": "Plato, Apology 38a",
+  "mood": "calm",
+  "topic_tags": [
+   "#Socrates",
+   "#Philosophy",
+   "#Wisdom"
+  ]
+ },
+ {
+  "id": "nietzsche-why",
+  "lang": "en",
+  "theme": "life",
+  "hook": "Nietzsche said:",
+  "lines": [
+   "He who has a why to live",
+   "can bear almost any how."
+  ],
+  "subtitle": "जिसके पास जीने की वजह है, वह लगभग हर मुश्किल सह सकता है।",
+  "author": "Friedrich Nietzsche",
+  "author_en": "Friedrich Nietzsche",
+  "source": "Twilight of the Idols",
+  "mood": "rising",
+  "topic_tags": [
+   "#Nietzsche",
+   "#Philosophy",
+   "#DeepThoughts"
+  ]
+ },
+ {
+  "id": "nietzsche-stronger",
+  "lang": "en",
+  "theme": "life",
+  "hook": "Nietzsche wrote:",
+  "lines": [
+   "What does not kill me",
+   "makes me stronger."
+  ],
+  "subtitle": "जो मुझे तोड़ नहीं पाता, वह मुझे और मज़बूत बनाता है।",
+  "author": "Friedrich Nietzsche",
+  "author_en": "Friedrich Nietzsche",
+  "source": "Twilight of the Idols",
+  "mood": "rising",
+  "topic_tags": [
+   "#Nietzsche",
+   "#Philosophy",
+   "#Strength"
+  ]
+ },
+ {
+  "id": "einstein-imagination",
+  "lang": "en",
+  "theme": "life",
+  "hook": "Albert Einstein said:",
+  "lines": [
+   "Imagination is more",
+   "important than knowledge."
+  ],
+  "subtitle": "कल्पना ज्ञान से अधिक महत्वपूर्ण है।",
+  "author": "Albert Einstein",
+  "author_en": "Albert Einstein",
+  "source": "Saturday Evening Post interview, 1929",
+  "mood": "uplifting",
+  "topic_tags": [
+   "#Einstein",
+   "#Genius",
+   "#Quotes"
+  ]
+ },
+ {
+  "id": "einstein-value",
+  "lang": "en",
+  "theme": "life",
+  "hook": "Albert Einstein said:",
+  "lines": [
+   "Try not to become",
+   "a man of success,",
+   "but rather",
+   "a man of value."
+  ],
+  "subtitle": "सफल इंसान नहीं, मूल्यवान इंसान बनने की कोशिश करो।",
+  "author": "Albert Einstein",
+  "author_en": "Albert Einstein",
+  "source": "LIFE magazine, 1955",
+  "mood": "calm",
+  "topic_tags": [
+   "#Einstein",
+   "#Wisdom",
+   "#Quotes"
+  ]
+ },
+ {
+  "id": "aurelius-notright",
+  "lang": "en",
+  "theme": "life",
+  "hook": "Marcus Aurelius:",
+  "lines": [
+   "If it is not right,",
+   "do not do it.",
+   "If it is not true,",
+   "do not say it."
+  ],
+  "subtitle": "जो सही नहीं, वह मत करो; जो सच नहीं, वह मत कहो।",
+  "author": "Marcus Aurelius",
+  "author_en": "Marcus Aurelius",
+  "source": "Meditations 12.17",
+  "mood": "calm",
+  "topic_tags": [
+   "#MarcusAurelius",
+   "#Stoicism",
+   "#Meditations"
+  ]
+ },
+ {
+  "id": "shakespeare-loveall",
+  "lang": "en",
+  "theme": "life",
+  "hook": "Shakespeare wrote:",
+  "lines": [
+   "Love all,",
+   "trust a few,",
+   "do wrong to none."
+  ],
+  "subtitle": "सबसे प्रेम करो, भरोसा कुछ पर करो, बुरा किसी का मत करो।",
+  "author": "William Shakespeare",
+  "author_en": "William Shakespeare",
+  "source": "All's Well That Ends Well",
+  "mood": "gentle",
+  "topic_tags": [
+   "#Shakespeare",
+   "#LifeLessons",
+   "#Quotes"
+  ]
+ },
+ {
+  "id": "thoreau-confidently",
+  "lang": "en",
+  "theme": "life",
+  "hook": "Henry David Thoreau:",
+  "lines": [
+   "Go confidently",
+   "in the direction",
+   "of your dreams."
+  ],
+  "subtitle": "अपने सपनों की दिशा में आत्मविश्वास से बढ़ो।",
+  "author": "Henry David Thoreau",
+  "author_en": "Henry David Thoreau",
+  "source": "Walden",
+  "mood": "uplifting",
+  "topic_tags": [
+   "#Thoreau",
+   "#Dreams",
+   "#Quotes"
+  ]
+ },
+ {
+  "id": "ghalib-ishq-nikamma",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "ग़ालिब का अंदाज़:",
+  "lines": [
+   "इश्क़ ने 'ग़ालिब'",
+   "निकम्मा कर दिया,",
+   "वर्ना हम भी आदमी थे",
+   "काम के।"
+  ],
+  "subtitle": "Love has made Ghalib good for nothing; otherwise I too was a useful man.",
+  "author": "मिर्ज़ा ग़ालिब",
+  "author_en": "Mirza Ghalib",
+  "source": "Diwan-e-Ghalib",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari",
+   "#Ghalib"
+  ]
+ },
+ {
+  "id": "ghalib-raunaq",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "ग़ालिब का शेर:",
+  "lines": [
+   "उन के देखे से जो आ जाती है",
+   "मुँह पर रौनक़,",
+   "वो समझते हैं कि बीमार का",
+   "हाल अच्छा है।"
+  ],
+  "subtitle": "When she looks at me my face lights up, and she thinks the patient is doing well.",
+  "author": "मिर्ज़ा ग़ालिब",
+  "author_en": "Mirza Ghalib",
+  "source": "Diwan-e-Ghalib",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari",
+   "#Ghalib"
+  ]
+ },
+ {
+  "id": "ghalib-dil-e-nadaan",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "ग़ालिब का शेर:",
+  "lines": [
+   "दिल-ए-नादाँ",
+   "तुझे हुआ क्या है,",
+   "आख़िर इस दर्द की",
+   "दवा क्या है।"
+  ],
+  "subtitle": "O naive heart, what has happened to you? What, after all, is the cure for this pain?",
+  "author": "मिर्ज़ा ग़ालिब",
+  "author_en": "Mirza Ghalib",
+  "source": "Diwan-e-Ghalib",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari",
+   "#Ghalib"
+  ]
+ },
+ {
+  "id": "ghalib-hazaron",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "ग़ालिब का शेर:",
+  "lines": [
+   "हज़ारों ख़्वाहिशें ऐसी",
+   "कि हर ख़्वाहिश पे दम निकले,",
+   "बहुत निकले मिरे अरमान",
+   "लेकिन फिर भी कम निकले।"
+  ],
+  "subtitle": "A thousand desires, each worth dying for; many of my wishes came true, yet still too few.",
+  "author": "मिर्ज़ा ग़ालिब",
+  "author_en": "Mirza Ghalib",
+  "source": "Diwan-e-Ghalib",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari",
+   "#Ghalib"
+  ]
+ },
+ {
+  "id": "ghalib-andaz",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "ग़ालिब का एटीट्यूड:",
+  "lines": [
+   "हैं और भी दुनिया में",
+   "सुख़न-वर बहुत अच्छे,",
+   "कहते हैं कि 'ग़ालिब' का है",
+   "अंदाज़-ए-बयाँ और।"
+  ],
+  "subtitle": "There are many fine poets in the world, but they say Ghalib's way of saying it is something else.",
+  "author": "मिर्ज़ा ग़ालिब",
+  "author_en": "Mirza Ghalib",
+  "source": "Diwan-e-Ghalib",
+  "mood": "rising",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari",
+   "#Ghalib"
+  ]
+ },
+ {
+  "id": "mir-patta",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "मीर का शेर:",
+  "lines": [
+   "पत्ता पत्ता बूटा बूटा",
+   "हाल हमारा जाने है,",
+   "जाने न जाने गुल ही न जाने,",
+   "बाग़ तो सारा जाने है।"
+  ],
+  "subtitle": "Every leaf and every bush knows my state; only the flower does not know, though the whole garden does.",
+  "author": "मीर तक़ी मीर",
+  "author_en": "Mir Taqi Mir",
+  "source": "Kulliyat-e-Mir",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari",
+   "#Mir"
+  ]
+ },
+ {
+  "id": "mir-nazuki",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "मीर का शेर:",
+  "lines": [
+   "नाज़ुकी उस के लब की",
+   "क्या कहिए,",
+   "पंखुड़ी इक गुलाब की",
+   "सी है।"
+  ],
+  "subtitle": "What can I say of the delicacy of her lips? They are like a rose petal.",
+  "author": "मीर तक़ी मीर",
+  "author_en": "Mir Taqi Mir",
+  "source": "Kulliyat-e-Mir",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari",
+   "#Mir"
+  ]
+ },
+ {
+  "id": "mir-ibtida",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "मीर का अंदाज़:",
+  "lines": [
+   "इब्तिदा-ए-इश्क़ है",
+   "रोता है क्या,",
+   "आगे आगे देखिए",
+   "होता है क्या।"
+  ],
+  "subtitle": "This is only the beginning of love, why cry already? Wait and see what happens next.",
+  "author": "मीर तक़ी मीर",
+  "author_en": "Mir Taqi Mir",
+  "source": "Kulliyat-e-Mir",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari",
+   "#Mir"
+  ]
+ },
+ {
+  "id": "momin-paas",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "मोमिन का शेर:",
+  "lines": [
+   "तुम मेरे पास",
+   "होते हो गोया,",
+   "जब कोई दूसरा",
+   "नहीं होता।"
+  ],
+  "subtitle": "You are with me, as it were, when no one else is around.",
+  "author": "मोमिन ख़ाँ मोमिन",
+  "author_en": "Momin Khan Momin",
+  "source": "Diwan-e-Momin",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari",
+   "#Momin"
+  ]
+ },
+ {
+  "id": "dagh-khat",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "दाग़ का शेर:",
+  "lines": [
+   "तुम्हारे ख़त में",
+   "नया इक सलाम किस का था,",
+   "न था रक़ीब तो आख़िर",
+   "वो नाम किस का था।"
+  ],
+  "subtitle": "Whose was that new greeting in your letter? If there was no rival, then whose name was it?",
+  "author": "दाग़ देहलवी",
+  "author_en": "Dagh Dehlvi",
+  "source": "Diwan-e-Dagh",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari",
+   "#Dehlvi"
+  ]
  }
 ]
