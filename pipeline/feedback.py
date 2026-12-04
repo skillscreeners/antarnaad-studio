@@ -100,6 +100,10 @@ def pick(pool, date, slot, used_today=(), authors_today=()):
     fresh = [q for q in pool if base_id(q["id"]) not in used and q.get("author_en") not in crowded]
     if not fresh:
         fresh = [q for q in pool if base_id(q["id"]) not in used]
+    # famous names first in quote slots (5-10x the views of original lines); shayari slots keep originals
+    famous = [q for q in fresh if not q["id"].startswith(("ai-", "antarnaad-"))]
+    if famous and pool and pool[0].get("theme", "life") in ("life", "work"):
+        fresh = famous
     if not fresh:
         print(f"::warning::no unused quote left for {pool[0]['lang']}/{pool[0].get('theme', 'life')}: repeating the oldest one")
         last_used = {}
