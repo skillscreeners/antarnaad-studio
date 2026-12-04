@@ -77,6 +77,10 @@ def parse(wikitext):
             continue
         if not re.search(r"[.!?]$", q) or q.count('"') % 2 or "http" in low:
             continue
+        if re.search(r"unverified|attribut|disputed|apocryph|paraphrase", src, re.I):
+            continue
+        if re.search(r"\b(ye|thee|thou|thy|hath|doth|sholders)\b", low):
+            continue   # archaic spelling reads oddly on a Short
         keep.append((q, src[:120]))
     return keep
 
@@ -101,7 +105,7 @@ def harvest(ask_gemini, seen_norm, n_authors=6, per_author=4, date=None):
     listing = "\n".join(f"{i}. [{a}] {q}" for i, (a, q, s) in enumerate(cands))
     ask = ("These are sourced quotes from Wikiquote. Pick at most " + str(per_author * n_authors) + " that work as "
            "a short, uplifting, wise or thought-provoking YouTube Short for an Indian family audience (skip anything "
-           "religious, political, dark, sarcastic about groups, or needing context). For each pick return: idx; "
+           "religious, political, dark, sarcastic about groups, jokes, formulas, or anything needing context to make sense). For each pick return: idx; "
            "'lines': the quote split into 2-4 lines of at most 32 characters, using EXACTLY the original words in order "
            "(you may drop only a leading/trailing clause to keep a complete sentence; never reword); 'hi_lines': a natural, "
            "faithful Hindi (Devanagari) translation split into 2-4 lines of at most 30 characters; 'author_hi': the "
