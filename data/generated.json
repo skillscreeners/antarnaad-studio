@@ -6490,7 +6490,802 @@
   "added": "2026-12-04"
  },
  {
+  "theme": "life",
+  "author_en": "Arthur Schopenhauer",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-schopenhau-4e3e3e26-en",
+  "lang": "en",
+  "hook": "Arthur Schopenhauer said:",
+  "lines": [
+   "Whoever knows that he",
+   "does not deserve a reproach",
+   "can treat it with contempt."
+  ],
+  "subtitle": "जो जानता है कि वह अपमान के लायक नहीं है, वह उसकी उपेक्षा कर सकता है।",
+  "author": "Arthur Schopenhauer",
+  "topic_tags": [
+   "#Schopenhauer",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Arthur Schopenhauer",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-schopenhau-4e3e3e26-hi",
+  "lang": "hi",
+  "hook": "आर्थर शोपेनहावर कहते हैं:",
+  "lines": [
+   "जो जानता है कि वह अपमान के",
+   "लायक नहीं है, वह उसकी",
+   "उपेक्षा कर सकता है।"
+  ],
+  "subtitle": "A reproach can only hurt if it hits the mark. Whoever knows that he does not deserve a reproach can treat it with contempt.",
+  "author": "आर्थर शोपेनहावर",
+  "topic_tags": [
+   "#Schopenhauer",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "Charles Darwin",
+  "source": "recollection by E. Ray Lankester, from his essay \"Charles Robert Darwin\" in C.D. Warner, editor, Library of the World's  (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-darwin-7b1ab3b9-en",
+  "lang": "en",
+  "hook": "Charles Darwin said:",
+  "lines": [
+   "I love fools' experiments.",
+   "I am always making them."
+  ],
+  "subtitle": "मुझे प्रयोग करना पसंद है। मैं हमेशा कुछ नया आजमाता रहता हूँ।",
+  "author": "Charles Darwin",
+  "topic_tags": [
+   "#Darwin",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "Charles Darwin",
+  "source": "recollection by E. Ray Lankester, from his essay \"Charles Robert Darwin\" in C.D. Warner, editor, Library of the World's  (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-darwin-7b1ab3b9-hi",
+  "lang": "hi",
+  "hook": "चार्ल्स डार्विन कहते हैं:",
+  "lines": [
+   "मुझे प्रयोग करना पसंद है।",
+   "मैं हमेशा कुछ नया",
+   "आजमाता रहता हूँ।"
+  ],
+  "subtitle": "I love fools' experiments. I am always making them.",
+  "author": "चार्ल्स डार्विन",
+  "topic_tags": [
+   "#Darwin",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "By the side of this passage is a sketch of a cage with a bird sitting in it. (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-vinci-0f5447cd-en",
+  "lang": "en",
+  "hook": "Leonardo da Vinci said:",
+  "lines": [
+   "One's thoughts turn",
+   "towards Hope."
+  ],
+  "subtitle": "इंसान के विचार आशा की ओर मुड़ते हैं।",
+  "author": "Leonardo da Vinci",
+  "topic_tags": [
+   "#Vinci",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "By the side of this passage is a sketch of a cage with a bird sitting in it. (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-vinci-0f5447cd-hi",
+  "lang": "hi",
+  "hook": "लियोनार्डो दा विंची कहते हैं:",
+  "lines": [
+   "इंसान के विचार",
+   "आशा की ओर मुड़ते हैं।"
+  ],
+  "subtitle": "One's thoughts turn towards Hope.",
+  "author": "लियोनार्डो दा विंची",
+  "topic_tags": [
+   "#Vinci",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "William Shakespeare",
+  "source": "Alençon, Act III, scene ii. (via Wikiquote)",
+  "mood": "rising",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-4b44dee7-en",
+  "lang": "en",
+  "hook": "William Shakespeare said:",
+  "lines": [
+   "Defer no time,",
+   "delays have dangerous ends."
+  ],
+  "subtitle": "समय न गवाएं, देरी के परिणाम घातक होते हैं।",
+  "author": "William Shakespeare",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "William Shakespeare",
+  "source": "Alençon, Act III, scene ii. (via Wikiquote)",
+  "mood": "rising",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-4b44dee7-hi",
+  "lang": "hi",
+  "hook": "विलियम शेक्सपियर कहते हैं:",
+  "lines": [
+   "समय न गवाएं,",
+   "देरी के परिणाम घातक होते हैं।"
+  ],
+  "subtitle": "Defer no time, delays have dangerous ends.",
+  "author": "विलियम शेक्सपियर",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Juliet, Act II, scene ii. (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-9a489b56-en",
+  "lang": "en",
+  "hook": "William Shakespeare said:",
+  "lines": [
+   "That which we call a rose,",
+   "By any other name",
+   "would smell as sweet."
+  ],
+  "subtitle": "जिसे हम गुलाब कहते हैं, उसे किसी भी नाम से बुलाओ, वह वैसा ही महकेगा।",
+  "author": "William Shakespeare",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Juliet, Act II, scene ii. (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-9a489b56-hi",
+  "lang": "hi",
+  "hook": "विलियम शेक्सपियर कहते हैं:",
+  "lines": [
+   "जिसे हम गुलाब कहते हैं,",
+   "उसे किसी भी नाम से बुलाओ,",
+   "वह वैसा ही महकेगा।"
+  ],
+  "subtitle": "What's in a name? That which we call a rose, By any other name would smell as sweet.",
+  "author": "विलियम शेक्सपियर",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "King Henry, Act III, scene i. (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-3a23d900-en",
+  "lang": "en",
+  "hook": "William Shakespeare said:",
+  "lines": [
+   "Uneasy lies the head",
+   "that wears a crown."
+  ],
+  "subtitle": "ताज पहनने वाला सिर कभी चैन से नहीं सोता।",
+  "author": "William Shakespeare",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "King Henry, Act III, scene i. (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-3a23d900-hi",
+  "lang": "hi",
+  "hook": "विलियम शेक्सपियर कहते हैं:",
+  "lines": [
+   "ताज पहनने वाला सिर",
+   "कभी चैन से",
+   "नहीं सोता।"
+  ],
+  "subtitle": "Uneasy lies the head that wears a crown.",
+  "author": "विलियम शेक्सपियर",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Beatrice, Act II, scene i. (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-53e00ea8-en",
+  "lang": "en",
+  "hook": "William Shakespeare said:",
+  "lines": [
+   "As merry as",
+   "the day is long."
+  ],
+  "subtitle": "उतना ही आनंदमय जितना कि पूरा दिन।",
+  "author": "William Shakespeare",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Beatrice, Act II, scene i. (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-53e00ea8-hi",
+  "lang": "hi",
+  "hook": "विलियम शेक्सपियर कहते हैं:",
+  "lines": [
+   "उतना ही आनंदमय",
+   "जितना कि पूरा दिन।"
+  ],
+  "subtitle": "As merry as the day is long.",
+  "author": "विलियम शेक्सपियर",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Orsino, Act I, scene i. (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-3a17bab4-en",
+  "lang": "en",
+  "hook": "William Shakespeare said:",
+  "lines": [
+   "If music be the",
+   "food of love, play on."
+  ],
+  "subtitle": "यदि संगीत प्रेम का आधार है, तो इसे बजने दें।",
+  "author": "William Shakespeare",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Orsino, Act I, scene i. (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-3a17bab4-hi",
+  "lang": "hi",
+  "hook": "विलियम शेक्सपियर कहते हैं:",
+  "lines": [
+   "यदि संगीत प्रेम का आधार है,",
+   "तो इसे बजने दें।"
+  ],
+  "subtitle": "If music be the food of love, play on.",
+  "author": "विलियम शेक्सपियर",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "William Shakespeare",
+  "source": "Malvolio, Act II, scene v. (via Wikiquote)",
+  "mood": "rising",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-a8f37974-en",
+  "lang": "en",
+  "hook": "William Shakespeare said:",
+  "lines": [
+   "Some achieve greatness,",
+   "and some have greatness",
+   "thrust upon 'em."
+  ],
+  "subtitle": "कुछ महानता हासिल करते हैं, और कुछ पर महानता थोपी जाती है।",
+  "author": "William Shakespeare",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "William Shakespeare",
+  "source": "Malvolio, Act II, scene v. (via Wikiquote)",
+  "mood": "rising",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-a8f37974-hi",
+  "lang": "hi",
+  "hook": "विलियम शेक्सपियर कहते हैं:",
+  "lines": [
+   "कुछ महानता हासिल करते हैं,",
+   "और कुछ पर महानता",
+   "थोपी जाती है।"
+  ],
+  "subtitle": "Some are born great, some achieve greatness, and some have greatness thrust upon 'em.",
+  "author": "विलियम शेक्सपियर",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Macbeth, Act I, scene iii. (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-f4cba135-en",
+  "lang": "en",
+  "hook": "William Shakespeare said:",
+  "lines": [
+   "Time and the hour",
+   "runs through the",
+   "roughest day."
+  ],
+  "subtitle": "समय और घड़ी सबसे कठिन दिन से भी गुज़र जाते हैं।",
+  "author": "William Shakespeare",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Macbeth, Act I, scene iii. (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-04",
+  "famous": true,
+  "id": "wq-shakespear-f4cba135-hi",
+  "lang": "hi",
+  "hook": "विलियम शेक्सपियर कहते हैं:",
+  "lines": [
+   "समय और घड़ी",
+   "सबसे कठिन दिन से भी",
+   "गुज़र जाते हैं।"
+  ],
+  "subtitle": "Come what come may, Time and the hour runs through the roughest day.",
+  "author": "विलियम शेक्सपियर",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "id": "ai-hi-attitude-fbdcf18a",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "अपना रास्ता:",
+  "lines": [
+   "ज़माने की रफ़्तार से,",
+   "हम कभी नहीं चलते।",
+   "अपनी मंज़िल के लिए,",
+   "रास्ते ख़ुद बदलते।"
+  ],
+  "subtitle": "We don't follow the world's pace; we create our own paths to reach our goals.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-b0008e65",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "परवाह नहीं:",
+  "lines": [
+   "तारीफ़ की तलब नहीं,",
+   "न बुराई का डर है।",
+   "मेरी अपनी दुनिया है,",
+   "मेरा अपना सफ़र है।"
+  ],
+  "subtitle": "I don't seek praise or fear criticism; I live in my own world on my own journey.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-9cb53acb",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "ख़ामोश ताक़त:",
+  "lines": [
+   "गहराई का अंदाज़ा,",
+   "ख़ामोशी से लगाओ।",
+   "बिना शोर मचाए ही,",
+   "तुम जीत कर दिखाओ।"
+  ],
+  "subtitle": "Measure depth by silence; achieve victory without making any noise.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-0d99a225",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "नयी उड़ान:",
+  "lines": [
+   "गिरे थे तो लोग हँसे,",
+   "अब उड़ते देख दंग हैं।",
+   "मेरी ज़िद के हौसले,",
+   "आसमान के संग हैं।"
+  ],
+  "subtitle": "They laughed when I fell, now they're shocked to see me fly; my willpower touches the sky.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-4577b492",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "ज़ुबान की क़ीमत:",
+  "lines": [
+   "जो लफ़्ज़ कहे हमने,",
+   "वो पत्थर की लकीर हैं।",
+   "वादों को निभाने की,",
+   "एक अलग तासीर है।"
+  ],
+  "subtitle": "My words are etched in stone; I have a unique way of keeping my promises.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-74e7d4b9",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "अपना अंदाज़:",
+  "lines": [
+   "नक़ल करना छोड़ दो,",
+   "असलियत में बात है।",
+   "मेरा सादा सा मिज़ाज,",
+   "सबसे बड़ी सौग़ात है।"
+  ],
+  "subtitle": "Stop imitating; there's power in being real. My simple nature is my greatest gift.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-57fe426b",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "तन्हा सफ़र:",
+  "lines": [
+   "भीड़ का हिस्सा बनकर,",
+   "खोना नहीं है मुझे।",
+   "अकेले ही चमकना,",
+   "अब होना है मुझे।"
+  ],
+  "subtitle": "I don't want to get lost in the crowd; I am meant to shine alone.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-75585218",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "बुलंद हौसला:",
+  "lines": [
+   "मुश्किलों के साये में,",
+   "मुस्कुराना सीख लिया।",
+   "हर तूफ़ान के आगे,",
+   "सर उठाना सीख लिया।"
+  ],
+  "subtitle": "I've learned to smile in the face of hardship and keep my head high in every storm.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-5246c975",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "अंदर की आग:",
+  "lines": [
+   "सूरज की चमक नहीं,",
+   "ख़ुद का एक नूर है।",
+   "ज़मीर की हिफ़ाज़त,",
+   "ही मेरा ग़ुरूर है।"
+  ],
+  "subtitle": "I don't need the sun's shine; I have my own light. Protecting my conscience is my pride.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-798dd5d1",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "रुकना मना है:",
+  "lines": [
+   "पाँव थके ज़रूर हैं,",
+   "मगर हौसला ज़ोर है।",
+   "मेरी ही कामयाबी का,",
+   "हर तरफ़ अब शोर है।"
+  ],
+  "subtitle": "My feet may be tired, but my spirit is strong; my success is the talk of the town.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-fc89b61c",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "असली पहचान:",
+  "lines": [
+   "चेहरे पर नक़ाब नहीं,",
+   "हक़ीक़त की बात है।",
+   "साफ़ दिल की ये चमक,",
+   "मेरी ही बिसात है।"
+  ],
+  "subtitle": "No masks here, just the truth. This glow of a clean heart is my true essence.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-4fa53afb",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "अलग किरदार:",
+  "lines": [
+   "किताबों के पन्नों सा,",
+   "बदलता नहीं हूँ मैं।",
+   "वक्त के इन साँचों में,",
+   "ढलता नहीं हूँ मैं।"
+  ],
+  "subtitle": "I don't change like the pages of a book; I don't mold myself into society's frames.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-2a718967",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "ख़ुद पर यक़ीन:",
+  "lines": [
+   "सहारे की उम्मीद नहीं,",
+   "ख़ुद ही अपनी ढाल हूँ।",
+   "उलझनों के दरिया में,",
+   "सुलझा हुआ सवाल हूँ।"
+  ],
+  "subtitle": "I don't expect support; I am my own shield. I am a clear answer in a sea of confusion.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-449127cc",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "ऊँची नज़र:",
+  "lines": [
+   "ज़मीन पर पाँव रख,",
+   "अर्श को निहारते हैं।",
+   "मेहनत की कलम से हम,",
+   "कल को सँवारते हैं।"
+  ],
+  "subtitle": "With feet on the ground, we eye the sky; we craft our tomorrow with the pen of hard work.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
+  "id": "ai-hi-attitude-82ea3794",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "अटल इरादे:",
+  "lines": [
+   "क़ीमत कोई लगा सके,",
+   "ऐसा मेरा दाम नहीं।",
+   "सौदा अपने उसूलों का,",
+   "मेरा कोई काम नहीं।"
+  ],
+  "subtitle": "No one can put a price on me; trading my principles is not what I do.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-04"
+ },
+ {
   "_meta": true,
-  "updated": "2026-12-04T09:25:20+00:00"
+  "updated": "2026-12-04T12:30:11+00:00"
  }
 ]
