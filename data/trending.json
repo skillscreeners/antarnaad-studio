@@ -668,5 +668,35 @@
    },
    "news_hook": "31,000 attend Day 1 of Hornbill Festival:"
   }
+ ],
+ "2026-12-05": [
+  {
+   "id": "kalam-sapne",
+   "lang": "hi",
+   "theme": "life",
+   "hook": "कलाम साहब कहते हैं:",
+   "lines": [
+    "सपने वो नहीं",
+    "जो हम सोते हुए देखते हैं,",
+    "सपने वो हैं",
+    "जो हमें सोने नहीं देते।"
+   ],
+   "subtitle": "Dreams are not what you see in sleep; they are what do not let you sleep.",
+   "author": "डॉ. ए. पी. जे. अब्दुल कलाम",
+   "author_en": "Dr. A. P. J. Abdul Kalam",
+   "source": "Widely quoted",
+   "mood": "rising",
+   "topic_tags": [
+    "#APJAbdulKalam",
+    "#Kalam",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "World Boxing Cup Finals 2026: Jyoti Gulia, Poonam Poonia win silvers as India finish with 12 medals - full list - Olympics",
+    "source": "Olympics",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWdvQzhWREE2M0ExZmd6UkR1MXV1bm9hbVYxWW5NLVpQOExudkN1aFdzWGNXNENTWFhMWFdDUGh6YmFFakM3S3hRQk5aV3Z2bVdOcUtORXNxSEpnV1MtU1NmM3pXV2VSaGF6cUREX1FoMlRfV3gtcDcxWWlMREdwcnlRdDlJSU55cHg2eFpJbw?oc=5"
+   },
+   "news_hook": "World Boxing Cup: भारत ने जीते 12 मेडल:"
+  }
  ]
 }
