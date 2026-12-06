@@ -698,5 +698,65 @@
    },
    "news_hook": "World Boxing Cup: भारत ने जीते 12 मेडल:"
   }
+ ],
+ "2026-12-06": [
+  {
+   "id": "neeraj-keepworking",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Neeraj Chopra to young athletes:",
+   "lines": [
+    "Whatever facility you have,",
+    "just keep working.",
+    "There will be a time",
+    "when you will win."
+   ],
+   "subtitle": "जो सुविधा है उसी में मेहनत करते रहो, एक दिन जीत ज़रूर होगी।",
+   "author": "Neeraj Chopra",
+   "author_en": "Neeraj Chopra",
+   "source": "Lokmat Times, 17 Aug 2024",
+   "topic_tags": [
+    "#NeerajChopra",
+    "#KeepGoing",
+    "#InTheNews"
+   ],
+   "mood": "uplifting",
+   "news": {
+    "title": "ISSF World Cup Final 2026: Suruchi Singh wins 10m air pistol bronze to open India's account - Olympics",
+    "source": "Olympics",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjJtX2M3V09mUVJhQmNkblNLc0piYjNWaG9oRGZ5bWNFcnJBdXROZmRQNFlFUzhVZEE0Ri1Db0dnNkltamJyVmhYc01aR0NTbTBxLVFLakdxOU80cWJqTHE5M1V5SzhuZW9nUFpMNURnbmlkclE2SzAydW5mOWxFcmIweXFaNnoxSHhPT2dEdFNHQ1lIWDFzcXo3X3ZFSFhKZ29mT09CbFZRQTg?oc=5"
+   },
+   "news_hook": "Suruchi Singh wins ISSF World Cup bronze:"
+  },
+  {
+   "theme": "work",
+   "author_en": "Arthur Schopenhauer",
+   "source": "Das Talent gleicht dem Schützen, der ein Ziel trifft, welches die Uebrigen nicht erreichen können; das Genie dem, der ei (via Wikiquote)",
+   "mood": "rising",
+   "added": "2026-12-04",
+   "famous": true,
+   "id": "wq-schopenhau-9cf4ecf3-en",
+   "lang": "en",
+   "hook": "Arthur Schopenhauer said:",
+   "lines": [
+    "Talent hits a target",
+    "no one else can hit;",
+    "genius hits a target",
+    "no one else can see."
+   ],
+   "subtitle": "प्रतिभा उस लक्ष्य को भेदती है जिसे कोई और नहीं भेद सकता; बुद्धि वह लक्ष्य देख लेती है जिसे कोई और नहीं देख पाता।",
+   "author": "Arthur Schopenhauer",
+   "topic_tags": [
+    "#Schopenhauer",
+    "#Quotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Maximum celestial objects identified by a kid in one minute - India Book of Records",
+    "source": "India Book of Records",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlNyNXlMRjJTOWJlcDJaWlRGWk5ydkdLMElIaE5LY2NLNmk2LU5mbTNrdHk3OTgzUDNCMUxYdFdRWjBiYzVZc1AyUjBwVzZORGpzd3c1bm5EazV3aWhUQ1pueDRNaV9hZURQTjdSMi1hSGNjOWdhU0V1dkQycEpqdTROU1dqbDBCTXVRUzEtakRIUQ?oc=5"
+   },
+   "news_hook": "Kid sets celestial identification record:"
+  }
  ]
 }
