@@ -758,5 +758,62 @@
    },
    "news_hook": "Kid sets celestial identification record:"
   }
+ ],
+ "2026-12-07": [
+  {
+   "id": "thoreau-confidently",
+   "lang": "en",
+   "theme": "life",
+   "hook": "Henry David Thoreau:",
+   "lines": [
+    "Go confidently",
+    "in the direction",
+    "of your dreams."
+   ],
+   "subtitle": "अपने सपनों की दिशा में आत्मविश्वास से बढ़ो।",
+   "author": "Henry David Thoreau",
+   "author_en": "Henry David Thoreau",
+   "source": "Walden",
+   "mood": "uplifting",
+   "topic_tags": [
+    "#Thoreau",
+    "#Dreams",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Guwahati Masters 2026 badminton: Isharani Baruah beats Tanvi Sharma to win maiden BWF Super 100 crown - Olympics",
+    "source": "Olympics",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTV83YlViSGlyV2VCWmJWS3RDcUZ2MlZwZ1RVUjhtbm45WUlFc0dlNG5FdFVPQi1MMjVpR0JlTVdWVmtVMWVPTlNQckRHUml5YnhDYks3OG5VckgtTldjM19KYW93V2pOZUlLUmFvN0JzS2FMclo0dlpOV2diOWVVblhFd091NkMzdzd5ekhPM3VuT0ly?oc=5"
+   },
+   "news_hook": "Isharani Baruah wins maiden BWF crown:"
+  },
+  {
+   "id": "nana-joinhands-hi",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "नाना पाटेकर ने कहा:",
+   "lines": [
+    "यह काम",
+    "एक-दो लोग नहीं कर सकते,",
+    "कई लोगों को",
+    "हाथ मिलाना होगा।"
+   ],
+   "subtitle": "Only one or two people cannot do this work; many have to join hands.",
+   "author": "नाना पाटेकर",
+   "author_en": "Nana Patekar",
+   "source": "Interview, Governance Now, 14 Mar 2016 (translated)",
+   "topic_tags": [
+    "#NanaPatekar",
+    "#NaamFoundation",
+    "#InTheNews"
+   ],
+   "mood": "uplifting",
+   "news": {
+    "title": "Commonwealth Wrestling Championships 2026: India sweep all 10 Greco-Roman gold medals - Olympics",
+    "source": "Olympics",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0lMRVhHaFZrWmx4UWM1TVB3ZC1EMDJTdUxMMVZ3S0I4WGtVTlhWTTBPd21OOEo1MFJLYjhpdWM5MkVqWU1Gclo0SzFJMTlTQ28xYW1Bcmk1bl85VFRnNjQ2SE9vcWNYYUpTazU0T0dSTXVyRGQ3REgyTFNwOHY3X0NSdURfa2RQY2c1MzJKMVRNLUtBUmJfcEh5MzVXLXpTWVVsMnhqdkZTZw?oc=5"
+   },
+   "news_hook": "भारत ने कुश्ती में जीते 10 स्वर्ण पदक:"
+  }
  ]
 }
