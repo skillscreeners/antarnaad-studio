@@ -7285,7 +7285,352 @@
   "added": "2026-12-04"
  },
  {
+  "id": "ai-hi-love-e46da5c7",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "मुस्कुराहट पर:",
+  "lines": [
+   "तुम्हारी मुस्कुराहट",
+   "का असर कुछ ऐसा है",
+   "कि हर बिगड़ा मौसम",
+   "निखरने लगता है"
+  ],
+  "subtitle": "Your smile is so magical that it brightens up even the dullest days.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-e929470f",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "पैग़ाम का इंतज़ार:",
+  "lines": [
+   "सुलगती धूप में जैसे",
+   "कोई साया मिले",
+   "तुम्हारा बस छोटा सा",
+   "इक पैग़ाम मिले"
+  ],
+  "subtitle": "Getting a message from you is like finding shade in the scorching sun.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-0b404811",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "इन आँखों के नाम:",
+  "lines": [
+   "तुम्हारी आँखों में",
+   "सवेरा ठहर गया",
+   "जैसे कोई दरिया",
+   "किनारे उतर गया"
+  ],
+  "subtitle": "Morning seems to reside in your eyes, like a river settling at the shore.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-59e755cc",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "शर्मीला सा सलाम:",
+  "lines": [
+   "नज़रें झुका कर",
+   "तुम्हारा सलाम कहना",
+   "जैसे ख़ामोश लफ़्ज़ों का",
+   "पैग़ाम रहना"
+  ],
+  "subtitle": "The way you greet me with lowered eyes is like a message of silent words.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-866ca62b",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "आपका ख़याल:",
+  "lines": [
+   "मेरे दिन की हर सुबह",
+   "तुम से शुरू हो",
+   "और रात की हर बात",
+   "बस तुम पर रुके"
+  ],
+  "subtitle": "Let my every morning start with you and every night end with thoughts of you.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-cda17f48",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "आपकी सादगी:",
+  "lines": [
+   "चमकते चाँद को भी",
+   "अब रश्क होने लगा",
+   "सादगी देख कर",
+   "दिल ये खोने लगा"
+  ],
+  "subtitle": "Even the moon is envious; your simplicity has captured my heart.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-09d798a3",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "प्यारी सी छेड़खानी:",
+  "lines": [
+   "चाहा था हमने बस",
+   "ज़रा सा मुस्कुराना",
+   "तुमने तो कर दिया",
+   "दिल का आना-जाना"
+  ],
+  "subtitle": "I only intended to smile a little, but you made my heart race.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-e1def2b7",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "हवा का झोंका:",
+  "lines": [
+   "हवा के झोंके में",
+   "तुम्हारी महक आती है",
+   "उदास चेहरों पर भी",
+   "मुस्कान लाती है"
+  ],
+  "subtitle": "The breeze carries your scent, bringing smiles to even the saddest faces.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-fb4858a0",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "आपकी आवाज़:",
+  "lines": [
+   "तुम्हारी बातों में जो",
+   "रूहानी चाशनी है",
+   "किसी और लफ़्ज़ में",
+   "वो बात कहाँ मिलनी है"
+  ],
+  "subtitle": "There is a soulful sweetness in your talk that no other words possess.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-05cf941c",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "चाय और बातें:",
+  "lines": [
+   "अदरक वाली चाय का",
+   "मज़ा दुगना हो जाए",
+   "अगर बातों में ज़िक्र",
+   "तुम्हारा आ जाए"
+  ],
+  "subtitle": "Ginger tea tastes twice as good if the conversation mentions you.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-f9d78a83",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "अनकही मोहब्बत:",
+  "lines": [
+   "ज़ुबान से कहना तो",
+   "अभी मुमकिन नहीं",
+   "पर मेरी नज़रों में",
+   "तुम ही हो ये यक़ीन"
+  ],
+  "subtitle": "I cannot say it out loud yet, but my eyes surely hold the truth of you.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-cf5f4556",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "प्यारा सा मंज़र:",
+  "lines": [
+   "सँवरने की तुम्हें",
+   "कोई ज़रूरत नहीं",
+   "सादगी से बढ़कर",
+   "कोई सूरत नहीं"
+  ],
+  "subtitle": "You don't need any adornment; there is no beauty better than your simplicity.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-dfe431e6",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "मिलन की आस:",
+  "lines": [
+   "वक़्त की रफ़्तार ज़रा",
+   "ठहर सी जाती है",
+   "जब मुलाक़ात की घड़ी",
+   "क़रीब आती है"
+  ],
+  "subtitle": "Time seems to stand still as the moment of our meeting draws near.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-bb527c1e",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "पहली नज़र:",
+  "lines": [
+   "पहली नज़र का जादू",
+   "कुछ इस तरह चला",
+   "कि सारा शहर अब हमें",
+   "अजनबी सा लगा"
+  ],
+  "subtitle": "The magic of the first glance was such that the whole city now feels like a stranger.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "ai-hi-love-7c4f50eb",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "हसीं चेहरा:",
+  "lines": [
+   "नूर की चादर ओढ़ के",
+   "आई हो शायद",
+   "कि हर तरफ़ बस",
+   "तुम्हारी ही बात है आज"
+  ],
+  "subtitle": "Perhaps you've come wrapped in light, for everyone is talking only about you today.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-08"
+ },
+ {
   "_meta": true,
-  "updated": "2026-12-08T11:30:25+00:00"
+  "updated": "2026-12-08T14:40:22+00:00"
  }
 ]
