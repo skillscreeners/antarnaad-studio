@@ -815,5 +815,63 @@
    },
    "news_hook": "भारत ने कुश्ती में जीते 10 स्वर्ण पदक:"
   }
+ ],
+ "2026-12-08": [
+  {
+   "id": "ai-en-work-55cbd09a",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Focus on this:",
+   "lines": [
+    "Eyes on the goal.",
+    "Ignore the noise.",
+    "Win the moment."
+   ],
+   "subtitle": "लक्ष्य पर ध्यान दें, शोर को भूल जाएं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Gukesh Is Back As He Beats Sindarov In Game 11 - Chess.com",
+    "source": "Chess.com",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5"
+   },
+   "news_hook": "Gukesh wins Game 11 against Sindarov:"
+  },
+  {
+   "id": "nana-joinhands-hi",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "नाना पाटेकर ने कहा:",
+   "lines": [
+    "यह काम",
+    "एक-दो लोग नहीं कर सकते,",
+    "कई लोगों को",
+    "हाथ मिलाना होगा।"
+   ],
+   "subtitle": "Only one or two people cannot do this work; many have to join hands.",
+   "author": "नाना पाटेकर",
+   "author_en": "Nana Patekar",
+   "source": "Interview, Governance Now, 14 Mar 2016 (translated)",
+   "topic_tags": [
+    "#NanaPatekar",
+    "#NaamFoundation",
+    "#InTheNews"
+   ],
+   "mood": "uplifting",
+   "news": {
+    "title": "India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa - News On AIR",
+    "source": "News On AIR",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDF3djdwTE82VjJnZ0c4VHBiN2tTMHFSR20yOGpESjdYLVJ5YmVOUkt1amV5a192Z3p3NENKajVzX3RLVC1IRzNvZWlMclJyc1FjV2djVHBfWGplX3dYVldTaWI3ZnN5QllLRURfbG5Da2tPeFRzU1l5bk1RcG1LTE5KQW1HakNua3lWUGpnX1l0MHota2w1REYzbG4wM1ZtcUxRcjFQZDRBTVl4TGxFMjZ2Uk9URzYxeHoxdldJMA?oc=5"
+   },
+   "news_hook": "भारतीय पहलवानों ने जीते 30 स्वर्ण पदक:"
+  }
  ]
 }
