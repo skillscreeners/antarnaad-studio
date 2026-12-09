@@ -873,5 +873,65 @@
    },
    "news_hook": "भारतीय पहलवानों ने जीते 30 स्वर्ण पदक:"
   }
+ ],
+ "2026-12-09": [
+  {
+   "id": "ai-hi-work-473c3bf6",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "खास संदेश:",
+   "lines": [
+    "एक ही लक्ष्य चुनो,",
+    "सारा ध्यान वहीं लगाओ,",
+    "सफलता का यही,",
+    "सबसे सरल रास्ता है।"
+   ],
+   "subtitle": "Choose one goal, focus entirely on it; this is the simplest path to success.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "calm",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa - News On AIR",
+    "source": "News On AIR",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDF3djdwTE82VjJnZ0c4VHBiN2tTMHFSR20yOGpESjdYLVJ5YmVOUkt1amV5a192Z3p3NENKajVzX3RLVC1IRzNvZWlMclJyc1FjV2djVHBfWGplX3dYVldTaWI3ZnN5QllLRURfbG5Da2tPeFRzU1l5bk1RcG1LTE5KQW1HakNua3lWUGpnX1l0MHota2w1REYzbG4wM1ZtcUxRcjFQZDRBTVl4TGxFMjZ2Uk9URzYxeHoxdldJMA?oc=5"
+   },
+   "news_hook": "भारत ने कुश्ती में जीते सभी 30 स्वर्ण पदक:"
+  },
+  {
+   "id": "ai-hi-work-7ea8992f",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "याद रखें:",
+   "lines": [
+    "दिखावे के लिए नहीं,",
+    "गुणवत्ता के लिए काम करो,",
+    "दुनिया तुम्हारी कदर,",
+    "खुद करने लगेगी।"
+   ],
+   "subtitle": "Work for quality, not for show; the world will start valuing you on its own.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Esha Singh named ISSF Pistol Women Athlete of the Year after stellar 2026 season - Olympics",
+    "source": "Olympics",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DUm15QnIwN3QzODFwbFBsNno1ZUdWR241RmN0QmZ6WmFZSDV6b2ZhR3Y1THYyWFdIZ0xBNUUtVDRjbWVjTkFySXJhcTYxbF9xbDdLRlpha1EzT2lsOFFpOGFVc2Fwa0RDdUdFNXNhWXZVZw?oc=5"
+   },
+   "news_hook": "ईशा सिंह बनीं ISSF एथलीट ऑफ द ईयर:"
+  }
  ]
 }
