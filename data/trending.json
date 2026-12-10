@@ -933,5 +933,64 @@
    },
    "news_hook": "ईशा सिंह बनीं ISSF एथलीट ऑफ द ईयर:"
   }
+ ],
+ "2026-12-10": [
+  {
+   "id": "ai-hi-work-7ea8992f",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "याद रखें:",
+   "lines": [
+    "दिखावे के लिए नहीं,",
+    "गुणवत्ता के लिए काम करो,",
+    "दुनिया तुम्हारी कदर,",
+    "खुद करने लगेगी।"
+   ],
+   "subtitle": "Work for quality, not for show; the world will start valuing you on its own.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Esha Singh Wins ISSF Woman Pistol Shooter of the Year - GK Today",
+    "source": "GK Today",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON1ZxTlFDVGNOaWhQbnl6dTdkZkhtcG5GV2loNzVhLVh1MWc4RmhFcEtiM3Y2RTlYYnlXdEw0ZFZRSU5pUHNjbklNbjhnY05LX25aQ0JHVGltYUpXX3VlZEk2OFBZZ1M5V1Y0N2dTMXdTUUVyT2NFSDhFdHk2eHA0Q1Fybw?oc=5"
+   },
+   "news_hook": "ईशा सिंह बनी साल की सर्वश्रेष्ठ शूटर:"
+  },
+  {
+   "id": "neeraj-keepworking",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Neeraj Chopra to young athletes:",
+   "lines": [
+    "Whatever facility you have,",
+    "just keep working.",
+    "There will be a time",
+    "when you will win."
+   ],
+   "subtitle": "जो सुविधा है उसी में मेहनत करते रहो, एक दिन जीत ज़रूर होगी।",
+   "author": "Neeraj Chopra",
+   "author_en": "Neeraj Chopra",
+   "source": "Lokmat Times, 17 Aug 2024",
+   "topic_tags": [
+    "#NeerajChopra",
+    "#KeepGoing",
+    "#InTheNews"
+   ],
+   "mood": "uplifting",
+   "news": {
+    "title": "BWF World Tour Finals 2026: Lakshya Sen stuns world No. 1; PV Sindhu loses to Chen Yu Fei - Olympics",
+    "source": "Olympics",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0lGeGZEN0V2ZEw5ZlRSelBjWHFXaTZqYlNmMFQxS09YWFF1Wm95TEhOWHNIbUs5SEFpYTc0cEZOcGZVRlB2aEVQclUtZEtMNVlEbHA2Rm5ibGtGU2oxaHRjSGh2SGZnZjFxQ0N6RngwU3gxVldpdHoxNW51REZzSkFfODU3WFB2eTJNQnJ3UHM2WFFzRHpUTkFsZWZKZjJzWFhxTV9aRlI4M1M3SW94Yg?oc=5"
+   },
+   "news_hook": "Lakshya Sen stuns world No. 1:"
+  }
  ]
 }
