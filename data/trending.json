@@ -992,5 +992,33 @@
    },
    "news_hook": "Lakshya Sen stuns world No. 1:"
   }
+ ],
+ "2026-12-11": [
+  {
+   "id": "antarnaad-hi-life-00",
+   "lang": "hi",
+   "theme": "life",
+   "hook": "आज की बात:",
+   "lines": [
+    "हालात कैसे भी हों,",
+    "हौसला अपना रखो।"
+   ],
+   "subtitle": "Whatever the situation, keep your courage.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "uplifting",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "India win five gold and two silver medals at Fazza Dubai Para Archery World Series | Akashvani News - News On AIR",
+    "source": "News On AIR",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcU52X1VpZVdXSU5CM0FDUEpIbzdfc3k4V1pHRFo2c3QyRGU5ZDNBaXZxaWsxN1F0VFhuX29qekRUODc3MGpvUXZhdDE1YVVSNVBJdzJPWEg1ZElRd2duX3ZSNUJCaElLTEQ0bVJOMmhaYzJEUUZrbjU0amV4QnMyZUFtUFVnTzAwQVljeVRnanF3ckpsVzNBeVphUWcwQjlNdVBicnhvT0dmcU5T?oc=5"
+   },
+   "news_hook": "भारतीय पैरा तीरंदाजों ने जीते 5 स्वर्ण पदक:"
+  }
  ]
 }
