@@ -8081,7 +8081,236 @@
   ]
  },
  {
+  "theme": "work",
+  "author_en": "Albert Einstein",
+  "source": "Said to Samuel J Woolf, Berlin, Summer 1929. Cited with additional notes in The Ultimate Quotable Einstein by Alice Cala (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-einstein-b2ea0fe4-en",
+  "lang": "en",
+  "hook": "Albert Einstein said:",
+  "lines": [
+   "Work is x, play is y",
+   "and z is keeping",
+   "your mouth shut."
+  ],
+  "subtitle": "काम x है, खेल y है, और z है अपना मुँह बंद रखना।",
+  "author": "Albert Einstein",
+  "topic_tags": [
+   "#Einstein",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "Albert Einstein",
+  "source": "Said to Samuel J Woolf, Berlin, Summer 1929. Cited with additional notes in The Ultimate Quotable Einstein by Alice Cala (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-einstein-b2ea0fe4-hi",
+  "lang": "hi",
+  "hook": "अल्बर्ट आइंस्टीन कहते हैं:",
+  "lines": [
+   "काम x है, खेल y है,",
+   "और z है अपना",
+   "मुँह बंद रखना।"
+  ],
+  "subtitle": "If A is success in life, then A = x + y + z. Work is x, play is y and z is keeping your mouth shut.",
+  "author": "अल्बर्ट आइंस्टीन",
+  "topic_tags": [
+   "#Einstein",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Albert Einstein",
+  "source": "As quoted in New York Times article \"The Einstein Theory of Living; At 65 he leads the simplest of lives — and grapples  (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-einstein-86702578-en",
+  "lang": "en",
+  "hook": "Albert Einstein said:",
+  "lines": [
+   "Why is it nobody",
+   "understands me and",
+   "everybody likes me?"
+  ],
+  "subtitle": "ऐसा क्यों है कि कोई मुझे नहीं समझता, पर सब पसंद करते हैं?",
+  "author": "Albert Einstein",
+  "topic_tags": [
+   "#Einstein",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Albert Einstein",
+  "source": "As quoted in New York Times article \"The Einstein Theory of Living; At 65 he leads the simplest of lives — and grapples  (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-einstein-86702578-hi",
+  "lang": "hi",
+  "hook": "अल्बर्ट आइंस्टीन कहते हैं:",
+  "lines": [
+   "ऐसा क्यों है कि कोई",
+   "मुझे नहीं समझता,",
+   "पर सब पसंद करते हैं?"
+  ],
+  "subtitle": "Why is it nobody understands me and everybody likes me?",
+  "author": "अल्बर्ट आइंस्टीन",
+  "topic_tags": [
+   "#Einstein",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "Wikiquote (sourced)",
+  "mood": "gentle",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-vinci-c26c53ab-en",
+  "lang": "en",
+  "hook": "Leonardo da Vinci said:",
+  "lines": [
+   "Look at the grace",
+   "and sweetness of men",
+   "and women in the street."
+  ],
+  "subtitle": "गली में स्त्री-पुरुषों की शालीनता और मधुरता देखें।",
+  "author": "Leonardo da Vinci",
+  "topic_tags": [
+   "#Vinci",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "Wikiquote (sourced)",
+  "mood": "gentle",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-vinci-c26c53ab-hi",
+  "lang": "hi",
+  "hook": "लियोनार्डो दा विंची कहते हैं:",
+  "lines": [
+   "गली में स्त्री-पुरुषों की",
+   "शालीनता और",
+   "मधुरता देखें।"
+  ],
+  "subtitle": "Look at the grace and sweetness of men and women in the street...",
+  "author": "लियोनार्डो दा विंची",
+  "topic_tags": [
+   "#Vinci",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-vinci-83b046e9-en",
+  "lang": "en",
+  "hook": "Leonardo da Vinci said:",
+  "lines": [
+   "Darkness is absence",
+   "of light. Shadow is",
+   "diminution of light."
+  ],
+  "subtitle": "अँधेरा प्रकाश की अनुपस्थिति है। छाया प्रकाश की कमी है।",
+  "author": "Leonardo da Vinci",
+  "topic_tags": [
+   "#Vinci",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-vinci-83b046e9-hi",
+  "lang": "hi",
+  "hook": "लियोनार्डो दा विंची कहते हैं:",
+  "lines": [
+   "अँधेरा प्रकाश की",
+   "अनुपस्थिति है। छाया",
+   "प्रकाश की कमी है।"
+  ],
+  "subtitle": "Darkness is absence of light. Shadow is diminution of light.",
+  "author": "लियोनार्डो दा विंची",
+  "topic_tags": [
+   "#Vinci",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Launcelot Gobbo, Act II, scene ii. (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-shakespear-6e85ab36-en",
+  "lang": "en",
+  "hook": "William Shakespeare said:",
+  "lines": [
+   "It is a wise father",
+   "that knows his own child."
+  ],
+  "subtitle": "वह पिता बुद्धिमान है जो अपनी संतान को पहचानता है।",
+  "author": "William Shakespeare",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Launcelot Gobbo, Act II, scene ii. (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-12",
+  "famous": true,
+  "id": "wq-shakespear-6e85ab36-hi",
+  "lang": "hi",
+  "hook": "विलियम शेक्सपियर कहते हैं:",
+  "lines": [
+   "वह पिता बुद्धिमान है",
+   "जो अपनी संतान",
+   "को पहचानता है।"
+  ],
+  "subtitle": "It is a wise father that knows his own child.",
+  "author": "विलियम शेक्सपियर",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
   "_meta": true,
-  "updated": "2026-12-12T00:30:13+00:00"
+  "updated": "2026-12-12T03:30:33+00:00"
  }
 ]
