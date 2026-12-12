@@ -1020,5 +1020,64 @@
    },
    "news_hook": "भारतीय पैरा तीरंदाजों ने जीते 5 स्वर्ण पदक:"
   }
+ ],
+ "2026-12-12": [
+  {
+   "id": "ai-en-work-55cbd09a",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Focus on this:",
+   "lines": [
+    "Eyes on the goal.",
+    "Ignore the noise.",
+    "Win the moment."
+   ],
+   "subtitle": "लक्ष्य पर ध्यान दें, शोर को भूल जाएं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "BWF World Tour Finals 2026: Lakshya Sen beats world champion Alex Lanier to march into semi-finals - Olympics",
+    "source": "Olympics",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFhENTM1ZVd3aHlMaEFXTUJObXdNeHU1S1JqTWhCUTlSNXRYS1VkdFRLT3hlbjEwSFRzM1c2dWk0Ykw1X3pwX3VWNHVHMWV2T3FZdVRXcF9rOFQ2ZHk0eERYbkVCcG9rd2NHRkRDOG0ySmV6bS1oaGxjYVNCdnZ6amFaMkE1bm9fTDRoeXJkaXFVNHBNLU83bmJiMUo4ZUotSm12ZHBsbGNfQmpxaWlJ?oc=5"
+   },
+   "news_hook": "Lakshya Sen reaches BWF semi-finals:"
+  },
+  {
+   "id": "ai-hi-work-0a80b77c",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "प्रयास करें:",
+   "lines": [
+    "छोटे-छोटे कदम उठाओ,",
+    "बस रुकना मत,",
+    "मंज़िल एक दिन,",
+    "तुम्हारे सामने खड़ी होगी।"
+   ],
+   "subtitle": "Take small steps, just don't stop; one day the destination will be standing before you.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "raga",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Bedabrat Bharali briefly equals junior clean and jerk world record at Olympic weightlifting qualifier in Doha - Olympics",
+    "source": "Olympics",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQW1CUHppM3lyZkR3cFp6bGVyUHhvb2VteTNldUk1T2Q1Q2t6X1pFTERrQjhOTm5PM0YyeExabEVvYkRrVlNmZVZLdVlpbzlWWEVBYlQ1WEJTTndzcDYxdUliRXpRVWZta2lwYXl4MzM0X0IxaXBHdkFBMU56Sk9CSzV5dkxLU3g3Y0x3R3l4X1RQQ01zT01INWJrMlZ4cURneWVMeWE5eFBwX0p1Z2c?oc=5"
+   },
+   "news_hook": "बेदाब्रत भराली ने बनाया विश्व रिकॉर्ड:"
+  }
  ]
 }
