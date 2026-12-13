@@ -8310,7 +8310,329 @@
   ]
  },
  {
+  "id": "ai-hi-attitude-07aa26b8",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "अपना रास्ता:",
+  "lines": [
+   "अपनी अलग इक राह पर",
+   "हम तो निकल पड़े हैं",
+   "दुनिया के इन साँचों से",
+   "ज़रा हम दूर खड़े हैं"
+  ],
+  "subtitle": "Walking my own unique path, staying away from the world's molds.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-e7ea79f2",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "सलीक़ा मेरा:",
+  "lines": [
+   "शोर हमें आता नहीं",
+   "काम सलीक़े वाला है",
+   "मेरी खामोश जीत में",
+   "ज़बर्दस्त उजाला है"
+  ],
+  "subtitle": "I don't make noise; my work is refined, and my silent victory is bright.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-6ec076cc",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "नई उड़ान:",
+  "lines": [
+   "जो कल हमें दबाते थे",
+   "वो आज देख हैरान हैं",
+   "इस परिंदे की परवाज़",
+   "अब ऊँचा आसमान है"
+  ],
+  "subtitle": "Those who tried to suppress me are shocked; my flight is now in the high sky.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-d211d5e1",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "वादे का पक्का:",
+  "lines": [
+   "बातों के हम कच्चे नहीं",
+   "हर वादा निभाएंगे",
+   "अपने कहे हर बोल पर",
+   "हम तो जान लुटाएंगे"
+  ],
+  "subtitle": "I am not weak with words; I will fulfill every promise I make.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-05fcf550",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "असली पहचान:",
+  "lines": [
+   "अपनी अलग इक छाँह है",
+   "अपनी ही इक धूप है",
+   "सबसे निराला देखिए",
+   "मेरा ये ही रूप है"
+  ],
+  "subtitle": "I have my own shade and sunshine; this unique version of me is my true form.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-fe4537ff",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "अटूट यक़ीन:",
+  "lines": [
+   "खुद पर है यक़ीन इतना",
+   "कि लहरों को मोड़ दूँ",
+   "हर मुश्किल की ज़ंजीर",
+   "मैं हँसते हुए तोड़ दूँ"
+  ],
+  "subtitle": "I have so much self-belief that I can turn the tides and break every chain.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-9fbe707e",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "बेपरवाह सफ़र:",
+  "lines": [
+   "मशवरे की ज़रूरत नहीं",
+   "हम फ़ैसले ख़ुद करते हैं",
+   "हम अपनी इस दुनिया में",
+   "बस अपने दम पे चलते हैं"
+  ],
+  "subtitle": "I don't need advice; I make my own decisions and live on my own strength.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-9989981a",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "ऊँचा ज़र्फ़:",
+  "lines": [
+   "ज़र्फ़ अपना बड़ा रखना",
+   "हमने यही सीखा है",
+   "चमक के आगे सूरज की",
+   "हर सितारा फीका है"
+  ],
+  "subtitle": "I've learned to keep my dignity high; every star fades before the sun's shine.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-ed597c8f",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "खुद की रोशनी:",
+  "lines": [
+   "जुगनू नहीं हम बाज़ हैं",
+   "ऊँची हमारी उड़ान है",
+   "ख़ुद को तराश कर बनाया",
+   "अपनी ही एक पहचान है"
+  ],
+  "subtitle": "I am a hawk, not a firefly; I have carved my own identity through struggle.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-c5f55113",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "अडिग इरादे:",
+  "lines": [
+   "आंधियों के शहर में",
+   "हम इक दीया जलाएंगे",
+   "अपनी ज़िद के ज़ोर पर",
+   "हम मंज़िल तक जाएंगे"
+  ],
+  "subtitle": "In the city of storms, I'll light a lamp and reach my goal through persistence.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-2944df17",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "अपना वजूद:",
+  "lines": [
+   "औरों जैसा दिखने की",
+   "हसरत हमें कभी नहीं",
+   "अपनी ही इस ज़मीन पर",
+   "मिलती हमें है ख़ुशी"
+  ],
+  "subtitle": "I never desired to look like others; I find joy on my own ground.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-e394b744",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "मेहनत का रंग:",
+  "lines": [
+   "पसीने की हर बूंद से",
+   "इक बाग़ लगाया है",
+   "अपनी ही मेहनत से हमने",
+   "ये नाम कमाया है"
+  ],
+  "subtitle": "I grew a garden with every drop of sweat; I earned this name through hard work.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-600444bb",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "पत्थर का जिगर:",
+  "lines": [
+   "कांच नहीं पत्थर हैं हम",
+   "जो टूट कर बिखरेगा नहीं",
+   "वक़्त की हर आज़माइश में",
+   "अक्स मेरा बिगड़ेगा नहीं"
+  ],
+  "subtitle": "I am stone, not glass; my image will not fade even through the tests of time.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
+  "id": "ai-hi-attitude-708f03cb",
+  "lang": "hi",
+  "theme": "attitude",
+  "hook": "बुलंद हौसला:",
+  "lines": [
+   "झुकना मेरी फ़ितरत नहीं",
+   "सर उठा कर चलते हैं",
+   "हम उन चराग़ों में से हैं",
+   "जो तूफ़ान में जलते हैं"
+  ],
+  "subtitle": "Bowing isn't in my nature; I am a lamp that continues to burn in the storm.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#AttitudeShayari",
+   "#Attitude",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-13"
+ },
+ {
   "_meta": true,
-  "updated": "2026-12-13T09:30:15+00:00"
+  "updated": "2026-12-13T12:40:25+00:00"
  }
 ]
