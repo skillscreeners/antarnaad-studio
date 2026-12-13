@@ -1079,5 +1079,65 @@
    },
    "news_hook": "बेदाब्रत भराली ने बनाया विश्व रिकॉर्ड:"
   }
+ ],
+ "2026-12-13": [
+  {
+   "id": "neeraj-keepworking",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Neeraj Chopra to young athletes:",
+   "lines": [
+    "Whatever facility you have,",
+    "just keep working.",
+    "There will be a time",
+    "when you will win."
+   ],
+   "subtitle": "जो सुविधा है उसी में मेहनत करते रहो, एक दिन जीत ज़रूर होगी।",
+   "author": "Neeraj Chopra",
+   "author_en": "Neeraj Chopra",
+   "source": "Lokmat Times, 17 Aug 2024",
+   "topic_tags": [
+    "#NeerajChopra",
+    "#KeepGoing",
+    "#InTheNews"
+   ],
+   "mood": "uplifting",
+   "news": {
+    "title": "Anushka Sharma's Century Powers India A To Series Victory Over England A - Rediff.com",
+    "source": "Rediff.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3RGTHp3OUpocWxpUDh6MmFZcmJnRjZkQ0JMQzRMYkJlV3NWVkI5RC1BUnJPWUxGY0hLMENQczhLYnRHVlQyZEd2S09DOGI0bG9xMnlkYWpMUkhUMmhpalMweUdNQklnNWVjOG14VEljOV84c0hGMUxoNnBzeEdKRjhORGFMVERNc3BrRU80TWxwbmJWbDJlTkZTaVpBclVjcy00ZVRraWNHd3RtUEHSAbMBQVVfeXFMT09UYTZRYjE3VkdFNEVDNFppSUpSdHRudkNyMGVzRFREbUpvY0JmSktiM2lhbjk2Vzh3c3VhQ3YwSnpvMTEwRnZhdnZvaXNtRXN0YTliYkhDSHI1OWFzOXZxN3N0d0FncE5DRExxbjh0YXVNVmtvY0s4NFNDWl80eGl5WllFdk56bkI0NC1uZ0FmTVJBdTJVQ0htQkZKYTdPeDBmQ3RzRWZOdW9mNENrSzFfWjQ?oc=5"
+   },
+   "news_hook": "India A clinches series victory:"
+  },
+  {
+   "theme": "work",
+   "author_en": "Isaac Newton",
+   "source": "Reply upon being asked how he made his discoveries, as quoted in \"Biographia Britannica: Or the Lives of the Most Eminen (via Wikiquote)",
+   "mood": "calm",
+   "added": "2026-12-04",
+   "famous": true,
+   "id": "wq-newton-85648118-hi",
+   "lang": "hi",
+   "hook": "आइजैक न्यूटन कहते हैं:",
+   "lines": [
+    "मैं विषय को हमेशा अपने",
+    "सामने रखता हूँ, और ज्ञान की",
+    "पहली किरण के धीरे-धीरे",
+    "प्रकट होने की प्रतीक्षा करता हूँ।"
+   ],
+   "subtitle": "I keep the subject constantly before me, and wait 'till the first dawnings open slowly, by little and little, into a full and clear light.",
+   "author": "आइजैक न्यूटन",
+   "topic_tags": [
+    "#Newton",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Goan scientist detects possible stellar eclipse in NASA’s Roman Space Telescope data - The Navhind Times",
+    "source": "The Navhind Times",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZlNZX0tQanZDQXN2Mmdxc2VkWEZiZENRT1I0b3hsaXRWTTEta1djTXI4OE9PNDgzSXRPWDVpZklFSV9iRTJjcjBndUdDWTAxUnNqNHNtM1IySXh6czR3ZnhXd0lBWWJiZ2VURkgteU5wcW11UE5pNmszY1E1Z2liVlhla1ZBVTRCWHl4c21UUkF2UnZuS0x1SG0zSzQ1Sk0yZ0g1YlFDSm9qMXhjRW45dDNWTFlEVEE?oc=5"
+   },
+   "news_hook": "गोआ के वैज्ञानिक ने खोजी खगोलीय घटना:"
+  }
  ]
 }
