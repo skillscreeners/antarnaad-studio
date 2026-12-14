@@ -8632,7 +8632,790 @@
   "added": "2026-12-13"
  },
  {
+  "theme": "life",
+  "author_en": "Kahlil Gibran",
+  "source": "A Handful of Sand on the Shore, as quoted in Alterquest: the Alternative Quest for Answers (2006) by Karen Fiala, p. 127 (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-gibran-9f0b97a9-en",
+  "lang": "en",
+  "hook": "Kahlil Gibran said:",
+  "lines": [
+   "Progress lies not in",
+   "enhancing what is,",
+   "but in advancing toward",
+   "what will be."
+  ],
+  "subtitle": "प्रगति वर्तमान को सँवारने में नहीं, बल्कि भविष्य की ओर बढ़ने में है।",
+  "author": "Kahlil Gibran",
+  "topic_tags": [
+   "#Gibran",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Kahlil Gibran",
+  "source": "A Handful of Sand on the Shore, as quoted in Alterquest: the Alternative Quest for Answers (2006) by Karen Fiala, p. 127 (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-gibran-9f0b97a9-hi",
+  "lang": "hi",
+  "hook": "खलील जिब्रान कहते हैं:",
+  "lines": [
+   "प्रगति वर्तमान को",
+   "सँवारने में नहीं,",
+   "बल्कि भविष्य की ओर",
+   "बढ़ने में है।"
+  ],
+  "subtitle": "Progress lies not in enhancing what is, but in advancing toward what will be.",
+  "author": "खलील जिब्रान",
+  "topic_tags": [
+   "#Gibran",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Kahlil Gibran",
+  "source": "Wikiquote (sourced)",
+  "mood": "gentle",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-gibran-451fe3b7-en",
+  "lang": "en",
+  "hook": "Kahlil Gibran said:",
+  "lines": [
+   "Friendship is always",
+   "a sweet responsibility,",
+   "never an opportunity."
+  ],
+  "subtitle": "मित्रता हमेशा एक मीठी जिम्मेदारी है, कभी अवसर नहीं।",
+  "author": "Kahlil Gibran",
+  "topic_tags": [
+   "#Gibran",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Kahlil Gibran",
+  "source": "Wikiquote (sourced)",
+  "mood": "gentle",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-gibran-451fe3b7-hi",
+  "lang": "hi",
+  "hook": "खलील जिब्रान कहते हैं:",
+  "lines": [
+   "मित्रता हमेशा एक",
+   "मीठी जिम्मेदारी है,",
+   "कभी अवसर नहीं।"
+  ],
+  "subtitle": "Friendship is always a sweet responsibility, never an opportunity.",
+  "author": "खलील जिब्रान",
+  "topic_tags": [
+   "#Gibran",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Benjamin Franklin",
+  "source": "As quoted in Dictionary of Thoughts (1908) by Tryon Edwards, p. 22 (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-franklin-4ac24dd0-en",
+  "lang": "en",
+  "hook": "Benjamin Franklin said:",
+  "lines": [
+   "Do not anticipate trouble,",
+   "or worry about what",
+   "may never happen.",
+   "Keep in the sunlight."
+  ],
+  "subtitle": "मुसीबत का अनुमान न लगाएं, या उसकी चिंता न करें जो कभी न हो। धूप में बने रहें।",
+  "author": "Benjamin Franklin",
+  "topic_tags": [
+   "#Franklin",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Benjamin Franklin",
+  "source": "As quoted in Dictionary of Thoughts (1908) by Tryon Edwards, p. 22 (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-franklin-4ac24dd0-hi",
+  "lang": "hi",
+  "hook": "बेंजामिन फ्रैंकलिन कहते हैं:",
+  "lines": [
+   "मुसीबत का अनुमान न लगाएं,",
+   "या उसकी चिंता न करें",
+   "जो कभी न हो।",
+   "धूप में बने रहें।"
+  ],
+  "subtitle": "Do not anticipate trouble, or worry about what may never happen. Keep in the sunlight.",
+  "author": "बेंजामिन फ्रैंकलिन",
+  "topic_tags": [
+   "#Franklin",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "Benjamin Franklin",
+  "source": "Preface, Poor Richard's Almanack (1758) (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-franklin-8906c0c4-en",
+  "lang": "en",
+  "hook": "Benjamin Franklin said:",
+  "lines": [
+   "A penny saved",
+   "is a penny got."
+  ],
+  "subtitle": "एक पैसे की बचत एक पैसे की कमाई है।",
+  "author": "Benjamin Franklin",
+  "topic_tags": [
+   "#Franklin",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "Benjamin Franklin",
+  "source": "Preface, Poor Richard's Almanack (1758) (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-franklin-8906c0c4-hi",
+  "lang": "hi",
+  "hook": "बेंजामिन फ्रैंकलिन कहते हैं:",
+  "lines": [
+   "एक पैसे की बचत",
+   "एक पैसे की कमाई है।"
+  ],
+  "subtitle": "A penny saved is a penny got.",
+  "author": "बेंजामिन फ्रैंकलिन",
+  "topic_tags": [
+   "#Franklin",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "Fortune of the Republic (1878) (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-c02d0021-en",
+  "lang": "en",
+  "hook": "Ralph Waldo Emerson said:",
+  "lines": [
+   "What is a weed?",
+   "A plant whose virtues",
+   "have yet to be discovered."
+  ],
+  "subtitle": "खरपतवार क्या है? एक पौधा जिसके गुणों की खोज होना अभी बाकी है।",
+  "author": "Ralph Waldo Emerson",
+  "topic_tags": [
+   "#Emerson",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "Fortune of the Republic (1878) (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-c02d0021-hi",
+  "lang": "hi",
+  "hook": "राल्फ वाल्डो इमर्सन कहते हैं:",
+  "lines": [
+   "खरपतवार क्या है?",
+   "एक पौधा जिसके गुणों की",
+   "खोज होना अभी बाकी है।"
+  ],
+  "subtitle": "What is a weed? A plant whose virtues have yet to be discovered.",
+  "author": "राल्फ वाल्डो इमर्सन",
+  "topic_tags": [
+   "#Emerson",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "December 20, 1822 (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-9bb36054-en",
+  "lang": "en",
+  "hook": "Ralph Waldo Emerson said:",
+  "lines": [
+   "To different minds,",
+   "the same world is",
+   "a hell, and a heaven."
+  ],
+  "subtitle": "अलग-अलग सोच के लिए, वही दुनिया एक नर्क है, और एक स्वर्ग भी।",
+  "author": "Ralph Waldo Emerson",
+  "topic_tags": [
+   "#Emerson",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "December 20, 1822 (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-9bb36054-hi",
+  "lang": "hi",
+  "hook": "राल्फ वाल्डो इमर्सन कहते हैं:",
+  "lines": [
+   "अलग-अलग सोच के लिए,",
+   "वही दुनिया एक नर्क है,",
+   "और एक स्वर्ग भी।"
+  ],
+  "subtitle": "To different minds, the same world is a hell, and a heaven.",
+  "author": "राल्फ वाल्डो इमर्सन",
+  "topic_tags": [
+   "#Emerson",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "April 12, 1834 (via Wikiquote)",
+  "mood": "rising",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-c96c2f87-en",
+  "lang": "en",
+  "hook": "Ralph Waldo Emerson said:",
+  "lines": [
+   "We are always",
+   "getting ready to live,",
+   "but never living."
+  ],
+  "subtitle": "हम हमेशा जीने की तैयारी ही करते रहते हैं, पर कभी जीते नहीं।",
+  "author": "Ralph Waldo Emerson",
+  "topic_tags": [
+   "#Emerson",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "April 12, 1834 (via Wikiquote)",
+  "mood": "rising",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-c96c2f87-hi",
+  "lang": "hi",
+  "hook": "राल्फ वाल्डो इमर्सन कहते हैं:",
+  "lines": [
+   "हम हमेशा जीने की",
+   "तैयारी ही करते रहते हैं,",
+   "पर कभी जीते नहीं।"
+  ],
+  "subtitle": "We are always getting ready to live, but never living.",
+  "author": "राल्फ वाल्डो इमर्सन",
+  "topic_tags": [
+   "#Emerson",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "May 25, 1843 (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-1ab87b74-en",
+  "lang": "en",
+  "hook": "Ralph Waldo Emerson said:",
+  "lines": [
+   "The sky is the",
+   "daily bread of the eyes."
+  ],
+  "subtitle": "आकाश आँखों की रोज़ाना की रोटी है।",
+  "author": "Ralph Waldo Emerson",
+  "topic_tags": [
+   "#Emerson",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "May 25, 1843 (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-1ab87b74-hi",
+  "lang": "hi",
+  "hook": "राल्फ वाल्डो इमर्सन कहते हैं:",
+  "lines": [
+   "आकाश आँखों की",
+   "रोज़ाना की रोटी है।"
+  ],
+  "subtitle": "The sky is the daily bread of the eyes.",
+  "author": "राल्फ वाल्डो इमर्सन",
+  "topic_tags": [
+   "#Emerson",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "1863 (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-5d67c729-en",
+  "lang": "en",
+  "hook": "Ralph Waldo Emerson said:",
+  "lines": [
+   "You can take better care",
+   "of your secret",
+   "than another can."
+  ],
+  "subtitle": "आप अपने रहस्य की देखभाल किसी और की तुलना में बेहतर कर सकते हैं।",
+  "author": "Ralph Waldo Emerson",
+  "topic_tags": [
+   "#Emerson",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Ralph Waldo Emerson",
+  "source": "1863 (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-emerson-5d67c729-hi",
+  "lang": "hi",
+  "hook": "राल्फ वाल्डो इमर्सन कहते हैं:",
+  "lines": [
+   "आप अपने रहस्य की",
+   "देखभाल किसी और की तुलना",
+   "में बेहतर कर सकते हैं।"
+  ],
+  "subtitle": "You can take better care of your secret than another can.",
+  "author": "राल्फ वाल्डो इमर्सन",
+  "topic_tags": [
+   "#Emerson",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Henry David Thoreau",
+  "source": "April 20, 1840 (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-thoreau-0d1c1c96-en",
+  "lang": "en",
+  "hook": "Henry David Thoreau said:",
+  "lines": [
+   "An early morning walk",
+   "is a blessing",
+   "for the whole day."
+  ],
+  "subtitle": "सुबह की सैर पूरे दिन के लिए एक आशीर्वाद है।",
+  "author": "Henry David Thoreau",
+  "topic_tags": [
+   "#Thoreau",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Henry David Thoreau",
+  "source": "April 20, 1840 (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-thoreau-0d1c1c96-hi",
+  "lang": "hi",
+  "hook": "हेनरी डेविड थोरो कहते हैं:",
+  "lines": [
+   "सुबह की सैर पूरे",
+   "दिन के लिए",
+   "एक आशीर्वाद है।"
+  ],
+  "subtitle": "An early morning walk is a blessing for the whole day.",
+  "author": "हेनरी डेविड थोरो",
+  "topic_tags": [
+   "#Thoreau",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Henry David Thoreau",
+  "source": "March 11, 1856 (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-thoreau-9e06538e-en",
+  "lang": "en",
+  "hook": "Henry David Thoreau said:",
+  "lines": [
+   "That man is the richest",
+   "whose pleasures",
+   "are the cheapest."
+  ],
+  "subtitle": "वह व्यक्ति सबसे अमीर है जिसके सुख सबसे सस्ते हैं।",
+  "author": "Henry David Thoreau",
+  "topic_tags": [
+   "#Thoreau",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Henry David Thoreau",
+  "source": "March 11, 1856 (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-thoreau-9e06538e-hi",
+  "lang": "hi",
+  "hook": "हेनरी डेविड थोरो कहते हैं:",
+  "lines": [
+   "वह व्यक्ति सबसे अमीर है",
+   "जिसके सुख",
+   "सबसे सस्ते हैं।"
+  ],
+  "subtitle": "That man is the richest whose pleasures are the cheapest.",
+  "author": "हेनरी डेविड थोरो",
+  "topic_tags": [
+   "#Thoreau",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Henry David Thoreau",
+  "source": "Wikiquote (sourced)",
+  "mood": "rising",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-thoreau-78e43f21-en",
+  "lang": "en",
+  "hook": "Henry David Thoreau said:",
+  "lines": [
+   "This world is but canvas",
+   "to our imaginations."
+  ],
+  "subtitle": "यह दुनिया हमारी कल्पनाओं के लिए सिर्फ एक कैनवास है।",
+  "author": "Henry David Thoreau",
+  "topic_tags": [
+   "#Thoreau",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Henry David Thoreau",
+  "source": "Wikiquote (sourced)",
+  "mood": "rising",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-thoreau-78e43f21-hi",
+  "lang": "hi",
+  "hook": "हेनरी डेविड थोरो कहते हैं:",
+  "lines": [
+   "यह दुनिया हमारी",
+   "कल्पनाओं के लिए",
+   "सिर्फ एक कैनवास है।"
+  ],
+  "subtitle": "This world is but canvas to our imaginations.",
+  "author": "हेनरी डेविड थोरो",
+  "topic_tags": [
+   "#Thoreau",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Henry David Thoreau",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-thoreau-3e0ab61a-en",
+  "lang": "en",
+  "hook": "Henry David Thoreau said:",
+  "lines": [
+   "Dreams are the touchstones",
+   "of our characters."
+  ],
+  "subtitle": "सपने हमारे चरित्र की असली कसौटी होते हैं।",
+  "author": "Henry David Thoreau",
+  "topic_tags": [
+   "#Thoreau",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Henry David Thoreau",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-thoreau-3e0ab61a-hi",
+  "lang": "hi",
+  "hook": "हेनरी डेविड थोरो कहते हैं:",
+  "lines": [
+   "सपने हमारे चरित्र की",
+   "असली कसौटी होते हैं।"
+  ],
+  "subtitle": "Dreams are the touchstones of our characters.",
+  "author": "हेनरी डेविड थोरो",
+  "topic_tags": [
+   "#Thoreau",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "Abraham Lincoln",
+  "source": "Speech in the House of Representatives (20 June 1848) (via Wikiquote)",
+  "mood": "rising",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-lincoln-2b89e0f7-en",
+  "lang": "en",
+  "hook": "Abraham Lincoln said:",
+  "lines": [
+   "Determine that the thing",
+   "can and shall be done,",
+   "and then we shall",
+   "find the way."
+  ],
+  "subtitle": "तय कर लें कि काम किया जा सकता है और होगा, फिर हमें रास्ता मिल ही जाएगा।",
+  "author": "Abraham Lincoln",
+  "topic_tags": [
+   "#Lincoln",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "Abraham Lincoln",
+  "source": "Speech in the House of Representatives (20 June 1848) (via Wikiquote)",
+  "mood": "rising",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-lincoln-2b89e0f7-hi",
+  "lang": "hi",
+  "hook": "अब्राहम लिंकन कहते हैं:",
+  "lines": [
+   "तय कर लें कि काम",
+   "किया जा सकता है और होगा,",
+   "फिर हमें रास्ता",
+   "मिल ही जाएगा।"
+  ],
+  "subtitle": "Determine that the thing can and shall be done, and then we shall find the way.",
+  "author": "अब्राहम लिंकन",
+  "topic_tags": [
+   "#Lincoln",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Abraham Lincoln",
+  "source": "Letter to Joseph Gillespie (13 July 1849) (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-lincoln-d44e8205-en",
+  "lang": "en",
+  "hook": "Abraham Lincoln said:",
+  "lines": [
+   "The better part",
+   "of one's life consists",
+   "of his friendships."
+  ],
+  "subtitle": "किसी के जीवन का सबसे बेहतर हिस्सा उसकी मित्रता से बनता है।",
+  "author": "Abraham Lincoln",
+  "topic_tags": [
+   "#Lincoln",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Abraham Lincoln",
+  "source": "Letter to Joseph Gillespie (13 July 1849) (via Wikiquote)",
+  "mood": "gentle",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-lincoln-d44e8205-hi",
+  "lang": "hi",
+  "hook": "अब्राहम लिंकन कहते हैं:",
+  "lines": [
+   "किसी के जीवन का",
+   "सबसे बेहतर हिस्सा उसकी",
+   "मित्रता से बनता है।"
+  ],
+  "subtitle": "The better part of one's life consists of his friendships.",
+  "author": "अब्राहम लिंकन",
+  "topic_tags": [
+   "#Lincoln",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Abraham Lincoln",
+  "source": "Letter to Edwin Stanton (14 July 1864); published in Abraham Lincoln: A History (1890) by John Hay (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-lincoln-4bc5804a-en",
+  "lang": "en",
+  "hook": "Abraham Lincoln said:",
+  "lines": [
+   "Truth is generally",
+   "the best vindication",
+   "against slander."
+  ],
+  "subtitle": "सत्य आमतौर पर झूठे आरोपों के खिलाफ सबसे अच्छा बचाव है।",
+  "author": "Abraham Lincoln",
+  "topic_tags": [
+   "#Lincoln",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Abraham Lincoln",
+  "source": "Letter to Edwin Stanton (14 July 1864); published in Abraham Lincoln: A History (1890) by John Hay (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-lincoln-4bc5804a-hi",
+  "lang": "hi",
+  "hook": "अब्राहम लिंकन कहते हैं:",
+  "lines": [
+   "सत्य आमतौर पर",
+   "झूठे आरोपों के खिलाफ",
+   "सबसे अच्छा बचाव है।"
+  ],
+  "subtitle": "Truth is generally the best vindication against slander.",
+  "author": "अब्राहम लिंकन",
+  "topic_tags": [
+   "#Lincoln",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "Theodore Roosevelt",
+  "source": "As quoted by Jacob A. Riis in Theodore Roosevelt, the Citizen (1904), chapter XVI A Young Men's Hero (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-roosevelt-253418cb-en",
+  "lang": "en",
+  "hook": "Theodore Roosevelt said:",
+  "lines": [
+   "The only man",
+   "who makes no mistakes",
+   "is the man",
+   "who never does anything."
+  ],
+  "subtitle": "वही व्यक्ति गलती नहीं करता जो कभी कुछ नहीं करता।",
+  "author": "Theodore Roosevelt",
+  "topic_tags": [
+   "#Roosevelt",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "work",
+  "author_en": "Theodore Roosevelt",
+  "source": "As quoted by Jacob A. Riis in Theodore Roosevelt, the Citizen (1904), chapter XVI A Young Men's Hero (via Wikiquote)",
+  "mood": "uplifting",
+  "added": "2026-12-14",
+  "famous": true,
+  "id": "wq-roosevelt-253418cb-hi",
+  "lang": "hi",
+  "hook": "थियोडोर रूजवेल्ट कहते हैं:",
+  "lines": [
+   "वही व्यक्ति गलती",
+   "नहीं करता जो",
+   "कभी कुछ",
+   "नहीं करता।"
+  ],
+  "subtitle": "The only man who makes no mistakes is the man who never does anything.",
+  "author": "थियोडोर रूजवेल्ट",
+  "topic_tags": [
+   "#Roosevelt",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
   "_meta": true,
-  "updated": "2026-12-14T00:30:12+00:00"
+  "updated": "2026-12-14T03:30:23+00:00"
  }
 ]
