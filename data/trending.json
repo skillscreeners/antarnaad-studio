@@ -1139,5 +1139,64 @@
    },
    "news_hook": "गोआ के वैज्ञानिक ने खोजी खगोलीय घटना:"
   }
+ ],
+ "2026-12-14": [
+  {
+   "id": "ai-hi-work-473c3bf6",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "खास संदेश:",
+   "lines": [
+    "एक ही लक्ष्य चुनो,",
+    "सारा ध्यान वहीं लगाओ,",
+    "सफलता का यही,",
+    "सबसे सरल रास्ता है।"
+   ],
+   "subtitle": "Choose one goal, focus entirely on it; this is the simplest path to success.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "calm",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Kohli scores 56th ODI hundred, surpasses Tendulkar’s record - The Hindu",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMW53c2I4SGI5c1Y5V05TT0RXV2JhWVJTcDhHUHpzLXV2cllHZ1NZYzlJdFZ5RllZTXk3R0lxV3FKRmZTbXVObDNZZTZDY2g4bnhLSEU5cW5IR1ZXaENXV1k0Q2xuSU9Cb25Rczc0MXBhRGp0QWh0Sk0wbmpuVGlROHVocFFwZjRfWjFzbUZXNWFLSzlnbXdPZmRONVhIMU1SYVV0REFUMVZnWDVoZTIxaGtkVmY5RFnSAb4BQVVfeXFMT3lyTlR2QVRHS1M1R2FLeUFIQVV1YzBDakRGWm9NSktTVWFBTmJOUnczM01qTTNkRG1OYTJRTV9DZXlmQ21WUV9fSGh6QXFtLVBUV19tX2JDVld5bVUzRzlkZWtjTkVvbk1ETldjZjM5ZDNPaXl0ejVsUlJYbkdqeDE4azNMcl9FV1ZaMmFpOFZFV2c3RjFGbFcxbFVMY1FfbGJsbVlQNmFNS1o0NE94TG9oR25OZkhDUnlhTUVGZw?oc=5"
+   },
+   "news_hook": "विराट कोहली ने तोड़ा सचिन तेंदुलकर का रिकॉर्ड:"
+  },
+  {
+   "theme": "life",
+   "author_en": "Albert Einstein",
+   "source": "In answer to a question asked by the editors of Youth, a journal of Young Israel of Williamsburg, NY. Quoted in the New  (via Wikiquote)",
+   "mood": "uplifting",
+   "added": "2026-12-04",
+   "famous": true,
+   "id": "wq-einstein-27bca062-hi",
+   "lang": "hi",
+   "hook": "अल्बर्ट आइंस्टीन कहते हैं:",
+   "lines": [
+    "दूसरों के लिए जिया गया जीवन",
+    "ही सार्थक जीवन है।"
+   ],
+   "subtitle": "Only a life lived for others is a life worthwhile.",
+   "author": "अल्बर्ट आइंस्टीन",
+   "topic_tags": [
+    "#Einstein",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Nellore Teacher Inspires Village Children To Dream Of Space - Deccan Chronicle",
+    "source": "Deccan Chronicle",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORS1Ca1hqSF9BX1dHQ1o2WlVja3JfTnk4QlhORk5Ed2MwdjFKdDBYamtQWmFzdmNkMnRIWm1vdkRHa3M3Umw5Sm53Z3JncjZLRkdtQV9aWUZpbzU4MUk4V0pEd3hqSzh0amcwU0U1ZkoyZW5UclJMTEZfRWpCclJJN2pjendrbHFFaUNUbGk2QWJRWmZiekhENXNqZWxERm1yV1V5S0tlZm1YMnBoNi1ibnM0RGszZko5TjJuY0VGR3ZXbTltZjRHRUhn0gHPAUFVX3lxTE1WanVvTzVvd2stTzBxcEZZM1RXOE9Fdi1FNXU4UmNucFh6cXZ3NXUtbFpOdUtCdkpKRzU2TjFsQVNNYlVLRWZWZE82VTc3WUp5TE1XdUpraDh3VVprTkVpazNDV3hORWloU24wTHhCbDNNM05HdVN0cGczVWk4djhTUS1Fa1ZxajREWmhSNDlMTGRwQ0c5c1kwUjBkRTd1eG9pc1QtU2pGWm9VT1VrdXNWTS1abnVXTXRPZFZKM3Z0WDdqeDFfQnRoRWRPeFdyNA?oc=5"
+   },
+   "news_hook": "नेल्लोर के शिक्षक ने बच्चों को प्रेरित किया:"
+  }
  ]
 }
