@@ -1258,5 +1258,66 @@
    },
    "news_hook": "वर्ल्ड स्क्वैश में भारत की शानदार जीतें:"
   }
+ ],
+ "2026-12-16": [
+  {
+   "id": "ai-hi-work-3b0e3154",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "अमल करें:",
+   "lines": [
+    "बोलने से ज़्यादा,",
+    "कर दिखाने में यकीन रखो,",
+    "क्योंकि दुनिया सुनने से,",
+    "ज़्यादा देखना पसंद करती है।"
+   ],
+   "subtitle": "Believe more in doing than in speaking, because the world prefers seeing over hearing.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "raga",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Vijay Hazare Trophy: Sai Sudharsan scripts history with 231, breaks Travis Head's world record - The Times of India",
+    "source": "The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTlM3VjVTM29hQk5SeGVRbWdIbktZV09oNEV6RHlRcjNMS01NYkk5NnZYRG14NV85T1RITFllcjdEbGNCMS1Cbld5T3NKTzhEUFRTTnZ1d2lpNkRmTGJNR0djTFQxQ3p4VGpBMkdvZS1mellMUFUxWW13RTk5ZUFYdWdWU3N3OXRBVFJNeGxfa1hULWV0WFVVOFYwRjROWGdUWlloU1dvTEg5aXdhSnNMUnVtNExJWG53RWdBSXVEektVdUp6bWtKQ1F0REdSSmlvRFlvT0s1b0x3NUs1LU5xLU1vak82ckRVQllMNTNYX1VUdDFpRXdpbmxDN1ZvR2Y4NlB3?oc=5"
+   },
+   "news_hook": "साई सुदर्शन ने बनाया विश्व रिकॉर्ड:"
+  },
+  {
+   "theme": "life",
+   "author_en": "Kahlil Gibran",
+   "source": "A Handful of Sand on the Shore, as quoted in Alterquest: the Alternative Quest for Answers (2006) by Karen Fiala, p. 127 (via Wikiquote)",
+   "mood": "uplifting",
+   "added": "2026-12-14",
+   "famous": true,
+   "id": "wq-gibran-9f0b97a9-en",
+   "lang": "en",
+   "hook": "Kahlil Gibran said:",
+   "lines": [
+    "Progress lies not in",
+    "enhancing what is,",
+    "but in advancing toward",
+    "what will be."
+   ],
+   "subtitle": "प्रगति वर्तमान को सँवारने में नहीं, बल्कि भविष्य की ओर बढ़ने में है।",
+   "author": "Kahlil Gibran",
+   "topic_tags": [
+    "#Gibran",
+    "#Quotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos - Space",
+    "source": "Space",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjAwUHBKdDhCNEpKRDNBNGQ4WUEyZF9fZHZTX0tnWnc3Vm5GTHV2YW5aNGxkc1A4VVFFaTdyaGJrekhjblFpZEVOM1VDSUFkRE51NDBIazJONlp6M1dYYUdYbHBORXQ0dTF3NWVReEdlRWY1aW51NTc0OHNjRDNHRWhqN2w1cUNPVG1vYmpRWWlsZFVBdTR4RWJaY3M2cnpmbEE5ZnNLX1lXRUJCR1I4cWF3LW1tdzZZRW9fY2Nld1NvVkY0OUgyNTdCX2tHcTFXc1pxRjhLRDg?oc=5"
+   },
+   "news_hook": "NASA's Roman Telescope reaches its spot:"
+  }
  ]
 }
