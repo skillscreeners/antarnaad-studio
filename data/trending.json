@@ -1319,5 +1319,63 @@
    },
    "news_hook": "NASA's Roman Telescope reaches its spot:"
   }
+ ],
+ "2026-12-17": [
+  {
+   "id": "gita-2-47",
+   "pillar": "Subah ka Vichar",
+   "lang": "hi",
+   "hook": "गीता का सबसे बड़ा सूत्र",
+   "lines": [
+    "कर्मण्येवाधिकारस्ते",
+    "मा फलेषु कदाचन।"
+   ],
+   "subtitle": "तुम्हारा अधिकार कर्म पर है, उसके फल पर नहीं।",
+   "author": "श्रीमद्भगवद्गीता 2.47",
+   "author_en": "Bhagavad Gita 2.47",
+   "source": "Bhagavad Gita, Chapter 2, Verse 47",
+   "topic_tags": [
+    "#BhagavadGita",
+    "#Karma",
+    "#InTheNews"
+   ],
+   "theme": "work",
+   "news": {
+    "title": "Rohit's 179 takes India to series-levelling win despite late Wellalage fight - Cricbuzz",
+    "source": "Cricbuzz",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZVhsajljVmgzTWQwSlFrVFJVcnl1WVRHUG14OGJJcVkxWDk2OU1TMldXN29EbzF3OU5BMUlrWDFhNmVUWDBvRkpKSWxPem51RXA5OXRWU3NFZzd4TUdxWmZ4eC1DZkExc2pXbjZKSjhRT3RGLXNGdXowa0lfejBEcU0yWjliNkE3dHJVdjhfUkFXYl82UkxaWHZUbFBnU2dsRWJQM2ZFMmxGUDk5TWwteWFZVEtZY3NKR0FPSA?oc=5"
+   },
+   "news_hook": "रोहित के 179 रन से भारत को मिली जीत:"
+  },
+  {
+   "theme": "life",
+   "author_en": "Kahlil Gibran",
+   "source": "A Handful of Sand on the Shore, as quoted in Alterquest: the Alternative Quest for Answers (2006) by Karen Fiala, p. 127 (via Wikiquote)",
+   "mood": "uplifting",
+   "added": "2026-12-14",
+   "famous": true,
+   "id": "wq-gibran-9f0b97a9-hi",
+   "lang": "hi",
+   "hook": "खलील जिब्रान कहते हैं:",
+   "lines": [
+    "प्रगति वर्तमान को",
+    "सँवारने में नहीं,",
+    "बल्कि भविष्य की ओर",
+    "बढ़ने में है।"
+   ],
+   "subtitle": "Progress lies not in enhancing what is, but in advancing toward what will be.",
+   "author": "खलील जिब्रान",
+   "topic_tags": [
+    "#Gibran",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR",
+    "source": "News On AIR",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5"
+   },
+   "news_hook": "भूटान अब मलेरिया मुक्त घोषित:"
+  }
  ]
 }
