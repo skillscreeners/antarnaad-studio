@@ -1377,5 +1377,62 @@
    },
    "news_hook": "भूटान अब मलेरिया मुक्त घोषित:"
   }
+ ],
+ "2026-12-18": [
+  {
+   "id": "gita-2-47",
+   "pillar": "Subah ka Vichar",
+   "lang": "hi",
+   "hook": "गीता का सबसे बड़ा सूत्र",
+   "lines": [
+    "कर्मण्येवाधिकारस्ते",
+    "मा फलेषु कदाचन।"
+   ],
+   "subtitle": "तुम्हारा अधिकार कर्म पर है, उसके फल पर नहीं।",
+   "author": "श्रीमद्भगवद्गीता 2.47",
+   "author_en": "Bhagavad Gita 2.47",
+   "source": "Bhagavad Gita, Chapter 2, Verse 47",
+   "topic_tags": [
+    "#BhagavadGita",
+    "#Karma",
+    "#InTheNews"
+   ],
+   "theme": "work",
+   "news": {
+    "title": "Rohit Sharma's 179-run masterclass powers India to 96-run win over Sri Lanka in Bengaluru ODI - Deccan Herald",
+    "source": "Deccan Herald",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVy1RaW4tREpYTUhtYkctWmc1MDNYQjNPQWIzcTlSRmoyR3lpQzR1OWdwRlFYdmhFcWhzc2FlaDdJSHNQUjZSUFhTNDliWTFjVGlXTzVsRWIxdnVBWk1mYmlsS2JTRjNlTFk2TVRpblRJRVRrRDVxLTZQVWpfS3lBUURLdElvWXFGRy1heUFzVE96R1RORnhRSXRPLWlJV3Q2OXU1T0xyQTE4MUhxOElRSUJGcFRDdzVVTExVUUM3cllCNy1rOHRYbXY1NDY0a0xPQnkyalpZbGdKNlBp?oc=5"
+   },
+   "news_hook": "भारत की श्रीलंका पर 96 रनों से जीत:"
+  },
+  {
+   "theme": "life",
+   "author_en": "Leonardo da Vinci",
+   "source": "Wikiquote (sourced)",
+   "mood": "calm",
+   "added": "2026-12-04",
+   "famous": true,
+   "id": "wq-vinci-31fac3a1-en",
+   "lang": "en",
+   "hook": "Leonardo da Vinci said:",
+   "lines": [
+    "Constancy does not begin,",
+    "but is that",
+    "which perseveres."
+   ],
+   "subtitle": "स्थिरता शुरुआत नहीं है, बल्कि वह है जो अंत तक बनी रहती है।",
+   "author": "Leonardo da Vinci",
+   "topic_tags": [
+    "#Vinci",
+    "#Quotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts | The Daily Guardian - newspaper - Magzter",
+    "source": "Magzter",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5"
+   },
+   "news_hook": "Bhutan is now certified malaria-free:"
+  }
  ]
 }
