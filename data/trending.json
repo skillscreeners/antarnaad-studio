@@ -1434,5 +1434,65 @@
    },
    "news_hook": "Bhutan is now certified malaria-free:"
   }
+ ],
+ "2026-12-19": [
+  {
+   "id": "neeraj-keepworking",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Neeraj Chopra to young athletes:",
+   "lines": [
+    "Whatever facility you have,",
+    "just keep working.",
+    "There will be a time",
+    "when you will win."
+   ],
+   "subtitle": "जो सुविधा है उसी में मेहनत करते रहो, एक दिन जीत ज़रूर होगी।",
+   "author": "Neeraj Chopra",
+   "author_en": "Neeraj Chopra",
+   "source": "Lokmat Times, 17 Aug 2024",
+   "topic_tags": [
+    "#NeerajChopra",
+    "#KeepGoing",
+    "#InTheNews"
+   ],
+   "mood": "uplifting",
+   "news": {
+    "title": "India win historic bronze at Squash Team World Championships; Ludvigsens to coach Sindhu, Ayush: Indian Sports, December 18 - ESPN India",
+    "source": "ESPN India",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcUF4Y25ZWW9MV2JOSnprUHgxdTkzb3hXNGtFSlhGWVRnRTFUZkJjZFJNVG9ER1dpaHZTNklZVHoxMldzTWtRbV9vX3ktWF9Rcmhmem9SVFVwbnpmVUF6cWJuckk0SW1HZlRJUXQ3MWI4QWhPRHNiOEwyT2Fza0ltb3U3bnJxSUk1c05SV09naHhmN3FCcDRWOHlxcEwtR1lwWGJIak9QZTAyZ0tmd01UbGlFbGhhdGdpZlpmVUF2U3BGc0VtcUVfWVB3WF9qOGdJWkJUaEdrVDVDMGgybHlJRA?oc=5"
+   },
+   "news_hook": "India wins bronze at Squash World Champs:"
+  },
+  {
+   "theme": "work",
+   "author_en": "Isaac Newton",
+   "source": "Reply upon being asked how he made his discoveries, as quoted in \"Biographia Britannica: Or the Lives of the Most Eminen (via Wikiquote)",
+   "mood": "calm",
+   "added": "2026-12-04",
+   "famous": true,
+   "id": "wq-newton-85648118-hi",
+   "lang": "hi",
+   "hook": "आइजैक न्यूटन कहते हैं:",
+   "lines": [
+    "मैं विषय को हमेशा अपने",
+    "सामने रखता हूँ, और ज्ञान की",
+    "पहली किरण के धीरे-धीरे",
+    "प्रकट होने की प्रतीक्षा करता हूँ।"
+   ],
+   "subtitle": "I keep the subject constantly before me, and wait 'till the first dawnings open slowly, by little and little, into a full and clear light.",
+   "author": "आइजैक न्यूटन",
+   "topic_tags": [
+    "#Newton",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Astronomers discover most pristinegalaxy created after Big Bang - The Hitavada",
+    "source": "The Hitavada",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam51OC1PSzgyTVgzcU0wdjRKbjZnbjlJZk56U0hBRGFkVUVxYWJLbklRYlQ2ZVNIZW8yTTBkSGdScFJ2d1JMNU9iTlB3TFNtdXMwZWplSE5SckZGXzVNamJ0YTRYM0QwQm1WWWl3RXRwYllURWM5bG9aUUE5Qk5CeGs0QmJXS0NNeFdsMU10dGxJT2NvUU0yQkZ4dmlIVDNpZzFNMm9MVGFNaWZFUkxBRkhNYnY?oc=5"
+   },
+   "news_hook": "ब्रह्मांड की सबसे पुरानी गैलेक्सी की खोज:"
+  }
  ]
 }
