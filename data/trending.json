@@ -1495,5 +1495,64 @@
    "news_hook": "ब्रह्मांड की सबसे पुरानी गैलेक्सी की खोज:"
   }
  ],
- "2026-12-20": []
+ "2026-12-20": [],
+ "2026-12-21": [
+  {
+   "id": "ai-hi-work-3b0e3154",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "अमल करें:",
+   "lines": [
+    "बोलने से ज़्यादा,",
+    "कर दिखाने में यकीन रखो,",
+    "क्योंकि दुनिया सुनने से,",
+    "ज़्यादा देखना पसंद करती है।"
+   ],
+   "subtitle": "Believe more in doing than in speaking, because the world prefers seeing over hearing.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "raga",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Virat Kohli scripts history, draws level with Don Bradman with unbeaten century against Sri Lanka - The Times of India",
+    "source": "The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOQzRvY3RfX0NJY1k0U09CQlZUVW1DOTZkbUdUQ2dGQmRLTXJoQWVMVGMzcEx2RzYzQ1JNNEdiTTJ4bXAtazRZOGQxdDJMa0FkSGVoazhMbVg5eVppMmZQS3VFNXFLbWp3R204TGtmclNHTDNEdDdPTHRGZkZ4MmhhcktMbDYySWNDMGh0M0JBUkNIT1lUTEdiTGQ0RE5IOWxxcFkwNmRfc1pCcGt1UDBuVWtDZXdmbFJsX0xENldXRFAwZzN6UnRaTExKNm5Cd0ZJdjZvOFk3TnhyeXVscm5rRERQN0VjZmFOcTdVaFBGZ0l0VUlOaDJRUVdZcDFCMEhTVjNtUk5jUVhvUm42Qk1DNWtLWEpUMzFwQVdIYg?oc=5"
+   },
+   "news_hook": "विराट कोहली ने रचा इतिहास:"
+  },
+  {
+   "theme": "life",
+   "author_en": "Henry David Thoreau",
+   "source": "Wikiquote (sourced)",
+   "mood": "rising",
+   "added": "2026-12-14",
+   "famous": true,
+   "id": "wq-thoreau-78e43f21-en",
+   "lang": "en",
+   "hook": "Henry David Thoreau said:",
+   "lines": [
+    "This world is but canvas",
+    "to our imaginations."
+   ],
+   "subtitle": "यह दुनिया हमारी कल्पनाओं के लिए सिर्फ एक कैनवास है।",
+   "author": "Henry David Thoreau",
+   "topic_tags": [
+    "#Thoreau",
+    "#Quotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars - Good News Network",
+    "source": "Good News Network",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYm9nTGY5LWFfUlctMmhCNDA2Tzl4MmQwSnZrb0NOd19iamlaTHNoSEpJUjJnSHRmLUQ4ajREN0dLSWZjTldIVGppekNudkNVb2VxSlZpRnNObjU0RkFNT2F2ZFM1ZnVfQnFaczhlZWFMS3ZMazRBbjByNnREZk1qSGQ4SnFtNjBnTGpaRmdaZndJZk1SWTJwWQ?oc=5"
+   },
+   "news_hook": "NASA's star-made Christmas tree:"
+  }
+ ]
 }
