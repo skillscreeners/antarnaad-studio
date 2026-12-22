@@ -1554,5 +1554,65 @@
    },
    "news_hook": "NASA's star-made Christmas tree:"
   }
+ ],
+ "2026-12-22": [
+  {
+   "id": "ai-hi-work-af56c72d",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "मिलकर चलो:",
+   "lines": [
+    "अकेले चलना आसान है,",
+    "पर दूर तक जाने के लिए,",
+    "अपनों का साथ और,",
+    "सहयोग ज़रूरी है।"
+   ],
+   "subtitle": "Walking alone is easy, but to go far, the support and cooperation of others is necessary.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "uplifting",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Gambhir Hails India's 'Collective Effort' After SL ODI Series Win - Rediff.com",
+    "source": "Rediff.com",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYl9laFU5dzUzRmJIbXlNSm5abDhicnJnd1VBdEJpcU5IbzdGU285M0VVb0RMQnZKb0NkazNsajN0djhtTkpoS3lpRjlmNWhWeGtJRWh4Z1FNamJheVA3V0YzcFVZcmwyUHg0X1pZX1g5MnFRRFdEMEtXZ0ZHYWVueVhlM2FVM2xmWjNEb3lUNllWOGxud2ptblpQS2UwVjE5dDVpdTBJYkRKTHhVeXhlYjU5MDVaLUJfRjYwSHhfRGpJeFI2WEdTelJJZknSAc8BQVVfeXFMUEZsT0ZfcjBxaUtVOTBsd19ZTDZVS3NVOGJzZHJRdHVpaUFZaTNRVDRDa1ZwbnRmQm9UZG1JOW9LTmFXczlucWZ1LWNvRWljZjhxLWhGMnZBSk43c0R4ZW9odDBpOGgzUWlHM1NOYm9pNWV2SThMVHY4ZVllcXA2NmVjU2UxZ1ltbmEzMUhCWno3TGZ6eWxFX3RCa3Y0S3dSbFA3RGZQTTBXNGl1ZEVlQllFRU05YlhIV21hYjNCVVg0eHd3bmJfbXpCaG5LMDYw?oc=5"
+   },
+   "news_hook": "टीम इंडिया ने जीती श्रीलंका से वनडे सीरीज:"
+  },
+  {
+   "theme": "life",
+   "author_en": "Henry David Thoreau",
+   "source": "Wikiquote (sourced)",
+   "mood": "rising",
+   "added": "2026-12-14",
+   "famous": true,
+   "id": "wq-thoreau-78e43f21-hi",
+   "lang": "hi",
+   "hook": "हेनरी डेविड थोरो कहते हैं:",
+   "lines": [
+    "यह दुनिया हमारी",
+    "कल्पनाओं के लिए",
+    "सिर्फ एक कैनवास है।"
+   ],
+   "subtitle": "This world is but canvas to our imaginations.",
+   "author": "हेनरी डेविड थोरो",
+   "topic_tags": [
+    "#Thoreau",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "NASA astronaut shares mesmerizing photo of moonlight glinting off Bangladesh’s rivers from space - Starlust.org",
+    "source": "Starlust.org",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN0E5MG5Kbjg5ZklUZnkwT2hpMmtMNEc5ZlotN1dEdlRoMXpGRTlIeE1VRGFydVZxcmYwYlNidXUtTi14dlBLaF8wSUhYbFpxa25OZTl3WXNCVTRqdU52dTk3cGVlNzlyTVFsTEhjZFVGUExQdmU2ekdSUThhWGpqbkpzLWFqVElHQUdMdkcyc09yYTNOZTR5QjNHUVVDZ2U4T1RzQVNWdVFLWS1vcWwxazdCdWZMM0pyLU9ZNXpPR045MFN0LV84?oc=5"
+   },
+   "news_hook": "अंतरिक्ष से ली गई नदियों की अद्भुत तस्वीर:"
+  }
  ]
 }
