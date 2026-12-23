@@ -10374,7 +10374,352 @@
   ]
  },
  {
+  "id": "ai-hi-love-978104ec",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "मुस्कान का जादू:",
+  "lines": [
+   "तुम्हारी मुस्कान",
+   "नूर की सौग़ात है",
+   "जैसे काली रात में",
+   "चाँदनी की बात है"
+  ],
+  "subtitle": "Your smile is a gift of light, like moonlight in the dark.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-e50a6f46",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "आपके मैसेज का इंतज़ार:",
+  "lines": [
+   "पैग़ाम तुम्हारा",
+   "जो आता है कभी",
+   "बे-चैन धड़कन को",
+   "चैन मिलता है तभी"
+  ],
+  "subtitle": "My restless heart finds peace only when your message arrives.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-d1d05b6b",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "नज़रों की बात:",
+  "lines": [
+   "झुकी आँखों में",
+   "इक राज़ गहरा है",
+   "चाँद के चेहरे पे",
+   "पलकों का पहरा है"
+  ],
+  "subtitle": "Your shy eyes hold a deep mystery behind those lashes.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-ecaed449",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "मीठी आवाज़:",
+  "lines": [
+   "लहज़ा तुम्हारा",
+   "जैसे बहता झरना",
+   "मुश्किल है अब तो",
+   "तुम से दूर रहना"
+  ],
+  "subtitle": "Your voice flows like a stream; it's hard to be away from you.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-3fef7b0e",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "वो शर्मीला अंदाज़:",
+  "lines": [
+   "नज़रें मिला कर",
+   "जो तुम शरमा गए",
+   "बिन कहे दिल की",
+   "हर बात समझा गए"
+  ],
+  "subtitle": "When you looked at me and blushed, you said it all without words.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-160dd7d2",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "पहली झलक:",
+  "lines": [
+   "बस इक झलक ने",
+   "वो असर कर दिया",
+   "ख़यालों के शहर को",
+   "रौशन सा कर दिया"
+  ],
+  "subtitle": "Just one glimpse of you lit up the city of my thoughts.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-94da3102",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "आपकी सादगी:",
+  "lines": [
+   "सादगी तुम्हारी",
+   "क़यामत ढाती है",
+   "बिना श्रृंगार के",
+   "दुनिया महकाती है"
+  ],
+  "subtitle": "Your simplicity is stunning; you brighten the world naturally.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-6affc891",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "यादों की महक:",
+  "lines": [
+   "ज़िक्र तुम्हारा",
+   "जब भी छिड़ता है",
+   "सूखे हुए बाग़ में",
+   "फूल खिलता है"
+  ],
+  "subtitle": "Whenever you are mentioned, flowers bloom in a dry garden.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-17032565",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "चाय और आप:",
+  "lines": [
+   "बिन चीनी के भी",
+   "चाय मीठी लगी",
+   "जब तुम्हारी बातें",
+   "हमें अच्छी लगीं"
+  ],
+  "subtitle": "Even sugarless tea tasted sweet when we started talking.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-ef37e221",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "दिल की क़लम से:",
+  "lines": [
+   "काग़ज़ पे जब भी",
+   "क़लम को उठाया",
+   "हर हर्फ़ में बस",
+   "तुमको ही पाया"
+  ],
+  "subtitle": "Whenever I picked up a pen, I found you in every word I wrote.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-8909fb31",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "आहट की ख़ुशी:",
+  "lines": [
+   "क़दमों की आहट",
+   "तुम्हारी जो आए",
+   "चुपचाप धड़कन",
+   "गुनगुनाने लग जाए"
+  ],
+  "subtitle": "My heart starts humming the moment I hear your footsteps.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-3473825a",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "ख़्वाबों का सफ़र:",
+  "lines": [
+   "ख़्वाबों की गलियों में",
+   "तुम ही तो रहते हो",
+   "ख़ामोश रह कर भी",
+   "सब कुछ कहते हो"
+  ],
+  "subtitle": "You live in my dreams and say everything through your silence.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "raga",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-bc533364",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "एक प्यारी दुआ:",
+  "lines": [
+   "सावन की बूँदें",
+   "ज़मीं को भिगो दें",
+   "तुम्हारी हँसी",
+   "हर दर्द को खो दे"
+  ],
+  "subtitle": "May the rain soak the earth and your laughter heal every pain.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "gentle",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-9158da89",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "आईना और अक़्स:",
+  "lines": [
+   "आईना भी तुमको",
+   "देख कर दंग है",
+   "नूर का तुम्हारे",
+   "नया ही इक रंग है"
+  ],
+  "subtitle": "Even the mirror is stunned by your unique, radiant glow.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ai-hi-love-8dbd0aa7",
+  "lang": "hi",
+  "theme": "love",
+  "hook": "सिर्फ़ तुम:",
+  "lines": [
+   "ख़ामोशी में भी",
+   "बातें हज़ार हैं",
+   "हमें तो बस",
+   "तुम्हारा इंतज़ार है"
+  ],
+  "subtitle": "There are a thousand stories in silence; I am just waiting for you.",
+  "author": "अंतर्नाद",
+  "author_en": "Antarnaad",
+  "source": "Antarnaad original",
+  "mood": "calm",
+  "topic_tags": [
+   "#LoveShayari",
+   "#RomanticShayari",
+   "#HindiShayari"
+  ],
+  "added": "2026-12-23"
+ },
+ {
   "_meta": true,
-  "updated": "2026-12-23T13:00:14+00:00"
+  "updated": "2026-12-23T16:00:26+00:00"
  }
 ]
