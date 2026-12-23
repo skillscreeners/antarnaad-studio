@@ -1614,5 +1614,65 @@
    },
    "news_hook": "अंतरिक्ष से ली गई नदियों की अद्भुत तस्वीर:"
   }
+ ],
+ "2026-12-23": [
+  {
+   "id": "ai-hi-work-473c3bf6",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "खास संदेश:",
+   "lines": [
+    "एक ही लक्ष्य चुनो,",
+    "सारा ध्यान वहीं लगाओ,",
+    "सफलता का यही,",
+    "सबसे सरल रास्ता है।"
+   ],
+   "subtitle": "Choose one goal, focus entirely on it; this is the simplest path to success.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "calm",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Shubman Gill Breaks World Record, Surpasses Virat Kohli, Babar Azam For Historic First In Cricket History After 172* vs Sri Lanka - NDTV Sports",
+    "source": "NDTV Sports",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZ3VaOWYyMW5IT0pRNHRzZDdtS09RcmVXbnQ3OV9nZTNvTGJwbGVjNEdPOURTdGQ3d1lxMTNjSTktMnhCU1NtOVJOSVc2WFlVMGNlZ3B6SGFEckNUZ1hFb2ItVEZTTnoyUlUwa1RNWGgzdkpQUUl1d0Z5Z1hvTVc4X3ByZHhzNDdxOFpfeFYwVFVhcEpyY3B0cktKeGNuTW5pMi1mY28xTkg2MF9VQ2RvWi11bzk3d0xvN2FfU2QzMGVnbnFBTzFrTVhSSVVXa3BRd2MtUmI5Q0pvc0hLN19HODJYcTE4VVBMbDdaSE83ZWJFY3RxRGZsRWl4TW90LU9HT2MwanFSODRTeDY5dWZnZjh3d1c?oc=5"
+   },
+   "news_hook": "शुभमन गिल ने बनाया ऐतिहासिक विश्व रिकॉर्ड:"
+  },
+  {
+   "theme": "life",
+   "author_en": "Henry David Thoreau",
+   "source": "Wikiquote (sourced)",
+   "mood": "rising",
+   "added": "2026-12-14",
+   "famous": true,
+   "id": "wq-thoreau-78e43f21-hi",
+   "lang": "hi",
+   "hook": "हेनरी डेविड थोरो कहते हैं:",
+   "lines": [
+    "यह दुनिया हमारी",
+    "कल्पनाओं के लिए",
+    "सिर्फ एक कैनवास है।"
+   ],
+   "subtitle": "This world is but canvas to our imaginations.",
+   "author": "हेनरी डेविड थोरो",
+   "topic_tags": [
+    "#Thoreau",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Nasa launches telescope from Antarctica to study planets outside Solar System - India Today",
+    "source": "India Today",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTG1BQjJZcjZYS1hodTNVWEQwbTVJckVtSTV1QURsblhLdjFKbzlTS3lXZzFaLTBSaUdsempyMjg0ZVk5bTlyYWJEOVpicWo0U200Q1pCY2JSbmxGckl5TkFfNlBSSnNReV9acFJpRFRwZjBma29KTnRBT3FrSjdUUkNRZUV0NEQ5YXpzNDFXelNOT0pRdnIxVTd6U1VkS2pnNWdlT1YtcVBNUkhqeEpGa0RSU0xKRkF5LWQ0UFVaOEbSAcYBQVVfeXFMUE15QWlDVlJIUFpKaEc0V0p3UmhuZ01ueEVjSFUtZEdDOE81Q0U2aV90cTV0YnZ1MTRKLU02ZmlGZFBZaERzai1sbVNLci1LcFVRLVJwZzF1MkF1dTZ6Y3ZJY2kyLXBnTGZoLXFrT1Eyd29wenBCLUxoRFphS3Z1NWZlZTZnTFZ2N3NmWlVtZnRxMms0X0s5T3VUY1REeDhtSy03M0pFRnZlUzRiVzlDdzdZakUyQmpVSWNoRHU0Q0NFQlp4eGFn?oc=5"
+   },
+   "news_hook": "नासा ने लॉन्च किया नया टेलिस्कोप:"
+  }
  ]
 }
