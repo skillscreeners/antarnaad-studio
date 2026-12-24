@@ -1674,5 +1674,64 @@
    },
    "news_hook": "नासा ने लॉन्च किया नया टेलिस्कोप:"
   }
+ ],
+ "2026-12-24": [
+  {
+   "id": "ai-en-work-7e0175a9",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Remember this:",
+   "lines": [
+    "Hand in hand.",
+    "We go further.",
+    "Stronger together."
+   ],
+   "subtitle": "हम मिलकर और आगे बढ़ सकते हैं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "calm",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Shafali Varma, Smriti Mandhana power India to 3-0 win - Cricbuzz",
+    "source": "Cricbuzz",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDBhdjR5eTcxbG54blJWZUdVcl9hVl9KZWtqYWNFV0lIYlBMWkFxWVRqSlJybk1maERGX091OTNzbTJORl9YX2xLS3p0Rl9OMWZsOWV0NUdPYS1ONUxPRGVlU1pyVEVzNEVpalFMUDhDaTBQYU04QW5zaWtUWmFrWUc2UXRtaVpqcS1KRWtwZTV2OXBQWFBhbFlBdFB6Zw?oc=5"
+   },
+   "news_hook": "Shafali and Smriti power India to 3-0 win:"
+  },
+  {
+   "id": "ai-hi-work-0a80b77c",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "प्रयास करें:",
+   "lines": [
+    "छोटे-छोटे कदम उठाओ,",
+    "बस रुकना मत,",
+    "मंज़िल एक दिन,",
+    "तुम्हारे सामने खड़ी होगी।"
+   ],
+   "subtitle": "Take small steps, just don't stop; one day the destination will be standing before you.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "raga",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Indian-Origin High School Student from Florida Selected for NASA-Funded Summer Internship - IndianEagle",
+    "source": "IndianEagle",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVk2MFB2N3NPSmdMT2hESUJJR1h6ZHNvUVhqTlRraHlzeU9wTVN1RlQ0RzJsYUlBdWFETjA1M1BnMkkwajBrWEFHSllSUGQwSnVHMjRBcERDTVNOaVJsS253eHhjcUZybXpLVjhZZU4tZnFMWW12eUhFSlYtcmtyQ3dwYnBvVkplTHdhc0l5UUNyRjY4cjhUaS1zNnlMWjFN?oc=5"
+   },
+   "news_hook": "NASA इंटर्नशिप के लिए छात्र का चयन:"
+  }
  ]
 }
