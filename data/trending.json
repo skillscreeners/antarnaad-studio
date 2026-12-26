@@ -1789,5 +1789,61 @@
    },
    "news_hook": "तेजेश वैश: समोसे बनाने से AI टीम लीडर तक:"
   }
+ ],
+ "2026-12-26": [
+  {
+   "id": "ai-en-work-55cbd09a",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Focus on this:",
+   "lines": [
+    "Eyes on the goal.",
+    "Ignore the noise.",
+    "Win the moment."
+   ],
+   "subtitle": "लक्ष्य पर ध्यान दें, शोर को भूल जाएं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Shubman Gill Breaks World Record, Surpasses Virat Kohli, Babar Azam For Historic First In Cricket History After 172* vs Sri Lanka - NDTV Sports",
+    "source": "NDTV Sports",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZ3VaOWYyMW5IT0pRNHRzZDdtS09RcmVXbnQ3OV9nZTNvTGJwbGVjNEdPOURTdGQ3d1lxMTNjSTktMnhCU1NtOVJOSVc2WFlVMGNlZ3B6SGFEckNUZ1hFb2ItVEZTTnoyUlUwa1RNWGgzdkpQUUl1d0Z5Z1hvTVc4X3ByZHhzNDdxOFpfeFYwVFVhcEpyY3B0cktKeGNuTW5pMi1mY28xTkg2MF9VQ2RvWi11bzk3d0xvN2FfU2QzMGVnbnFBTzFrTVhSSVVXa3BRd2MtUmI5Q0pvc0hLN19HODJYcTE4VVBMbDdaSE83ZWJFY3RxRGZsRWl4TW90LU9HT2MwanFSODRTeDY5dWZnZjh3d1c?oc=5"
+   },
+   "news_hook": "Shubman Gill breaks world record:"
+  },
+  {
+   "id": "antarnaad-hi-work-09",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "याद रखना:",
+   "lines": [
+    "कोई काम छोटा नहीं होता,",
+    "सोच छोटी-बड़ी होती है।"
+   ],
+   "subtitle": "No work is small; only thinking is.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "raga",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Tejesh Vaish: From Making Samosas To Leading An AI Team - Rediff.com",
+    "source": "Rediff.com",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1N0Sjk4X2p6N0tTTVdBUndvRTlyME5SUS1QdDNUZmZpbnZLZ3dnNjhCSU02X2ZaTW5vRmpCQUxNNHN2SVdjaTFmamdZVmxYb19mVFRMdXpETU56NnVKNWNPZEwtMGxtSndWUi01V3JkOWVFMjFicEZqRjVfdUw3Z3dSYy1tcGlUS1JjWTUzdlBIQzEwNElkLUhWeWZSRjctMmNlbHhsc9IBrAFBVV95cUxNRTNDWnZmOWdKZmtiR0NfbXBuc01JMEhSVGluX1l2cEliSERQNS1zeFBDeVdNYWtUZ0todHBlalJwcW9RUWZscThIcURBa0dvX0JIbWJxdzFjSEpnb0ZRRmJBSHhrRmJIWUNZcHM2bUhCLWRPTHRWZDFYOWRrLU00aTZIOXRKWDlBSW03VHdBMWZ6RGRXdGRrLUV2NW53bC1ESjRVOFozM0RDdlNH?oc=5"
+   },
+   "news_hook": "समोसे बनाने से AI टीम लीड तक:"
+  }
  ]
 }
