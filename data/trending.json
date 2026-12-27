@@ -1845,5 +1845,64 @@
    },
    "news_hook": "समोसे बनाने से AI टीम लीड तक:"
   }
+ ],
+ "2026-12-27": [
+  {
+   "theme": "life",
+   "author_en": "Leonardo da Vinci",
+   "source": "Wikiquote (sourced)",
+   "mood": "calm",
+   "added": "2026-12-04",
+   "famous": true,
+   "id": "wq-vinci-31fac3a1-hi",
+   "lang": "hi",
+   "hook": "लियोनार्दो दा विंची कहते हैं:",
+   "lines": [
+    "स्थिरता शुरुआत नहीं है,",
+    "बल्कि वह है जो",
+    "अंत तक बनी रहती है।"
+   ],
+   "subtitle": "Constancy does not begin, but is that which perseveres.",
+   "author": "लियोनार्दो दा विंची",
+   "topic_tags": [
+    "#Vinci",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Sourav Kothari scripts history, becomes only second Indian after Pankaj Advani to complete billiards Gran - The Times of India",
+    "source": "The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNUV96bGtoekJkWGpZdGppdUM1c2hKbFBhVEJTbWJJZ0F5d3FBTVJUd0VodHh4dHNNUGpoY0FGSHZDOFVqQWFNREY4LWpGUG9VbmpjTzVpTmlYemFNY3VyX2VKSzN1bngyZ1hNSC05MkdtVE8wYjFYbmhXa0lWblBuRmNqemYzbnFCRmFhQ0x1cjdUempWVTV1eXVRXzVOaTBNakxma0lWdzc3cEZKUlR5Vk95ZEIzUTVmbC1mbXBfcFBGZ3JqSXBKMXhQQV9uX2hXUmN0VTJQTmtSdUEtNWdhdVR1NV81VDJWTFRBWHptSkFLaGxJZzR1RlNCY1R4RHgzUFVTcDlhQUFXMUNkQi1YcnV4LVprU1hVbVFJVFRyYkpWMDhJNG85VFFfWVVrdVlPM1pv?oc=5"
+   },
+   "news_hook": "सौरव कोठारी ने रचा इतिहास:"
+  },
+  {
+   "theme": "life",
+   "author_en": "Henry David Thoreau",
+   "source": "Wikiquote (sourced)",
+   "mood": "rising",
+   "added": "2026-12-14",
+   "famous": true,
+   "id": "wq-thoreau-78e43f21-en",
+   "lang": "en",
+   "hook": "Henry David Thoreau said:",
+   "lines": [
+    "This world is but canvas",
+    "to our imaginations."
+   ],
+   "subtitle": "यह दुनिया हमारी कल्पनाओं के लिए सिर्फ एक कैनवास है।",
+   "author": "Henry David Thoreau",
+   "topic_tags": [
+    "#Thoreau",
+    "#Quotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "NASA Astronaut Shares Mesmerising Video Of Green Aurora Lights Dancing Above Earth This Christmas - Curly Tales",
+    "source": "Curly Tales",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMk02TU5VZ3JhaVJreE1od3BKNTFPLTRCejVOVy1nNlpiby1RVHl5NVN5X0YtaWllYUF5UWdWT0x1UFJHa0U2eUtNV0c4RkNqVUY1OVVHYTAyZ1VuYjRBazk0V0h0YW1lRFVrSkp3RXRiZFFHZGlfY3lNSnJXOGtHZ0dNc0lpUFBHMlhZZHlDaTQxcWg0QzZXQWcxTEwwVlpIaFZTR2dvZkVpSGpEdG92UzdpTW1PcmsyMjNjRXIxTnZxMEg3aHZLaTR30gHPAUFVX3lxTE84cDZoNklndFFNZ3lkOGo5WGZIZDdHZnk4X1duTGZvNUh3WWM0eDNvaGVKSnNVSC1yMm15SWJ6MkZpQ1pweXJwLUFtNUo1d2hCSHpFb0RrbWYxelpEQy16U0pWM3VBWVhJWk9FaExqV0c3ZVdYUl9uZWNObFhlejZwaHNEZC1OWGZXeUZyUDZvUk5HVlYzZ0hya2xzLWJ5ZkMtWmFnMTRDcURqVmRtdjBsb2tFX1hEelE3bUhYOEc2RkJWVm9VQlFoZHJUbkRkMA?oc=5"
+   },
+   "news_hook": "NASA astronaut shares aurora video:"
+  }
  ]
 }
