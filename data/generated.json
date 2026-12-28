@@ -11064,7 +11064,141 @@
   "added": "2026-12-27"
  },
  {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-28",
+  "famous": true,
+  "id": "wq-vinci-f821795c-en",
+  "lang": "en",
+  "hook": "Leonardo da Vinci said:",
+  "lines": [
+   "What is fair in men,",
+   "passes away, but not",
+   "so in art."
+  ],
+  "subtitle": "मनुष्य का सौंदर्य मिट जाता है, पर कला में वह हमेशा जीवित रहता है।",
+  "author": "Leonardo da Vinci",
+  "topic_tags": [
+   "#Vinci",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-28",
+  "famous": true,
+  "id": "wq-vinci-f821795c-hi",
+  "lang": "hi",
+  "hook": "लियोनार्डो द विंची कहते हैं:",
+  "lines": [
+   "मनुष्य का सौंदर्य मिट जाता है,",
+   "पर कला में वह",
+   "हमेशा जीवित रहता है।"
+  ],
+  "subtitle": "What is fair in men, passes away, but not so in art.",
+  "author": "लियोनार्डो द विंची",
+  "topic_tags": [
+   "#Vinci",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-28",
+  "famous": true,
+  "id": "wq-vinci-dd20052c-en",
+  "lang": "en",
+  "hook": "Leonardo da Vinci said:",
+  "lines": [
+   "Necessity is the mistress",
+   "and guide of nature."
+  ],
+  "subtitle": "आवश्यकता ही प्रकृति की स्वामिनी और मार्गदर्शक है।",
+  "author": "Leonardo da Vinci",
+  "topic_tags": [
+   "#Vinci",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "Leonardo da Vinci",
+  "source": "Wikiquote (sourced)",
+  "mood": "calm",
+  "added": "2026-12-28",
+  "famous": true,
+  "id": "wq-vinci-dd20052c-hi",
+  "lang": "hi",
+  "hook": "लियोनार्डो द विंची कहते हैं:",
+  "lines": [
+   "आवश्यकता ही प्रकृति की",
+   "स्वामिनी और मार्गदर्शक है।"
+  ],
+  "subtitle": "Necessity is the mistress and guide of nature.",
+  "author": "लियोनार्डो द विंची",
+  "topic_tags": [
+   "#Vinci",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Lear, Act I, scene i. (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-28",
+  "famous": true,
+  "id": "wq-shakespear-939e64b7-en",
+  "lang": "en",
+  "hook": "William Shakespeare said:",
+  "lines": [
+   "Nothing can come",
+   "of nothing."
+  ],
+  "subtitle": "शून्य से कुछ भी उत्पन्न नहीं हो सकता।",
+  "author": "William Shakespeare",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Quotes",
+   "#Wisdom"
+  ]
+ },
+ {
+  "theme": "life",
+  "author_en": "William Shakespeare",
+  "source": "Lear, Act I, scene i. (via Wikiquote)",
+  "mood": "calm",
+  "added": "2026-12-28",
+  "famous": true,
+  "id": "wq-shakespear-939e64b7-hi",
+  "lang": "hi",
+  "hook": "विलियम शेक्सपियर कहते हैं:",
+  "lines": [
+   "शून्य से कुछ भी",
+   "उत्पन्न नहीं हो सकता।"
+  ],
+  "subtitle": "Nothing can come of nothing.",
+  "author": "विलियम शेक्सपियर",
+  "topic_tags": [
+   "#Shakespeare",
+   "#Suvichar",
+   "#HindiQuotes"
+  ]
+ },
+ {
   "_meta": true,
-  "updated": "2026-12-28T00:30:15+00:00"
+  "updated": "2026-12-28T03:30:44+00:00"
  }
 ]
