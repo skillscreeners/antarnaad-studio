@@ -1904,5 +1904,66 @@
    },
    "news_hook": "NASA astronaut shares aurora video:"
   }
+ ],
+ "2026-12-28": [
+  {
+   "id": "ai-hi-work-3b0e3154",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "अमल करें:",
+   "lines": [
+    "बोलने से ज़्यादा,",
+    "कर दिखाने में यकीन रखो,",
+    "क्योंकि दुनिया सुनने से,",
+    "ज़्यादा देखना पसंद करती है।"
+   ],
+   "subtitle": "Believe more in doing than in speaking, because the world prefers seeing over hearing.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "raga",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Shreyanka Patil sets World record in women's List A cricket - Rediff.com",
+    "source": "Rediff.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDl3b2pNQWd3a0swSWdXNkQ3aHJDWV9kUzljSkkwc05mcXhkdzlVRUZJTmJfVFhiMDVjdjc5dUc2cTk0aTBwb2YtTE5mMzMySk1QaUZQWE9Mc2pkYXBrQnRzX0M1dXlxQXhhRU9CTWlaV21aMm9TSGRXSWRpZHlpaVNBR1lIUzRQejluLVliSzEtVFNUQUJvUkZkTURUd3lzMjBsSE56a2l5ZE3SAbABQVVfeXFMUHJxSHpwSG5rTXdhd0d3bmFyeVIwLThJUzZyQS1BS1FVZlltVkpJLW4tdDBxZUhzd0VZdHBodU1SVmctT1dMZWhtUkl5WVN6eWVQRUdaeWFPTjJ3aEIwel9KRmVIMjZVcVZiS2lvUDNkVWtBcEc4Nlc5eDdPTmMxOUFRdjVYMjdOWjZnWjJ0bXlFc0pndnNDTlRxekJfZVRoU05EVzBuZnExUjl0UzZsUWY?oc=5"
+   },
+   "news_hook": "श्रेयंका पाटिल का नया विश्व रिकॉर्ड:"
+  },
+  {
+   "theme": "work",
+   "author_en": "Isaac Newton",
+   "source": "Reply upon being asked how he made his discoveries, as quoted in \"Biographia Britannica: Or the Lives of the Most Eminen (via Wikiquote)",
+   "mood": "calm",
+   "added": "2026-12-04",
+   "famous": true,
+   "id": "wq-newton-85648118-en",
+   "lang": "en",
+   "hook": "Isaac Newton said:",
+   "lines": [
+    "I keep the subject",
+    "constantly before me,",
+    "and wait till the first",
+    "dawnings open slowly."
+   ],
+   "subtitle": "मैं विषय को हमेशा अपने सामने रखता हूँ, और ज्ञान की पहली किरण के धीरे-धीरे प्रकट होने की प्रतीक्षा करता हूँ।",
+   "author": "Isaac Newton",
+   "topic_tags": [
+    "#Newton",
+    "#Quotes",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Indian researchers discover new bacterium in Maharashtra’s Lonar Lake with potential for space science - The Tribune",
+    "source": "The Tribune",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM054LUFfYy1jSENxWnZ0bFlqTGNHXzFEcnhfSlp2enA1bTBaWHJBNGZTWmFueFRFOWxxa3Y4N1lMa19lbWllUXJuMjkyZTZtaTU1b1Y1bTJqdW5LZnhBb09uMXF4OUF0Q3AyWVVoa1pNLXhhb1hJNDFvVXFVM05ScEhBU2l1czltSFpFUVA5eDM0VTZFSWVwNElYZVdiTEdVSFp2dV9XRHBCSnhkTkZ6c1lnTVNYZU10My0td2NfSXlUQzhpM3ZnYURlU1dBcVZ4dUtZeVhia044SXV5UDdWMVZDbzYyamtfc0JR0gHvAUFVX3lxTE9oRmZhU2lmVXlZYmoyaDdTOEotYVJ1ZEhvTjhrc3FkN2NYbDBkQjNCdnVzMTMxWE5kcGU3V01LSGhDamoyYVBpVWJrQzE1RndEVk42dE5Ha0pGOUFHMlFydTVveFBpVzZRdjVaUVotVTNKRDJlQTVHSzI5T3ZUN1plck9CZkl4MjVmc0p1c3d1bktaSWdRbDJkUDFPamd4YTh4eG1icndlUnpHSWVRYW9LVmVaY2FUSFBFWGVHR2M4NlVpZlFiXzBDNHNHYjlHS2cwcGthZllIQU5INFFncnVrVzRWcm5GRmpfT3VOWnlV?oc=5"
+   },
+   "news_hook": "Indian researchers discover new bacterium:"
+  }
  ]
 }
