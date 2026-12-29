@@ -5123,5 +5123,93 @@
    "#HindiShayari",
    "#Dehlvi"
   ]
+ },
+ {
+  "id": "tata-balance-en",
+  "pillar": "Indian Icons",
+  "lang": "en",
+  "hook": "Ratan Tata",
+  "lines": [
+   "I don't believe in work-life balance.",
+   "I believe in work-life integration.",
+   "Make your work and life meaningful and fulfilling,",
+   "and they will complement each other."
+  ],
+  "subtitle": "काम और जीवन को अर्थपूर्ण बनाइए, फिर दोनों एक-दूसरे को पूरा करेंगे।",
+  "author": "Ratan Tata",
+  "author_en": "Ratan Tata",
+  "source": "The Times of India (quoted by Outlook Business)",
+  "topic_tags": [
+   "#RatanTata",
+   "#WorkLife",
+   "#Motivation"
+  ],
+  "theme": "life"
+ },
+ {
+  "id": "tata-balance-hi",
+  "pillar": "Indian Icons",
+  "lang": "hi",
+  "hook": "रतन टाटा",
+  "lines": [
+   "मैं काम-जीवन संतुलन में नहीं,",
+   "काम-जीवन एकीकरण में विश्वास करता हूँ।",
+   "अपने काम और जीवन को सार्थक बनाइए,",
+   "दोनों एक-दूसरे को पूरा करेंगे।"
+  ],
+  "subtitle": "काम और जीवन को अर्थपूर्ण बनाइए, फिर दोनों एक-दूसरे को पूरा करेंगे।",
+  "author": "रतन टाटा",
+  "author_en": "Ratan Tata",
+  "source": "The Times of India (quoted by Outlook Business)",
+  "topic_tags": [
+   "#RatanTata",
+   "#WorkLife",
+   "#Motivation"
+  ],
+  "theme": "life"
+ },
+ {
+  "id": "tata-myths-en",
+  "pillar": "Indian Icons",
+  "lang": "en",
+  "hook": "Ratan Tata",
+  "lines": [
+   "How many times have you heard people say,",
+   "this can't be done?",
+   "It's your job to remove those myths",
+   "and get things done."
+  ],
+  "subtitle": "जो लोग कहते हैं 'यह नहीं हो सकता', उन मिथकों को तोड़ना ही आपका काम है।",
+  "author": "Ratan Tata",
+  "author_en": "Ratan Tata",
+  "source": "Address to students, 3rd Yuva Summit, BVB College of Engineering, Hubli",
+  "topic_tags": [
+   "#RatanTata",
+   "#Courage",
+   "#Motivation"
+  ],
+  "theme": "life"
+ },
+ {
+  "id": "tata-myths-hi",
+  "pillar": "Indian Icons",
+  "lang": "hi",
+  "hook": "रतन टाटा",
+  "lines": [
+   "कितनी बार आपने लोगों को कहते सुना है,",
+   "\"यह नहीं हो सकता\"?",
+   "इन मिथकों को तोड़ना और काम पूरा करना",
+   "आपकी ज़िम्मेदारी है।"
+  ],
+  "subtitle": "जो लोग कहते हैं 'यह नहीं हो सकता', उन मिथकों को तोड़ना ही आपका काम है।",
+  "author": "रतन टाटा",
+  "author_en": "Ratan Tata",
+  "source": "Address to students, 3rd Yuva Summit, BVB College of Engineering, Hubli",
+  "topic_tags": [
+   "#RatanTata",
+   "#Courage",
+   "#Motivation"
+  ],
+  "theme": "life"
  }
 ]

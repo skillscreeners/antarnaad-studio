@@ -38,9 +38,9 @@ WORK_SLOTS = {2, 3}   # weekdays 08:40 (English) and 10:10 (Hindi): work motivat
 SHAYARI_SLOTS = {5}      # 13:10 (Hindi): motivational shayari
 ATTITUDE_SLOTS = {7}     # 16:10 (Hindi): attitude shayari
 LOVE_SLOTS = {9}         # 19:10 (Hindi): clean romantic shayari (classic Ghalib/Mir + originals)
-# Owner chose 6 reels a day (from 4 Dec 2026): fewer, stronger posts. Slots 3, 5, 6, 8 are paused.
-ACTIVE_SLOTS = [1, 2, 4, 7, 9, 10]   # 07:10 Hindi famous, 08:40 English famous, 11:40 story teaser,
-                                     # 16:10 attitude shayari, 19:10 love shayari, 20:40 English famous
+# Owner chose 3 Shorts a day (from 30 Dec 2026), with more weight on story videos. Slots 2, 7, 10 and the
+# others are paused: 07:10 Hindi famous quote, 11:40 story teaser, 19:10 love shayari.
+ACTIVE_SLOTS = [1, 4, 9]
 
 def slot_pool(date, slot):
     """(language, theme) pool a slot draws from."""
