@@ -1965,5 +1965,64 @@
    },
    "news_hook": "Indian researchers discover new bacterium:"
   }
+ ],
+ "2026-12-29": [
+  {
+   "id": "ai-en-work-55cbd09a",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Focus on this:",
+   "lines": [
+    "Eyes on the goal.",
+    "Ignore the noise.",
+    "Win the moment."
+   ],
+   "subtitle": "लक्ष्य पर ध्यान दें, शोर को भूल जाएं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "2026 FIDE World Rapid Championship: Pranav V, Lei Tingjie Win Maiden World Rapid Titles - Chess.com",
+    "source": "Chess.com",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXU3ZHlYZWdUa3A0RXRkZ2ZiZUVSdGxzNFJ0eE9mSDlnd1A1THhQRjNsTDlEbEVTZFZXXzdOcWg4cUZwZ3NvdzBraTUtcnFSejBpZ1dfWlJxNzEyUWpSSS1FcEZlc1M2NVNncXMxMExrMWc1YTlfRFl2cFRIUE5fT0MwTVNEX1pjeHF2UVJxcDJTbzZZU1o2TmVtMkY?oc=5"
+   },
+   "news_hook": "Pranav V wins maiden World Rapid title:"
+  },
+  {
+   "id": "ai-hi-work-0a80b77c",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "प्रयास करें:",
+   "lines": [
+    "छोटे-छोटे कदम उठाओ,",
+    "बस रुकना मत,",
+    "मंज़िल एक दिन,",
+    "तुम्हारे सामने खड़ी होगी।"
+   ],
+   "subtitle": "Take small steps, just don't stop; one day the destination will be standing before you.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "raga",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "Historic! Sooryavanshi Becomes Youngest International Cricketer to Hit Half-Century In India - Rediff.com",
+    "source": "Rediff.com",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLTUtWUFsaWlUREI4Mm5yczhqOUwxSDQ1Uy02YVBKMHdWczFIZU5TTWtFOEliUUNsTzVMalIzZ2dHRS1jQk9KalZEMWpFdm5DSHVTRUE1c0NGRXlpaW9sWlZiTkNraDQ0WklldGdLWnpnaFdSb2txSXlXa2FnNEFQY0Y3Z0xUV1ZmVzg2WEp3a1Z6dHlxaFlKMXVJcWN4NUhpR091V1BhSDNrUWdHSENyLWYyTXIzSm1CRWQ2VmZfNEdKQUFrZjdZdnpKOG9HZlZudGpjV2lYaTZld9IB3AFBVV95cUxPZ1RaNHk0S0RIeTZoWnpGaEJQTDdIOEs3VS1fTE5YVXJ1Q1RZSkZSeUp3aWF0bEVmN09RdEJyamUybENUY1pXT2JfMVF4WVhZZGxrcnFETTRtOEJSRF9DSmFZbF9ESXRxMFJHNXVqTS1oSXdtTU1ENzE5cWVQR3dHdlBmZ1Awd2ZvQ055cTRDbmhUTGM3SVdBU1o1Nzd6T1Y0OG5vWk11TkZJRmxvYmIwc3h3eXcweWEySThQRnpkY09ua0NuQnJYeVhITkJ0MEd1RGZQOVlVSnlvajQz?oc=5"
+   },
+   "news_hook": "वैभव सूर्यवंशी ने रचा नया इतिहास:"
+  }
  ]
 }
