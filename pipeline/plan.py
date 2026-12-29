@@ -41,6 +41,11 @@ LOVE_SLOTS = {9}         # 19:10 (Hindi): clean romantic shayari (classic Ghalib
 # Owner chose 3 Shorts a day (from 30 Dec 2026), with more weight on story videos. Slots 2, 7, 10 and the
 # others are paused: 07:10 Hindi famous quote, 11:40 story teaser, 19:10 love shayari.
 ACTIVE_SLOTS = [1, 4, 9]
+NEW_YEAR_FROM, NEW_YEAR_TO = dt.date(2026, 12, 30), dt.date(2027, 1, 2)
+
+def active_slots(date):
+    """Shorts slots for a day: all 10 from 30 Dec 2026 to 2 Jan 2027 (New Year push), else ACTIVE_SLOTS."""
+    return list(range(1, 11)) if NEW_YEAR_FROM <= date <= NEW_YEAR_TO else ACTIVE_SLOTS
 
 def slot_pool(date, slot):
     """(language, theme) pool a slot draws from."""
@@ -129,7 +134,7 @@ def quote_for_uncached(date, slot):
         pick = None
         if os.environ.get("ANTARNAAD_FEEDBACK", "1") == "1":
             import feedback
-            earlier = [quote_for(date, s) for s in ACTIVE_SLOTS if s < slot]   # same-day picks, even if history is behind
+            earlier = [quote_for(date, s) for s in active_slots(date) if s < slot]   # same-day picks, even if history is behind
             today = {h["id"] for h in feedback.history() if h["date"] == date.isoformat()} | {e["id"] for e in earlier}
             pick = feedback.pick(pool, date, slot, used_today=today, authors_today=[e.get("author_en") for e in earlier])
         q = dict(pick or _nth(pool, _uses_before(date, slot, key), f"{key[0]}-{key[1]}"))
@@ -146,7 +151,7 @@ def post_time(date, slot):
 def slot_now(now=None, window_min=75):
     """Which slot is due right now (IST), allowing for GitHub's cron delays."""
     now = now or dt.datetime.now(IST)
-    for slot in ACTIVE_SLOTS:
+    for slot in active_slots(now.date()):
         hh, mm = map(int, post_time(now.date(), slot).split(":"))
         start = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
         if dt.timedelta(minutes=0) <= now - start <= dt.timedelta(minutes=window_min):

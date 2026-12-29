@@ -32,9 +32,9 @@ def pick():
     """Newest posted story (last 3) without a teaser yet: (index entry, script) or (None, None)."""
     teased = {h["id"] for h in _load("data/history.json", []) if str(h.get("id", "")).startswith("teaser-")}
     for e in reversed(_load("data/stories.json", [])[-3:]):
-        if not e.get("video") or f"teaser-{e['date']}" in teased:
+        if not e.get("video") or f"teaser-{e.get('key', e['date'])}" in teased:
             continue
-        script = _load(f"data/stories/{e['date']}.json", None)
+        script = _load(f"data/stories/{e.get('key', e['date'])}.json", None)
         if script:
             return e, script
     return None, None
@@ -90,7 +90,7 @@ def build(date, out_dir):
         return None
     lang = s["lang"]; T = TEXT[lang]
     render.VOICE_RATE = os.environ.get("ANTARNAAD_STORY_RATE", "+5%"); render.VOICE_PITCH = "+0Hz"
-    d = os.path.join(out_dir, "_work", f"teaser-{e['date']}"); os.makedirs(d, exist_ok=True)
+    d = os.path.join(out_dir, "_work", f"teaser-{e.get('key', e['date'])}"); os.makedirs(d, exist_ok=True)
     # narration: hook, then the opening sentences, then the cliffhanger line
     lines = ([s["hook"]] if s.get("hook") else []) + _sentences(s["scenes"][0]["text"])
     parts, t = [], 0.4
@@ -140,7 +140,7 @@ def build(date, out_dir):
     args += ["-i", f"{d}/audio.wav", "-filter_complex", ";".join(fc), "-map", f"[v{len(ov)}]", "-map", f"{len(ov) + 1}:a",
              "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart"]
-    mp4 = os.path.join(out_dir, f"{date}_teaser_{e['date']}.mp4")
+    mp4 = os.path.join(out_dir, f"{date}_teaser_{e.get('key', e['date'])}.mp4")
     subprocess.run(args + [mp4], check=True)
     link = f"https://youtu.be/{e['video']}"
     title = f"{s['title']} – {T['title']} #shorts"[:95]
@@ -148,13 +148,13 @@ def build(date, out_dir):
     desc = (f"{T['link']}: {link}\n\n{s.get('summary', '')}\n\n" +
             ("सब्सक्राइब करें — रोज़ एक नई कहानी और एक अच्छा विचार।" if lang == "hi" else "Subscribe for a new story and one good thought every day.") +
             "\n\n" + " ".join(tags))
-    meta = {"id": f"teaser-{e['date']}", "slot": None, "pillar": "Story teaser", "language": lang,
+    meta = {"id": f"teaser-{e.get('key', e['date'])}", "slot": None, "pillar": "Story teaser", "language": lang,
             "youtube": {"title": title, "description": desc, "tags": [t.lstrip("#") for t in tags] + ["motivational story", "short story"],
                         "categoryId": "24", "defaultLanguage": lang, "madeForKids": False, "privacyStatus": "public"},
             "instagram": {"caption": f"{s['title']}\n\n{T['title']} 👉 YouTube {HANDLE}\n\n" + " ".join(tags[1:])},
             "source": "Antarnaad story", "used": {}, "file": os.path.basename(mp4)}
     json.dump(meta, open(mp4[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-    print(f"teaser for story {e['date']} ({lang}): {dur:.0f} s -> {mp4}", flush=True)
+    print(f"teaser for story {e.get('key', e['date'])} ({lang}): {dur:.0f} s -> {mp4}", flush=True)
     return mp4, meta
 
 if __name__ == "__main__":

@@ -824,8 +824,9 @@ def metadata(q, date):
     broad = {"shayari": SHAYARI, "love": ["#LoveShayari", "#RomanticShayari", "#HindiShayari"],
              "attitude": ["#AttitudeShayari", "#Attitude", "#HindiShayari"]}.get(q.get("theme")) or \
         (WORK if q.get("theme") == "work" else BROAD)[lang]
-    yt_tags = [BRAND[0]] + broad[:2] + q["topic_tags"][:1]
-    ig_tags = BRAND + broad + q["topic_tags"]
+    ny = ["#NewYear2027", "#HappyNewYear", "#NewYearResolution"] if datetime.date(2026, 12, 30) <= day <= datetime.date(2027, 1, 2) else []
+    yt_tags = [BRAND[0]] + ny[:2] + broad[:2] + q["topic_tags"][:1]
+    ig_tags = BRAND + ny + broad + q["topic_tags"]
     # Titles lead with the words themselves (what viewers react to), then a searchable name
     def head(n):
         parts = []

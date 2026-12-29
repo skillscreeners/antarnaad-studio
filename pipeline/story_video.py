@@ -101,8 +101,9 @@ def validate(s, lang):
     bad = [b for b in BAD if re.search(r"(?<![a-z])" + re.escape(b), blob)]
     return f"blocked words {bad}" if bad else None
 
-def write_story(date):
-    k = story_due.story_index(date)
+def write_story(key):
+    date = story_due.key_day(key)
+    k = story_due.story_index(key)
     lang = "hi" if k % 2 == 0 else "en"
     kind = KINDS[(k // 2) % len(KINDS)] if lang == "hi" else KINDS[(k // 2 + 3) % len(KINDS)]
     index, _ = _repo_file("data/stories.json")
@@ -133,23 +134,23 @@ def write_story(date):
             err = str(e); continue
         err = validate(s, lang)
         if not err:
-            s.update(date=str(date), lang=lang, kind=kind)
+            s.update(date=str(date), key=key, lang=lang, kind=kind)
             for sc in s["scenes"]:
                 sc["mood"] = sc.get("mood") if sc.get("mood") in MOODS else "calm"
             return s
         print(f"story attempt {attempt + 1} rejected: {err}")
     raise RuntimeError(f"no usable story: {err}")
 
-def story_for(date, fresh=False):
-    """Saved script for the date (from an earlier attempt or edited by hand), else a new one."""
-    path = f"data/stories/{date}.json"
+def story_for(key, fresh=False):
+    """Saved script for the story (from an earlier attempt or edited by hand), else a new one."""
+    path = f"data/stories/{key}.json"
     if not fresh:
         s, _ = _repo_file(path)
         if s and not validate(s, s.get("lang", "en")):
             print(f"using saved script {path}")
             return s
-    s = write_story(date)
-    _save(path, s, f"story script {date}")
+    s = write_story(key)
+    _save(path, s, f"story script {key}")
     return s
 
 # ------------------------------------------------------------------ pictures
@@ -460,7 +461,7 @@ def build(date, story, out_dir="out"):
            [f"{int(c // 60)}:{int(c % 60):02d} {n}" for c, n in zip(chapters, names)]
     yt_title = story.get("yt_title") or f"{title} | {T['kind']} | Antarnaad"[:100]
     more = [f"▶ {e['title']}: https://youtu.be/{e['video']}" for e in (index or [])[::-1]
-            if e.get("video") and e.get("date") != str(date)][:4]
+            if e.get("video") and e.get("key", e.get("date")) != str(date)][:4]
     desc = "\n".join(([f"💬 {story['question']} {T['ask']} 👇", ""] if story.get("question") else []) +
                      [story.get("summary", ""), "", ("सीख: " if lang == "hi" else "Lesson: ") + story["moral"], "",
                       "Chapters:"] + chap + [""] +
@@ -483,22 +484,24 @@ def build(date, story, out_dir="out"):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--date", default=dt.datetime.now(plan.IST).date().isoformat())
+    ap.add_argument("--date", help="story key: 2026-12-30 (first story of the day) or 2026-12-30-2 (second); default: the one due now")
     ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--force", action="store_true")
     ap.add_argument("--new-script", action="store_true", help="write a fresh script even if one is saved")
     ap.add_argument("--script", help="local script JSON (testing)")
     a = ap.parse_args()
-    date = dt.date.fromisoformat(a.date)
     import due
-    if not a.dry_run and not a.force and due._tag_exists(f"posted-story-{date}"):
+    now = dt.datetime.now(plan.IST)
+    key = a.date or story_due.due_key(now)[0] or now.date().isoformat()
+    date = story_due.key_day(key)
+    if not a.dry_run and not a.force and due._tag_exists(f"posted-story-{key}"):
         print("already posted"); sys.exit(0)
     try:
-        story = json.load(open(a.script)) if a.script else story_for(date, a.new_script)
+        story = json.load(open(a.script)) if a.script else story_for(key, a.new_script)
         print(f"STORY ({story['lang']}): {story['title']}  [{story.get('title_en', '')}]")
         for i, sc in enumerate(story["scenes"], 1):
             print(f"  {i}. ({sc['mood']}) {sc['text']}")
         print(f"  LESSON: {story['moral']}")
-        out, meta, photos = build(date, story)
+        out, meta, photos = build(key, story)
         if a.dry_run:
             sys.exit(0)
         import publish
@@ -506,10 +509,10 @@ if __name__ == "__main__":
     except SystemExit:
         raise
     except Exception as e:
-        # no failed job (and no email); story_due waits 40 minutes and tries again, at most 3 times a day
+        # no failed job (and no email); story_due waits 40 minutes and tries again, at most 3 times per story
         print(f"::warning::story video failed, will retry later: {e}")
         if not a.dry_run and not a.script:
-            story_due.mark_failed(date, os.environ.get("GITHUB_SHA", ""))
+            story_due.mark_failed(key, os.environ.get("GITHUB_SHA", ""))
         sys.exit(0)
     print(f"youtube: https://youtu.be/{vid}")
     try:
@@ -517,10 +520,10 @@ if __name__ == "__main__":
     except Exception as e:
         print(f"::warning::thumbnail not set: {e}")
     try:
-        due._make_tag(f"posted-story-{date}", os.environ.get("GITHUB_SHA", ""))
+        due._make_tag(f"posted-story-{key}", os.environ.get("GITHUB_SHA", ""))
     except Exception as e:   # already tagged (a forced re-post)
         print(f"tag not created: {e}")
     index, sha = _repo_file("data/stories.json")
-    index = (index or []) + [{"date": str(date), "lang": story["lang"], "title": story["title"],
+    index = (index or []) + [{"date": str(date), "key": key, "lang": story["lang"], "title": story["title"],
                               "title_en": story.get("title_en", ""), "video": vid, "photos": photos}]
-    _save("data/stories.json", index, f"story posted {date}")
+    _save("data/stories.json", index, f"story posted {key}")
