@@ -2024,5 +2024,65 @@
    },
    "news_hook": "वैभव सूर्यवंशी ने रचा नया इतिहास:"
   }
+ ],
+ "2026-12-30": [
+  {
+   "id": "ai-hi-work-473c3bf6",
+   "lang": "hi",
+   "theme": "work",
+   "hook": "खास संदेश:",
+   "lines": [
+    "एक ही लक्ष्य चुनो,",
+    "सारा ध्यान वहीं लगाओ,",
+    "सफलता का यही,",
+    "सबसे सरल रास्ता है।"
+   ],
+   "subtitle": "Choose one goal, focus entirely on it; this is the simplest path to success.",
+   "author": "अंतर्नाद",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "calm",
+   "topic_tags": [
+    "#Suvichar",
+    "#HindiQuotes",
+    "#InTheNews"
+   ],
+   "added": "2026-11-17",
+   "news": {
+    "title": "World Blitz Chess Championship: Praggnanandhaa stuns Magnus Carlsen, Arjun fourth; Vaishali, Koneru Humpy - The Times of India",
+    "source": "The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMzFBa1FnNVRxLThhMUZiT0RNaTJfY211Q2tjeDNQZHowcDRGVG5CWURfV3VoUzd5cHZjcS1kZVh5UnA4ZXZkRGUwRnJuWjBUVmdqN1RaM3MzcFFRckdJUHRtZWt1NzJzOWF0S2NHX0YwYWQxbkNhU1hxQjZ1LVFTR3dkOEhNNl9XRFg4RjJTOFNWOFBrcUw0bTUyZy1pZXNkbEF3dzFpNXIyX1V2RHc5U2hGWGNIbEVZNGkta2JnRENTOWFQZmxtYWRzTlRYbTR3YjJhVmdGRkNQZDdBYVp1U1JwQTBRZ2JYQkgzakhhd3M2V2JnX2N0V2YwYkI4M0FpYXlnWFlBMDltVkdxZG1pSnhqUVM4bXNuNGc?oc=5"
+   },
+   "news_hook": "प्रज्ञानंधा ने मैग्नस कार्लसन को हराया:"
+  },
+  {
+   "theme": "work",
+   "author_en": "William Shakespeare",
+   "source": "Malvolio, Act II, scene v. (via Wikiquote)",
+   "mood": "rising",
+   "added": "2026-12-04",
+   "famous": true,
+   "id": "wq-shakespear-a8f37974-hi",
+   "lang": "hi",
+   "hook": "विलियम शेक्सपियर कहते हैं:",
+   "lines": [
+    "कुछ महानता हासिल करते हैं,",
+    "और कुछ पर महानता",
+    "थोपी जाती है।"
+   ],
+   "subtitle": "Some are born great, some achieve greatness, and some have greatness thrust upon 'em.",
+   "author": "विलियम शेक्सपियर",
+   "topic_tags": [
+    "#Shakespeare",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Pranav Venkatesh crowned world rapid champion at 20 - ChessBase",
+    "source": "ChessBase",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YY3dZR3FJZW5ySUkyWGlTdlJDcXdvT1RjMmEyY0EwNGRiQVRoY1BpMGx6UUQ1ZXlrWHNqaUd2dzZYQUVwRnpSSFdmaHdCVWF1OW9XQlpfejVNbVhEcFU0Yy1uVERaU3d4Q05n?oc=5"
+   },
+   "news_hook": "प्रणव वेंकटेश बने वर्ल्ड रैपिड चैंपियन:"
+  }
  ]
 }
