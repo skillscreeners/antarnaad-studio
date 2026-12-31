@@ -2084,5 +2084,63 @@
    },
    "news_hook": "प्रणव वेंकटेश बने वर्ल्ड रैपिड चैंपियन:"
   }
+ ],
+ "2026-12-31": [
+  {
+   "id": "tata-myths-hi",
+   "pillar": "Indian Icons",
+   "lang": "hi",
+   "hook": "रतन टाटा",
+   "lines": [
+    "कितनी बार आपने लोगों को कहते सुना है,",
+    "\"यह नहीं हो सकता\"?",
+    "इन मिथकों को तोड़ना और काम पूरा करना",
+    "आपकी ज़िम्मेदारी है।"
+   ],
+   "subtitle": "जो लोग कहते हैं 'यह नहीं हो सकता', उन मिथकों को तोड़ना ही आपका काम है।",
+   "author": "रतन टाटा",
+   "author_en": "Ratan Tata",
+   "source": "Address to students, 3rd Yuva Summit, BVB College of Engineering, Hubli",
+   "topic_tags": [
+    "#RatanTata",
+    "#Courage",
+    "#InTheNews"
+   ],
+   "theme": "life",
+   "news": {
+    "title": "Indian Grandmaster Praggnanandhaa defeats world No. 1 Carlsen at World Blitz Championship - News On AIR",
+    "source": "News On AIR",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVFdHb3lzUFhkWGxuVHpaSDJkeHFrV25JMDNSMVVPT0RHS2E5ZnNHaGNJM1NheDdBTnU5clJ5djFMbWF3bG5nOHF3OGlrWXF2eExfcmtvWFRwTVE3M2dueFhEc0tZZWllNjdZUm5PdEFySHpnRG5BcW1jSk1yZnlFTEJ3WjN2VllDTTRPenJZOUFJclZjRFZKYnA0SjN0OVowcjNnNXhxRm9ucUtRUTZUUm1fa1g?oc=5"
+   },
+   "news_hook": "प्रज्ञानंद ने विश्व नंबर 1 कार्लसन को हराया:"
+  },
+  {
+   "id": "ai-en-work-7e0175a9",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Remember this:",
+   "lines": [
+    "Hand in hand.",
+    "We go further.",
+    "Stronger together."
+   ],
+   "subtitle": "हम मिलकर और आगे बढ़ सकते हैं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "calm",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Astronauts restore space station's cooling system in 3rd spacewalk - CGTN",
+    "source": "CGTN",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEJRWWQ2RHA4c3lyMl9Pdm03UUFrTDl6VHgwSHlDaTJVWEtJenFUTjFGVXJtbDRZZ1RIT3pmVDFxYVJGYW9sbmhsUUxaYVFUZ0JCUnpXX3MweHpsZklma00yTHFKbmFIV2h0SnM2eDlmRm5tZ2E4UWFva3NFTzg3UkNWbTNzdHVHVkJ6WnNHQldqTFpTa29fLW9CVVN4c3lzYXp1M05FcTVueVlrQkZOR0RmVXNEMkZfeC1WcWpYMVY?oc=5"
+   },
+   "news_hook": "Astronauts restore space station cooling:"
+  }
  ]
 }
