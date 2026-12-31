@@ -720,5 +720,115 @@
     "mood": "uplifting"
    }
   }
+ },
+ "2026-12-31": {
+  "name": "Year-end reels",
+  "slots": {
+   "5": {
+    "id": "orig-quiet-progress",
+    "lang": "en",
+    "theme": "life",
+    "pillar": "Antarnaad Originals",
+    "hook": "Quiet progress",
+    "lines": [
+     "Progress rarely feels like a breakthrough.",
+     "It feels like an ordinary day, nobody watching.",
+     "Keep going anyway.",
+     "One day, the quiet days stack up."
+    ],
+    "subtitle": "Keep going, even on the quiet days.",
+    "author": "Antarnaad Studio",
+    "author_en": "Antarnaad Studio",
+    "source": "Antarnaad original",
+    "topic_tags": [
+     "#QuietProgress",
+     "#Motivation"
+    ]
+   },
+   "6": {
+    "id": "orig-boredom-discipline",
+    "lang": "en",
+    "theme": "life",
+    "pillar": "Antarnaad Originals",
+    "hook": "The truth about discipline",
+    "lines": [
+     "Motivation is great on day one.",
+     "It is terrible on day forty.",
+     "Discipline is what you build when it gets boring.",
+     "That is where the results begin."
+    ],
+    "subtitle": "Motivation starts it. Boredom builds it.",
+    "author": "Antarnaad Studio",
+    "author_en": "Antarnaad Studio",
+    "source": "Antarnaad original",
+    "topic_tags": [
+     "#Discipline",
+     "#Motivation"
+    ]
+   },
+   "7": {
+    "id": "orig-morning-reset",
+    "lang": "en",
+    "theme": "life",
+    "pillar": "Antarnaad Originals",
+    "hook": "Stop checking your phone first",
+    "lines": [
+     "Check your phone first, and someone else sets your mood.",
+     "Try ten minutes of silence instead.",
+     "Own the first ten minutes.",
+     "The rest of the day gets easier."
+    ],
+    "subtitle": "Own your first ten minutes.",
+    "author": "Antarnaad Studio",
+    "author_en": "Antarnaad Studio",
+    "source": "Antarnaad original",
+    "topic_tags": [
+     "#MorningRoutine",
+     "#Motivation"
+    ]
+   },
+   "8": {
+    "id": "orig-not-every-reply",
+    "lang": "en",
+    "theme": "life",
+    "pillar": "Antarnaad Originals",
+    "hook": "Not everything needs a reply",
+    "lines": [
+     "Not every message needs an instant reply.",
+     "Not every opinion needs a debate.",
+     "Pausing before you react is self-control.",
+     "The calmer you stay, the clearer you think."
+    ],
+    "subtitle": "Protect your peace.",
+    "author": "Antarnaad Studio",
+    "author_en": "Antarnaad Studio",
+    "source": "Antarnaad original",
+    "topic_tags": [
+     "#SelfControl",
+     "#Motivation"
+    ]
+   },
+   "10": {
+    "id": "orig-just-start",
+    "lang": "en",
+    "theme": "life",
+    "pillar": "Antarnaad Originals",
+    "hook": "Do it badly. Just start.",
+    "lines": [
+     "Waiting for the perfect plan",
+     "often turns into another month gone.",
+     "A messy ten-minute start today",
+     "beats a flawless plan next month."
+    ],
+    "subtitle": "1% effort still beats zero.",
+    "author": "Antarnaad Studio",
+    "author_en": "Antarnaad Studio",
+    "source": "Antarnaad original",
+    "topic_tags": [
+     "#JustStart",
+     "#Motivation"
+    ]
+   }
+  }
  }
 }
