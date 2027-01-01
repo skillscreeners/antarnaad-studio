@@ -2142,5 +2142,65 @@
    },
    "news_hook": "Astronauts restore space station cooling:"
   }
+ ],
+ "2027-01-01": [
+  {
+   "id": "ai-en-work-5d5a65e1",
+   "lang": "en",
+   "theme": "work",
+   "hook": "True words:",
+   "lines": [
+    "Work with heart.",
+    "Stay honest always.",
+    "Peace is the prize."
+   ],
+   "subtitle": "दिल से काम करें और हमेशा ईमानदार रहें।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "calm",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Sir Kane Williamson: Former NZ captain set to receive knighthood - Cricinfo",
+    "source": "Cricinfo",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFpHZFhoaDBhd0lJZW5GMXhVUWxma3o5M1dDOHlTVTBjRnN1ZGNsZ1MxQVEzdzB5YmVEWnprNVBIQXBnM3VfenljMWFaZjJrdk5qM0syMi1tSjN1SlcxNlpDdTVuRHo5eWZLUTRLbGRmcFI5NmNrZUViVnh6NEYxWWc0dmtxRWNaZFpoYTBpTFctbS1OcmZHUjlXTkxRMW9mNktaY0J2WXlnZlRabWRwWtIBwgFBVV95cUxOdDFDbm9rNVhHVnZfWmhSR05sb1dQRXRFUTAwWFBzcUVnQVpVVHlSMktHTmhtZXhIa0NRM185eVYtUzh0WmF6aG9BSWtYOEJ3bHQtaDJRd3R6aVhlbEp3MG5maERXZHg0bHJ3VGwwWlpvRS1CNEFueHFmR2dsMmZlbGNfT2dXR0pvUThaTnFmTkpuNFpWZGRvYnhRaEprc29lNldYY19henZDUTBWYmY3ak11MFBGVWVycnFkc1NkYjM0UQ?oc=5"
+   },
+   "news_hook": "Kane Williamson set for knighthood:"
+  },
+  {
+   "theme": "work",
+   "author_en": "Isaac Newton",
+   "source": "Reply upon being asked how he made his discoveries, as quoted in \"Biographia Britannica: Or the Lives of the Most Eminen (via Wikiquote)",
+   "mood": "calm",
+   "added": "2026-12-04",
+   "famous": true,
+   "id": "wq-newton-85648118-hi",
+   "lang": "hi",
+   "hook": "आइजैक न्यूटन कहते हैं:",
+   "lines": [
+    "मैं विषय को हमेशा अपने",
+    "सामने रखता हूँ, और ज्ञान की",
+    "पहली किरण के धीरे-धीरे",
+    "प्रकट होने की प्रतीक्षा करता हूँ।"
+   ],
+   "subtitle": "I keep the subject constantly before me, and wait 'till the first dawnings open slowly, by little and little, into a full and clear light.",
+   "author": "आइजैक न्यूटन",
+   "topic_tags": [
+    "#Newton",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Padmavati Space Observatory captures stunning images of deep-sky objects - The Hans India",
+    "source": "The Hans India",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVGI0em9sUi1JalU2MTVQVmZZRUpXcjk3ODBfOFl0dFRUNzhGakpERmkwS0M5RlZ0X0hwcFZJdlVMc29nS1VXVFVWakg5bmhuOW96YVhTQUhibm9YVTYxemtUdGZzVkdLb2pGanNUYVlxVmQ1NFNUM1FqcEJtQzdWTVBhN1JMZlJBWGlwam5jYXhlTXJGZXJNTjZ5YnR0Smx5b1JIbjVPOGlhdHNJSnA0VDFzZjNZQmhBaWozWTQ2ZHVOdXRZUzlWNkVBONIB0AFBVV95cUxOR0JxdG5fVXJsb2w1eVVrX0dyWmF2MlpaakVTLWlBd1UyNEsyN1doeEtwVUFYZ05PQ3k3NE5Qc1BMaGNUWkZwTFctYkdrRUQ5V3dzTlB4aVB3RUJSMW95WVFoV3lXeUdxUzZpeDFZWmVJZFhtQjVwZWZTTUhldnZDVW5wWXd4SXhQdlE1Qk9VSTdmQXRueUN6UnplTUpoWll1cVVMZ1hrZ2QyT0NsZ2dPMUl0cFY2ODJXMjYxcmc4dXVvalVSVEF5MGUxdWlUMDVs?oc=5"
+   },
+   "news_hook": "पद्मावती वेधशाला ने खींची शानदार तस्वीरें:"
+  }
  ]
 }
