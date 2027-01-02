@@ -2202,5 +2202,64 @@
    },
    "news_hook": "पद्मावती वेधशाला ने खींची शानदार तस्वीरें:"
   }
+ ],
+ "2027-01-02": [
+  {
+   "id": "ai-en-work-55cbd09a",
+   "lang": "en",
+   "theme": "work",
+   "hook": "Focus on this:",
+   "lines": [
+    "Eyes on the goal.",
+    "Ignore the noise.",
+    "Win the moment."
+   ],
+   "subtitle": "लक्ष्य पर ध्यान दें, शोर को भूल जाएं।",
+   "author": "Antarnaad",
+   "author_en": "Antarnaad",
+   "source": "Antarnaad original",
+   "mood": "rising",
+   "topic_tags": [
+    "#MotivationalQuotes",
+    "#DailyMotivation",
+    "#InTheNews"
+   ],
+   "added": "2026-11-16",
+   "news": {
+    "title": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row - ChessBase",
+    "source": "ChessBase",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05YVJyaEtoNW1LekVYWFFMc29vbHVYazNvRE5CSXF0aUpTT1RwSE9UaHlTVnBvdDk4LUhVNkkyeEVRRHh6WWhhQkJ4TUpzOGdwbkh6V1FWVkRxdTJueDUwRWtNbHBBY2EzZW93?oc=5"
+   },
+   "news_hook": "Magnus Carlsen wins 10th World Blitz title:"
+  },
+  {
+   "theme": "work",
+   "author_en": "Johann Wolfgang von Goethe",
+   "source": "Das Göttliche (The Divine) (1783) (via Wikiquote)",
+   "mood": "rising",
+   "added": "2026-12-29",
+   "famous": true,
+   "id": "wq-goethe-6f72d7ce-hi",
+   "lang": "hi",
+   "hook": "जोहान वॉन गेटे कहते हैं:",
+   "lines": [
+    "नेक इंसान उदार बने,",
+    "और जो उपयोगी है उसे",
+    "अथक रूप से प्राप्त करे।"
+   ],
+   "subtitle": "Let the noble man Be generous and good, Tirelessly achieving What is just and useful: Let him be a model For those beings whom he surmises.",
+   "author": "जोहान वॉन गेटे",
+   "topic_tags": [
+    "#Goethe",
+    "#Suvichar",
+    "#InTheNews"
+   ],
+   "news": {
+    "title": "Kane Williamson becomes second Kiwi cricketer to receive knighthood, reveals he initally thought it was a - The Times of India",
+    "source": "The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdjV1akxYUWVLSzE2bml3dTJuUEwza1FPc05fbEtqRU1jcGtSdjZQSFlwdTYtZmxzYjlabU1lckNSX3NvUnplS3FHa0p3OG4tbHhDMnZtbms1NU5FT0ViTTdaTUFOSmdITHpSYnl4MWZzVXFlbWx6NExBc1dhVzVJVEJnazhTejJCXzVTV1ZPcGhCTUk2ckR4TEZlcEgyNy1oX1N3YjhaLVYzc2JLaVlYRkp5QnhtZzZSMGtCNTlkM2hGSjc5Tk9WT05IVVBaV244YXdndFU0Wk04ZDVCZEt5MTdjTE5GVERkSU9sNWJCaU5hN0NpUmJIYk5VTktqcGhvOU00dGZublhGZmVtVVBsZ0x5YUQtZ2d3bXc?oc=5"
+   },
+   "news_hook": "केन विलियमसन को नाइटहुड की उपाधि मिली:"
+  }
  ]
 }
